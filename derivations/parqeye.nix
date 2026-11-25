@@ -1,6 +1,8 @@
 { lib
 , rustPlatform
 , fetchFromGitHub
+, pkg-config
+, zstd
 }:
 
 rustPlatform.buildRustPackage rec {
@@ -15,6 +17,10 @@ rustPlatform.buildRustPackage rec {
   };
 
   cargoHash = "sha256-vMYuZiYnuyYcQXLwHLzMYLGPrp6pGp9/Qkx5lmM7/Ik=";
+
+  # nixpkgs builds -sys crates against system libraries via pkg-config.
+  nativeBuildInputs = [ pkg-config ];
+  buildInputs = [ zstd ];
 
   doCheck = false;
 

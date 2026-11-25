@@ -54,7 +54,7 @@ in  [ Schema.Package::{
       , language = Schema.Language.Swift
       , path = Some "derivations/apple-container.nix"
       , description = Some
-          "Apple Container pinned ahead of nixpkgs; shadows nixpkgs' own `container`"
+          "Apple Container from the signed release installer; shadows nixpkgs' uncached from-source `container`"
       }
     , Schema.Package::{
       , name = "pg_rman"

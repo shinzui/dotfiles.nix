@@ -3660,11 +3660,11 @@
         "pre-commit-hooks": "pre-commit-hooks_4"
       },
       "locked": {
-        "lastModified": 1795369259,
-        "narHash": "sha256-dOuR+tVxJxLAwIXNi1CSSpL66gRrmmIfzp8lppRVOyg=",
+        "lastModified": 1795380465,
+        "narHash": "sha256-63sCCN2lPTRmEKzht+ZiMgRxb565dp5xCmznLJOgqpk=",
         "owner": "shinzui",
         "repo": "mori-ui",
-        "rev": "555bc4b578de9c4db55374ce2b6137d88233d600",
+        "rev": "a22c495785e6174dc33535d4308faae5c31d088f",
         "type": "github"
       },
       "original": {
@@ -3704,11 +3704,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795232034,
-        "narHash": "sha256-ptMMVfIhx3vhFal1YlbNfBPf//WRY9LLEdeUv/qRpCY=",
+        "lastModified": 1795321189,
+        "narHash": "sha256-ZwvWt7Zrmp4dKjIPEMRPWUN2y3k0JkTQgmySIOmsPyY=",
         "owner": "shinzui",
         "repo": "nihongo",
-        "rev": "23d4aea0a9fe33bb5bc539d88890c0ac6f503b4c",
+        "rev": "d7814fe3f8622f8cd730866e4363cc8b51b3dc40",
         "type": "github"
       },
       "original": {
@@ -4001,11 +4001,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1791487292,
-        "narHash": "sha256-tqM7xDEsaeK1p6VvRygeZ9LkQRpUUkbRT02BHv6hnTM=",
+        "lastModified": 1795371335,
+        "narHash": "sha256-oa2P5WZer1A4wuhatl92JyHHEjrrOdIyuvTuI5LUi9Q=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "8edc0c72e3a38faf5434e40d1f19431125fe4b30",
+        "rev": "619c39f6eac5d1ed6b8f073a9414baf7034b2356",
         "type": "github"
       },
       "original": {

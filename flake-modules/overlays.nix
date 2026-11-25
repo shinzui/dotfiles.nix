@@ -64,10 +64,8 @@
         parqeye = final.callPackage (self + "/derivations/parqeye.nix") {
           inherit (final) lib fetchFromGitHub rustPlatform;
         };
-        # Keep nixpkgs' packaging, overriding only the newer release source.
-        container = final.callPackage (self + "/derivations/apple-container.nix") {
-          container = prev.container;
-        };
+        # Apple's signed release installer; nixpkgs' from-source build is uncached.
+        container = final.callPackage (self + "/derivations/apple-container.nix") { };
         beautiful-mermaid = final.callPackage (self + "/derivations/beautiful-mermaid") { };
         markit = final.callPackage (self + "/derivations/markit") { };
         defuddle = final.callPackage (self + "/derivations/defuddle") { };

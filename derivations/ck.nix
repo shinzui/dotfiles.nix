@@ -4,6 +4,8 @@
 , pkg-config
 , openssl
 , onnxruntime
+, oniguruma
+, zstd
 , apple-sdk_15
 , stdenv
 }:
@@ -28,6 +30,8 @@ rustPlatform.buildRustPackage rec {
   buildInputs = [
     openssl
     onnxruntime
+    oniguruma
+    zstd
   ] ++ lib.optionals stdenv.hostPlatform.isDarwin [
     apple-sdk_15
   ];

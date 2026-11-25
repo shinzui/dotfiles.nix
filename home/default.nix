@@ -222,6 +222,7 @@ in
     zsh-forgit #zsh plugin to load forgit via `git forgit`
     (google-cloud-sdk.withExtraComponents ([ google-cloud-sdk.components.gke-gcloud-auth-plugin google-cloud-sdk.components.alpha google-cloud-sdk.components.beta google-cloud-sdk.components.log-streaming ]))
     google-cloud-sql-proxy
+    cf # Cloudflare's agentic CLI for the entire Cloudflare API
     dhall
     dhall-json
     nickel
