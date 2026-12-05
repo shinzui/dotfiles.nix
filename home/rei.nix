@@ -181,6 +181,7 @@ let
   reiOps = import ./rei-ops-env.nix;
   reiApiPort = toString reiApi.port;
   reiApiTokensPath = age.secrets.rei-api-tokens.path;
+  reiRecorderPath = age.secrets.mori-rei-app-recorder.path;
   moriApi = import ./mori-api-env.nix;
 
   rei-api-wrapper = pkgs.writeShellScript "rei-api" ''
@@ -199,12 +200,12 @@ let
     # Wait for agenix to decrypt the token map. launchd can start this agent
     # before /run/agenix is populated at login, and an empty REI_API_TOKENS
     # would boot a server that rejects every write.
-    until [ -r "${reiApiTokensPath}" ]; do
+    until [ -r "${reiApiTokensPath}" ] && [ -r "${reiRecorderPath}" ]; do
       sleep 2
     done
-    REI_API_TOKENS="$(cat ${reiApiTokensPath})"
+    REI_API_TOKENS="$(${pkgs.python3}/bin/python3 ${../bin/rei-api-credential.py} tokens "${reiApiTokensPath}" "${reiRecorderPath}")"
     export REI_API_TOKENS
-    REI_API_CREDENTIAL_POLICIES="$(${pkgs.python3}/bin/python3 ${../bin/rei-api-credential.py} policies "${reiApiTokensPath}")"
+    REI_API_CREDENTIAL_POLICIES="$(${pkgs.python3}/bin/python3 ${../bin/rei-api-credential.py} policies "${reiApiTokensPath}" "${reiRecorderPath}")"
     export REI_API_CREDENTIAL_POLICIES
 
     ${waitForPg}

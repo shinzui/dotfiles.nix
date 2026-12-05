@@ -94,11 +94,7 @@
         nihongo = hsBin "nihongo" (hsPkg "nihongo");
         shiki = hsBin "shiki" (hsPkg "shiki");
         okf = hsBin "okf" (hsPkg "okf");
-        # The bridge compiles against the same embedded Rei and runtime as the CLI.
-        mori-rei-app = hsBin "mori-rei-app" (import ../lib/mori-rei-app.nix {
-          inherit (inputs) rei mori-rei-app;
-          system = prev.stdenv.hostPlatform.system;
-        });
+        mori-rei-app = hsBin "mori-rei-app" (hsPkg "mori-rei-app");
         notion-cli = hsBin "notion-cli" (hsPkg "notion-cli");
         notion-hub = hsBin "notion-hub" (hsPkg "notion-hub");
         notion-hub-subscriptions = hsBin "notion-hub-subscriptions"

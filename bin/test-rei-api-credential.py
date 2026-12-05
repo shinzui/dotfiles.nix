@@ -37,6 +37,28 @@ class CredentialSelection(unittest.TestCase):
         self.assertEqual(set(policies[0]['profiles']), {'claude-code', 'codex'})
         self.assertNotIn('mina-token', result.stdout)
 
+    def test_dedicated_mori_recorder_preserves_existing_tokens(self):
+        with tempfile.TemporaryDirectory(prefix="rei-recorder-test-") as directory:
+            token_map = pathlib.Path(directory) / "tokens"
+            recorder = pathlib.Path(directory) / "recorder"
+            token_map.write_text("owner-token=human,mina-token=agent:mina")
+            token = "R" * 43
+            agent = "agent_01m0bn2m00ebzvs3ts1p1znw6f"
+            performer = "person_01m0bn2m00ebzvs3ts1p1znw6f"
+            space = "space_01m0bn2m00ebzvs3ts1p1znw6f"
+            recorder.write_text(json.dumps({"token": token, "agent": agent, "performer": performer, "space": space}))
+
+            def invoke(mode, *args):
+                return subprocess.check_output([sys.executable, str(SCRIPT), mode, *args], text=True)
+
+            self.assertEqual(invoke("recorder-token", recorder).strip(), token)
+            entries = invoke("tokens", token_map, recorder).strip().split(",")
+            self.assertEqual(entries, ["owner-token=human", "mina-token=agent:mina", f"{token}=agent:mori-rei-app:{agent}"])
+            owner, policy = json.loads(invoke("policies", token_map, recorder))
+            self.assertEqual(owner["token"], "owner-token")
+            self.assertEqual(policy["profiles"], {})
+            self.assertEqual(policy["actionRecording"], {"spaceId": space, "performerPrincipal": performer, "allowUnlinkedHistory": True})
+
     def test_ambiguous_or_malformed_mapping_refuses_without_disclosure(self):
         for mapping in ['bad-secret-value', 'secret=human,secret=agent:mina',
                         'secret-one=human,secret-two=human', ' =human',

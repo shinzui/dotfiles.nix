@@ -5,14 +5,13 @@ let
   pgSocket = config.services.postgresql.socketDir;
   logDir = "${config.home.homeDirectory}/.mori-rei-app/logs";
   agentCliPath = "${config.home.homeDirectory}/.local/bin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin";
-  # The rei event store. REI_PG_CONNECTION_STRING is the same env var
-  # the `rei` CLI reads, so both tools share one configuration source.
-  reiConnStr = "host=${pgSocket} dbname=rei";
   # Separate operational database for mori-rei-app: owns the
   # public.webhook_delivery idempotency table. Kept out of the rei
   # event store so rei's schema is not coupled to application state.
   appConnStr = "host=${pgSocket} dbname=mori_rei_app";
   secretPath = age.secrets.mori-rei-app-webhook-secret.path;
+  recorderPath = age.secrets.mori-rei-app-recorder.path;
+  reiApiUrl = (import ./rei-api-env.nix).url;
   # Mori's HTTP API, used to resolve each commit's repoId to its project.
   # Unset, the app dials :8080 (Redpanda Console) and every commit group falls
   # back to the intention's local-repo property.
@@ -20,7 +19,7 @@ let
 
   mori-rei-app-wrapper = pkgs.writeShellScript "mori-rei-app" ''
     set -euo pipefail
-    export REI_PG_CONNECTION_STRING="${reiConnStr}"
+    export REI_API_URL="${reiApiUrl}"
     export MORI_REI_APP_PG_CONNECTION_STRING="${appConnStr}"
     export MORI_API_URL="${moriApiUrl}"
     export PATH="${agentCliPath}"
@@ -32,11 +31,13 @@ let
     # agent before /run/agenix is populated at login; reading early yields an
     # empty WEBHOOK_SECRET and silently breaks signature verification because
     # `export VAR=$(cat …)` hides cat's failure from `set -e`.
-    until [ -r "${secretPath}" ]; do
+    until [ -r "${secretPath}" ] && [ -r "${recorderPath}" ]; do
       sleep 2
     done
     WEBHOOK_SECRET="$(cat ${secretPath})"
     export WEBHOOK_SECRET
+    REI_API_TOKEN="$(${pkgs.python3}/bin/python3 ${../bin/rei-api-credential.py} recorder-token "${recorderPath}")"
+    export REI_API_TOKEN
 
     # Wait for PostgreSQL to be ready
     until ${pg}/bin/pg_isready -h "${pgSocket}" > /dev/null 2>&1; do
@@ -116,7 +117,7 @@ in
       StandardOutPath = "${logDir}/server.stdout.log";
       StandardErrorPath = "${logDir}/server.stderr.log";
       EnvironmentVariables = {
-        REI_PG_CONNECTION_STRING = reiConnStr;
+        REI_API_URL = reiApiUrl;
         MORI_REI_APP_PG_CONNECTION_STRING = appConnStr;
         MORI_API_URL = moriApiUrl;
         # The summariser shells out to `claude`, which is user-installed

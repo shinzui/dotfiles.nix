@@ -67,8 +67,6 @@
     rei = {
       # mori://shinzui/rei/masterplans/34-upgrade-rei-to-released-keiro-and-connect-its-dsl-topology-to-keiro-ui
       url = "github:shinzui/rei/d4606665bae13971f271d79c9bbafc959196a7ef";
-      inputs.nixpkgs.follows = "haskell-nix-dev/nixpkgs";
-      inputs.haskell-nix-dev.follows = "haskell-nix-dev";
     };
     reiko = {
       url = "github:shinzui/reiko";
@@ -123,10 +121,7 @@
     };
     mori-rei-app = {
       url = "github:shinzui/mori-rei-app/bca7f8bf7d5a07af870f1194adc81bf49b48bb08";
-      # The integration embeds Rei's codecs and catalog: deploy the same source.
-      inputs.rei.follows = "rei";
-      inputs.nixpkgs.follows = "haskell-nix-dev/nixpkgs";
-      inputs.haskell-nix-dev.follows = "haskell-nix-dev";
+      # The HTTP client uses its own qualified source and package cohort.
     };
     notion-hub = {
       url = "github:shinzui/notion-hub";

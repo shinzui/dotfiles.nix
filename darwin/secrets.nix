@@ -28,6 +28,12 @@
       mode = "600";
       owner = "shinzui";
     };
+    mori-rei-app-recorder = {
+      file = ../secrets/mori-rei-app-recorder.age;
+      path = "/Users/shinzui/.local/state/rei-api/mori-rei-app-recorder.json";
+      mode = "600";
+      owner = "shinzui";
+    };
     # REI_API_TOKENS for the rei-api agent (home/rei.nix): comma-separated
     # token=actor pairs, e.g. `<hex>=human,<hex>=agent:mina`.
     rei-api-tokens = {
