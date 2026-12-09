@@ -66,6 +66,39 @@
     "baikai-src_10": {
       "flake": false,
       "locked": {
+        "lastModified": 1790180605,
+        "narHash": "sha256-0YXARgopLdGjTr2cA7PDWI5tP0gUmkNGLKcRGXfNRBg=",
+        "owner": "shinzui",
+        "repo": "baikai",
+        "rev": "d1329dedc636b93def3e0c712ca5e7635d783cc2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "baikai",
+        "rev": "d1329dedc636b93def3e0c712ca5e7635d783cc2",
+        "type": "github"
+      }
+    },
+    "baikai-src_11": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791310227,
+        "narHash": "sha256-cHdbwHVwVBIehgOiRqtqZBCE5nCSh3ITTOD0IeBUKUQ=",
+        "owner": "shinzui",
+        "repo": "baikai",
+        "rev": "e95544f27e9e0a571145a8eab0b27a646968f3ce",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "baikai",
+        "type": "github"
+      }
+    },
+    "baikai-src_12": {
+      "flake": false,
+      "locked": {
         "lastModified": 1793716861,
         "narHash": "sha256-vtjUfLJPfE9Ok19KRHgygn0ttKJzmGt14A+CPSnm8kw=",
         "owner": "shinzui",
@@ -80,7 +113,7 @@
         "type": "github"
       }
     },
-    "baikai-src_11": {
+    "baikai-src_13": {
       "flake": false,
       "locked": {
         "lastModified": 1794616224,
@@ -88,38 +121,6 @@
         "owner": "shinzui",
         "repo": "baikai",
         "rev": "7a1d45ee7437e5f572cec741bcf68e464a3e43c2",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "baikai",
-        "type": "github"
-      }
-    },
-    "baikai-src_12": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1791864513,
-        "narHash": "sha256-TLzr9fYziChReGioG/qNHQk0fo150HhUI6Rkc2tuX8Q=",
-        "owner": "shinzui",
-        "repo": "baikai",
-        "rev": "9e7e5a8d7bbe851f4978c9f8f2e91b2d067c353b",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "baikai",
-        "type": "github"
-      }
-    },
-    "baikai-src_13": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1791864513,
-        "narHash": "sha256-TLzr9fYziChReGioG/qNHQk0fo150HhUI6Rkc2tuX8Q=",
-        "owner": "shinzui",
-        "repo": "baikai",
-        "rev": "9e7e5a8d7bbe851f4978c9f8f2e91b2d067c353b",
         "type": "github"
       },
       "original": {
@@ -145,6 +146,38 @@
       }
     },
     "baikai-src_15": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791864513,
+        "narHash": "sha256-TLzr9fYziChReGioG/qNHQk0fo150HhUI6Rkc2tuX8Q=",
+        "owner": "shinzui",
+        "repo": "baikai",
+        "rev": "9e7e5a8d7bbe851f4978c9f8f2e91b2d067c353b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "baikai",
+        "type": "github"
+      }
+    },
+    "baikai-src_16": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791864513,
+        "narHash": "sha256-TLzr9fYziChReGioG/qNHQk0fo150HhUI6Rkc2tuX8Q=",
+        "owner": "shinzui",
+        "repo": "baikai",
+        "rev": "9e7e5a8d7bbe851f4978c9f8f2e91b2d067c353b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "baikai",
+        "type": "github"
+      }
+    },
+    "baikai-src_17": {
       "flake": false,
       "locked": {
         "lastModified": 1793716861,
@@ -196,11 +229,11 @@
     "baikai-src_4": {
       "flake": false,
       "locked": {
-        "lastModified": 1791864513,
-        "narHash": "sha256-TLzr9fYziChReGioG/qNHQk0fo150HhUI6Rkc2tuX8Q=",
+        "lastModified": 1794616224,
+        "narHash": "sha256-zVbvCGBWV3aCJlupC1g/esjPLd/pEEkqiLK3Gp38MuM=",
         "owner": "shinzui",
         "repo": "baikai",
-        "rev": "9e7e5a8d7bbe851f4978c9f8f2e91b2d067c353b",
+        "rev": "7a1d45ee7437e5f572cec741bcf68e464a3e43c2",
         "type": "github"
       },
       "original": {
@@ -210,22 +243,6 @@
       }
     },
     "baikai-src_5": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1791864513,
-        "narHash": "sha256-TLzr9fYziChReGioG/qNHQk0fo150HhUI6Rkc2tuX8Q=",
-        "owner": "shinzui",
-        "repo": "baikai",
-        "rev": "9e7e5a8d7bbe851f4978c9f8f2e91b2d067c353b",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "baikai",
-        "type": "github"
-      }
-    },
-    "baikai-src_6": {
       "flake": false,
       "locked": {
         "lastModified": 1793716861,
@@ -239,6 +256,22 @@
         "owner": "shinzui",
         "repo": "baikai",
         "rev": "cdb79e5805613ab60074bb2c9279d779af610c05",
+        "type": "github"
+      }
+    },
+    "baikai-src_6": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1793717563,
+        "narHash": "sha256-DkBWz8kNRlNdwED/gY2gl8U1qhOk5DPB/ahvs2uzz/E=",
+        "owner": "shinzui",
+        "repo": "baikai",
+        "rev": "97befa10b456d17a584f134184b5b4ab30ceb0b9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "baikai",
         "type": "github"
       }
     },
@@ -261,28 +294,28 @@
     "baikai-src_8": {
       "flake": false,
       "locked": {
-        "lastModified": 1790180605,
-        "narHash": "sha256-0YXARgopLdGjTr2cA7PDWI5tP0gUmkNGLKcRGXfNRBg=",
+        "lastModified": 1793716861,
+        "narHash": "sha256-vtjUfLJPfE9Ok19KRHgygn0ttKJzmGt14A+CPSnm8kw=",
         "owner": "shinzui",
         "repo": "baikai",
-        "rev": "d1329dedc636b93def3e0c712ca5e7635d783cc2",
+        "rev": "cdb79e5805613ab60074bb2c9279d779af610c05",
         "type": "github"
       },
       "original": {
         "owner": "shinzui",
         "repo": "baikai",
-        "rev": "d1329dedc636b93def3e0c712ca5e7635d783cc2",
+        "rev": "cdb79e5805613ab60074bb2c9279d779af610c05",
         "type": "github"
       }
     },
     "baikai-src_9": {
       "flake": false,
       "locked": {
-        "lastModified": 1791310227,
-        "narHash": "sha256-cHdbwHVwVBIehgOiRqtqZBCE5nCSh3ITTOD0IeBUKUQ=",
+        "lastModified": 1791864513,
+        "narHash": "sha256-TLzr9fYziChReGioG/qNHQk0fo150HhUI6Rkc2tuX8Q=",
         "owner": "shinzui",
         "repo": "baikai",
-        "rev": "e95544f27e9e0a571145a8eab0b27a646968f3ce",
+        "rev": "9e7e5a8d7bbe851f4978c9f8f2e91b2d067c353b",
         "type": "github"
       },
       "original": {
@@ -410,8 +443,8 @@
           "mori-ui",
           "nixpkgs"
         ],
-        "systems": "systems_6",
-        "treefmt-nix": "treefmt-nix_5"
+        "systems": "systems_7",
+        "treefmt-nix": "treefmt-nix_6"
       },
       "locked": {
         "lastModified": 1784665499,
@@ -684,6 +717,38 @@
         "type": "github"
       }
     },
+    "flake-compat_8": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1767039857,
+        "narHash": "sha256-vNpUSpF5Nuw8xvDLj2KCwwksIbjua2LZCqhV1LNRDns=",
+        "owner": "NixOS",
+        "repo": "flake-compat",
+        "rev": "5edf11c44bc78a0d334f6334cdaf7d60d732daab",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "flake-compat",
+        "type": "github"
+      }
+    },
+    "flake-compat_9": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1767039857,
+        "narHash": "sha256-vNpUSpF5Nuw8xvDLj2KCwwksIbjua2LZCqhV1LNRDns=",
+        "owner": "NixOS",
+        "repo": "flake-compat",
+        "rev": "5edf11c44bc78a0d334f6334cdaf7d60d732daab",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "flake-compat",
+        "type": "github"
+      }
+    },
     "flake-parts": {
       "inputs": {
         "nixpkgs-lib": [
@@ -697,6 +762,51 @@
         "owner": "hercules-ci",
         "repo": "flake-parts",
         "rev": "0678d8986be1661af6bb555f3489f2fdfc31f6ff",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_10": {
+      "inputs": {
+        "nixpkgs-lib": [
+          "rei",
+          "haskell-nix-dev",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1788450739,
+        "narHash": "sha256-glZLQlzIn1fXH6PazR2iUmTo7kzzyYSshrWhLS9TqCU=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "31729ca8cbdb4fa927b34e5f4353e6a83f39e993",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_11": {
+      "inputs": {
+        "nixpkgs-lib": [
+          "reiko",
+          "haskell-nix",
+          "haskell-nix-dev",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1788450739,
+        "narHash": "sha256-glZLQlzIn1fXH6PazR2iUmTo7kzzyYSshrWhLS9TqCU=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "31729ca8cbdb4fa927b34e5f4353e6a83f39e993",
         "type": "github"
       },
       "original": {
@@ -835,6 +945,29 @@
     "flake-parts_8": {
       "inputs": {
         "nixpkgs-lib": [
+          "mori-rei-app",
+          "rei",
+          "haskell-nix-dev",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1788450739,
+        "narHash": "sha256-glZLQlzIn1fXH6PazR2iUmTo7kzzyYSshrWhLS9TqCU=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "31729ca8cbdb4fa927b34e5f4353e6a83f39e993",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_9": {
+      "inputs": {
+        "nixpkgs-lib": [
           "mori-ui",
           "nixpkgs"
         ]
@@ -851,29 +984,6 @@
         "owner": "hercules-ci",
         "repo": "flake-parts",
         "rev": "024633cd702b10285db5cb19b40ad48d2399ba60",
-        "type": "github"
-      }
-    },
-    "flake-parts_9": {
-      "inputs": {
-        "nixpkgs-lib": [
-          "reiko",
-          "haskell-nix",
-          "haskell-nix-dev",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1788450739,
-        "narHash": "sha256-glZLQlzIn1fXH6PazR2iUmTo7kzzyYSshrWhLS9TqCU=",
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "rev": "31729ca8cbdb4fa927b34e5f4353e6a83f39e993",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
         "type": "github"
       }
     },
@@ -897,25 +1007,7 @@
     },
     "flake-utils_2": {
       "inputs": {
-        "systems": "systems_7"
-      },
-      "locked": {
-        "lastModified": 1689068808,
-        "narHash": "sha256-6ixXo3wt24N/melDWjq70UuHQLxGV8jZvooRanIHXw0=",
-        "owner": "numtide",
-        "repo": "flake-utils",
-        "rev": "919d646de7be200f3bf08cb76ae1f09402b6f9b4",
-        "type": "github"
-      },
-      "original": {
-        "owner": "numtide",
-        "repo": "flake-utils",
-        "type": "github"
-      }
-    },
-    "flake-utils_3": {
-      "inputs": {
-        "systems": "systems_8"
+        "systems": "systems_6"
       },
       "locked": {
         "lastModified": 1731533236,
@@ -931,9 +1023,63 @@
         "type": "github"
       }
     },
+    "flake-utils_3": {
+      "inputs": {
+        "systems": "systems_8"
+      },
+      "locked": {
+        "lastModified": 1689068808,
+        "narHash": "sha256-6ixXo3wt24N/melDWjq70UuHQLxGV8jZvooRanIHXw0=",
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "rev": "919d646de7be200f3bf08cb76ae1f09402b6f9b4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "type": "github"
+      }
+    },
     "flake-utils_4": {
       "inputs": {
         "systems": "systems_9"
+      },
+      "locked": {
+        "lastModified": 1731533236,
+        "narHash": "sha256-l0KFg5HjrsfsO/JpG+r7fRrqm12kzFHyUHqHCVpMMbI=",
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "type": "github"
+      }
+    },
+    "flake-utils_5": {
+      "inputs": {
+        "systems": "systems_10"
+      },
+      "locked": {
+        "lastModified": 1731533236,
+        "narHash": "sha256-l0KFg5HjrsfsO/JpG+r7fRrqm12kzFHyUHqHCVpMMbI=",
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "type": "github"
+      }
+    },
+    "flake-utils_6": {
+      "inputs": {
+        "systems": "systems_11"
       },
       "locked": {
         "lastModified": 1731533236,
@@ -1086,11 +1232,57 @@
     },
     "haskell-nix-dev_2": {
       "inputs": {
-        "flake-parts": "flake-parts_9",
-        "flake-utils": "flake-utils_4",
-        "nixpkgs": "nixpkgs_9",
-        "pre-commit-hooks": "pre-commit-hooks_5",
-        "treefmt-nix": "treefmt-nix_6"
+        "flake-parts": "flake-parts_8",
+        "flake-utils": "flake-utils_2",
+        "nixpkgs": "nixpkgs_6",
+        "pre-commit-hooks": "pre-commit-hooks_4",
+        "treefmt-nix": "treefmt-nix_5"
+      },
+      "locked": {
+        "lastModified": 1792264978,
+        "narHash": "sha256-qUddP1X00wrEAeTyYLRfbSn1cLuC78rvuH8BWW/jl/E=",
+        "owner": "shinzui",
+        "repo": "haskell-nix-dev",
+        "rev": "21933607e80ec4660a28a125a6f4c0707e358caf",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "haskell-nix-dev",
+        "rev": "21933607e80ec4660a28a125a6f4c0707e358caf",
+        "type": "github"
+      }
+    },
+    "haskell-nix-dev_3": {
+      "inputs": {
+        "flake-parts": "flake-parts_10",
+        "flake-utils": "flake-utils_5",
+        "nixpkgs": "nixpkgs_11",
+        "pre-commit-hooks": "pre-commit-hooks_6",
+        "treefmt-nix": "treefmt-nix_7"
+      },
+      "locked": {
+        "lastModified": 1792264978,
+        "narHash": "sha256-qUddP1X00wrEAeTyYLRfbSn1cLuC78rvuH8BWW/jl/E=",
+        "owner": "shinzui",
+        "repo": "haskell-nix-dev",
+        "rev": "21933607e80ec4660a28a125a6f4c0707e358caf",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "haskell-nix-dev",
+        "rev": "21933607e80ec4660a28a125a6f4c0707e358caf",
+        "type": "github"
+      }
+    },
+    "haskell-nix-dev_4": {
+      "inputs": {
+        "flake-parts": "flake-parts_11",
+        "flake-utils": "flake-utils_6",
+        "nixpkgs": "nixpkgs_13",
+        "pre-commit-hooks": "pre-commit-hooks_7",
+        "treefmt-nix": "treefmt-nix_8"
       },
       "locked": {
         "lastModified": 1789084880,
@@ -1110,6 +1302,114 @@
       "inputs": {
         "baikai-src": "baikai-src_11",
         "flake-parts": [
+          "notion-hub",
+          "haskell-nix",
+          "haskell-nix-dev",
+          "flake-parts"
+        ],
+        "haskell-nix-dev": [
+          "notion-hub",
+          "haskell-nix-dev"
+        ],
+        "keiki-src": "keiki-src_10",
+        "keiro-src": "keiro-src_10",
+        "kioku-src": "kioku-src_10",
+        "kiroku-src": "kiroku-src_10",
+        "nixpkgs": [
+          "notion-hub",
+          "nixpkgs"
+        ],
+        "okf-src": "okf-src_10",
+        "openapi-hs-src": "openapi-hs-src_10",
+        "pg-migrate-src": "pg-migrate-src_10",
+        "pgmq-hs-src": "pgmq-hs-src_10",
+        "relay-pagination-src": "relay-pagination-src_10",
+        "servant-openapi-hs-src": "servant-openapi-hs-src_10",
+        "settei-src": "settei-src_10",
+        "shibuya-src": "shibuya-src_10",
+        "shikumi-src": "shikumi-src_10",
+        "treefmt-nix": [
+          "notion-hub",
+          "haskell-nix",
+          "haskell-nix-dev",
+          "treefmt-nix"
+        ]
+      },
+      "locked": {
+        "lastModified": 1792018113,
+        "narHash": "sha256-6MJUN1k2CxScOsHgXiHo3oGRt3Qwv+Pzk9EHEgRo1jc=",
+        "owner": "shinzui",
+        "repo": "haskell-nix",
+        "rev": "5cb50cab752945d1a0278c9347edaa5918f6d158",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "haskell-nix",
+        "rev": "5cb50cab752945d1a0278c9347edaa5918f6d158",
+        "type": "github"
+      }
+    },
+    "haskell-nix_11": {
+      "inputs": {
+        "baikai-src": "baikai-src_12",
+        "flake-parts": [
+          "okf",
+          "haskell-nix",
+          "haskell-nix-dev",
+          "flake-parts"
+        ],
+        "haskell-nix-dev": [
+          "okf",
+          "haskell-nix-dev"
+        ],
+        "heni-src": "heni-src_6",
+        "hinagata-src": "hinagata-src_6",
+        "keiki-src": "keiki-src_11",
+        "keiro-src": "keiro-src_12",
+        "kioku-src": "kioku-src_11",
+        "kiroku-src": "kiroku-src_12",
+        "nixpkgs": [
+          "okf",
+          "nixpkgs"
+        ],
+        "okf-src": "okf-src_12",
+        "openapi-hs-src": "openapi-hs-src_11",
+        "pg-migrate-src": "pg-migrate-src_12",
+        "pgmq-hs-src": "pgmq-hs-src_11",
+        "relay-pagination-src": "relay-pagination-src_11",
+        "servant-openapi-hs-src": "servant-openapi-hs-src_11",
+        "settei-src": "settei-src_11",
+        "shibuya-src": "shibuya-src_12",
+        "shikumi-src": "shikumi-src_11",
+        "shoko-src": "shoko-src_6",
+        "treefmt-nix": [
+          "okf",
+          "haskell-nix",
+          "haskell-nix-dev",
+          "treefmt-nix"
+        ],
+        "typesafe-hs-src": "typesafe-hs-src_6"
+      },
+      "locked": {
+        "lastModified": 1793129411,
+        "narHash": "sha256-JNffLhgDb+5NtzkcNoPwrCqHN8xN+XsjtAAqlVTFKt8=",
+        "owner": "shinzui",
+        "repo": "haskell-nix",
+        "rev": "dedd4d81589e99d97137eb36f88423c70c7d69f5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "haskell-nix",
+        "rev": "dedd4d81589e99d97137eb36f88423c70c7d69f5",
+        "type": "github"
+      }
+    },
+    "haskell-nix_12": {
+      "inputs": {
+        "baikai-src": "baikai-src_13",
+        "flake-parts": [
           "rei",
           "haskell-nix",
           "haskell-nix-dev",
@@ -1119,33 +1419,33 @@
           "rei",
           "haskell-nix-dev"
         ],
-        "heni-src": "heni-src_5",
-        "hinagata-src": "hinagata-src_5",
-        "keiki-src": "keiki-src_10",
-        "keiro-src": "keiro-src_11",
-        "kioku-src": "kioku-src_10",
-        "kiroku-src": "kiroku-src_11",
+        "heni-src": "heni-src_7",
+        "hinagata-src": "hinagata-src_7",
+        "keiki-src": "keiki-src_12",
+        "keiro-src": "keiro-src_13",
+        "kioku-src": "kioku-src_12",
+        "kiroku-src": "kiroku-src_13",
         "nixpkgs": [
           "rei",
           "nixpkgs"
         ],
-        "okf-src": "okf-src_11",
-        "openapi-hs-src": "openapi-hs-src_10",
-        "pg-migrate-src": "pg-migrate-src_11",
-        "pgmq-hs-src": "pgmq-hs-src_10",
-        "relay-pagination-src": "relay-pagination-src_10",
-        "servant-openapi-hs-src": "servant-openapi-hs-src_10",
-        "settei-src": "settei-src_10",
-        "shibuya-src": "shibuya-src_11",
-        "shikumi-src": "shikumi-src_10",
-        "shoko-src": "shoko-src_5",
+        "okf-src": "okf-src_13",
+        "openapi-hs-src": "openapi-hs-src_12",
+        "pg-migrate-src": "pg-migrate-src_13",
+        "pgmq-hs-src": "pgmq-hs-src_12",
+        "relay-pagination-src": "relay-pagination-src_12",
+        "servant-openapi-hs-src": "servant-openapi-hs-src_12",
+        "settei-src": "settei-src_12",
+        "shibuya-src": "shibuya-src_13",
+        "shikumi-src": "shikumi-src_12",
+        "shoko-src": "shoko-src_7",
         "treefmt-nix": [
           "rei",
           "haskell-nix",
           "haskell-nix-dev",
           "treefmt-nix"
         ],
-        "typesafe-hs-src": "typesafe-hs-src_5"
+        "typesafe-hs-src": "typesafe-hs-src_7"
       },
       "locked": {
         "lastModified": 1795294532,
@@ -1162,35 +1462,35 @@
         "type": "github"
       }
     },
-    "haskell-nix_11": {
+    "haskell-nix_13": {
       "inputs": {
-        "baikai-src": "baikai-src_12",
+        "baikai-src": "baikai-src_14",
         "flake-parts": [
           "reiko",
           "haskell-nix",
           "haskell-nix-dev",
           "flake-parts"
         ],
-        "haskell-nix-dev": "haskell-nix-dev_2",
-        "keiki-src": "keiki-src_11",
-        "keiro-src": "keiro-src_12",
-        "kioku-src": "kioku-src_11",
-        "kiroku-src": "kiroku-src_12",
+        "haskell-nix-dev": "haskell-nix-dev_4",
+        "keiki-src": "keiki-src_13",
+        "keiro-src": "keiro-src_14",
+        "kioku-src": "kioku-src_13",
+        "kiroku-src": "kiroku-src_14",
         "nixpkgs": [
           "reiko",
           "haskell-nix",
           "haskell-nix-dev",
           "nixpkgs"
         ],
-        "okf-src": "okf-src_12",
-        "openapi-hs-src": "openapi-hs-src_11",
-        "pg-migrate-src": "pg-migrate-src_12",
-        "pgmq-hs-src": "pgmq-hs-src_11",
-        "relay-pagination-src": "relay-pagination-src_11",
-        "servant-openapi-hs-src": "servant-openapi-hs-src_11",
-        "settei-src": "settei-src_11",
-        "shibuya-src": "shibuya-src_12",
-        "shikumi-src": "shikumi-src_11",
+        "okf-src": "okf-src_14",
+        "openapi-hs-src": "openapi-hs-src_13",
+        "pg-migrate-src": "pg-migrate-src_14",
+        "pgmq-hs-src": "pgmq-hs-src_13",
+        "relay-pagination-src": "relay-pagination-src_13",
+        "servant-openapi-hs-src": "servant-openapi-hs-src_13",
+        "settei-src": "settei-src_13",
+        "shibuya-src": "shibuya-src_14",
+        "shikumi-src": "shikumi-src_13",
         "treefmt-nix": [
           "reiko",
           "haskell-nix",
@@ -1213,9 +1513,9 @@
         "type": "github"
       }
     },
-    "haskell-nix_12": {
+    "haskell-nix_14": {
       "inputs": {
-        "baikai-src": "baikai-src_13",
+        "baikai-src": "baikai-src_15",
         "flake-parts": [
           "seihou",
           "haskell-nix",
@@ -1226,23 +1526,23 @@
           "seihou",
           "haskell-nix-dev"
         ],
-        "keiki-src": "keiki-src_12",
-        "keiro-src": "keiro-src_13",
-        "kioku-src": "kioku-src_12",
-        "kiroku-src": "kiroku-src_13",
+        "keiki-src": "keiki-src_14",
+        "keiro-src": "keiro-src_15",
+        "kioku-src": "kioku-src_14",
+        "kiroku-src": "kiroku-src_15",
         "nixpkgs": [
           "seihou",
           "nixpkgs"
         ],
-        "okf-src": "okf-src_13",
-        "openapi-hs-src": "openapi-hs-src_12",
-        "pg-migrate-src": "pg-migrate-src_13",
-        "pgmq-hs-src": "pgmq-hs-src_12",
-        "relay-pagination-src": "relay-pagination-src_12",
-        "servant-openapi-hs-src": "servant-openapi-hs-src_12",
-        "settei-src": "settei-src_12",
-        "shibuya-src": "shibuya-src_13",
-        "shikumi-src": "shikumi-src_12",
+        "okf-src": "okf-src_15",
+        "openapi-hs-src": "openapi-hs-src_14",
+        "pg-migrate-src": "pg-migrate-src_15",
+        "pgmq-hs-src": "pgmq-hs-src_14",
+        "relay-pagination-src": "relay-pagination-src_14",
+        "servant-openapi-hs-src": "servant-openapi-hs-src_14",
+        "settei-src": "settei-src_14",
+        "shibuya-src": "shibuya-src_15",
+        "shikumi-src": "shikumi-src_14",
         "treefmt-nix": [
           "seihou",
           "haskell-nix",
@@ -1265,9 +1565,9 @@
         "type": "github"
       }
     },
-    "haskell-nix_13": {
+    "haskell-nix_15": {
       "inputs": {
-        "baikai-src": "baikai-src_14",
+        "baikai-src": "baikai-src_16",
         "flake-parts": [
           "shiki",
           "haskell-nix",
@@ -1278,33 +1578,33 @@
           "shiki",
           "haskell-nix-dev"
         ],
-        "heni-src": "heni-src_6",
-        "hinagata-src": "hinagata-src_6",
-        "keiki-src": "keiki-src_13",
-        "keiro-src": "keiro-src_14",
-        "kioku-src": "kioku-src_13",
-        "kiroku-src": "kiroku-src_14",
+        "heni-src": "heni-src_8",
+        "hinagata-src": "hinagata-src_8",
+        "keiki-src": "keiki-src_15",
+        "keiro-src": "keiro-src_16",
+        "kioku-src": "kioku-src_15",
+        "kiroku-src": "kiroku-src_16",
         "nixpkgs": [
           "shiki",
           "nixpkgs"
         ],
-        "okf-src": "okf-src_14",
-        "openapi-hs-src": "openapi-hs-src_13",
-        "pg-migrate-src": "pg-migrate-src_14",
-        "pgmq-hs-src": "pgmq-hs-src_13",
-        "relay-pagination-src": "relay-pagination-src_13",
-        "servant-openapi-hs-src": "servant-openapi-hs-src_13",
-        "settei-src": "settei-src_13",
-        "shibuya-src": "shibuya-src_14",
-        "shikumi-src": "shikumi-src_13",
-        "shoko-src": "shoko-src_6",
+        "okf-src": "okf-src_16",
+        "openapi-hs-src": "openapi-hs-src_15",
+        "pg-migrate-src": "pg-migrate-src_16",
+        "pgmq-hs-src": "pgmq-hs-src_15",
+        "relay-pagination-src": "relay-pagination-src_15",
+        "servant-openapi-hs-src": "servant-openapi-hs-src_15",
+        "settei-src": "settei-src_15",
+        "shibuya-src": "shibuya-src_16",
+        "shikumi-src": "shikumi-src_15",
+        "shoko-src": "shoko-src_8",
         "treefmt-nix": [
           "shiki",
           "haskell-nix",
           "haskell-nix-dev",
           "treefmt-nix"
         ],
-        "typesafe-hs-src": "typesafe-hs-src_6"
+        "typesafe-hs-src": "typesafe-hs-src_8"
       },
       "locked": {
         "lastModified": 1793129411,
@@ -1321,9 +1621,9 @@
         "type": "github"
       }
     },
-    "haskell-nix_14": {
+    "haskell-nix_16": {
       "inputs": {
-        "baikai-src": "baikai-src_15",
+        "baikai-src": "baikai-src_17",
         "flake-parts": [
           "shiki",
           "okf",
@@ -1336,27 +1636,27 @@
           "okf",
           "haskell-nix-dev"
         ],
-        "heni-src": "heni-src_7",
-        "hinagata-src": "hinagata-src_7",
-        "keiki-src": "keiki-src_14",
-        "keiro-src": "keiro-src_15",
-        "kioku-src": "kioku-src_14",
-        "kiroku-src": "kiroku-src_15",
+        "heni-src": "heni-src_9",
+        "hinagata-src": "hinagata-src_9",
+        "keiki-src": "keiki-src_16",
+        "keiro-src": "keiro-src_17",
+        "kioku-src": "kioku-src_16",
+        "kiroku-src": "kiroku-src_17",
         "nixpkgs": [
           "shiki",
           "okf",
           "nixpkgs"
         ],
-        "okf-src": "okf-src_15",
-        "openapi-hs-src": "openapi-hs-src_14",
-        "pg-migrate-src": "pg-migrate-src_15",
-        "pgmq-hs-src": "pgmq-hs-src_14",
-        "relay-pagination-src": "relay-pagination-src_14",
-        "servant-openapi-hs-src": "servant-openapi-hs-src_14",
-        "settei-src": "settei-src_14",
-        "shibuya-src": "shibuya-src_15",
-        "shikumi-src": "shikumi-src_14",
-        "shoko-src": "shoko-src_7",
+        "okf-src": "okf-src_17",
+        "openapi-hs-src": "openapi-hs-src_16",
+        "pg-migrate-src": "pg-migrate-src_17",
+        "pgmq-hs-src": "pgmq-hs-src_16",
+        "relay-pagination-src": "relay-pagination-src_16",
+        "servant-openapi-hs-src": "servant-openapi-hs-src_16",
+        "settei-src": "settei-src_16",
+        "shibuya-src": "shibuya-src_17",
+        "shikumi-src": "shikumi-src_16",
+        "shoko-src": "shoko-src_9",
         "treefmt-nix": [
           "shiki",
           "okf",
@@ -1364,7 +1664,7 @@
           "haskell-nix-dev",
           "treefmt-nix"
         ],
-        "typesafe-hs-src": "typesafe-hs-src_7"
+        "typesafe-hs-src": "typesafe-hs-src_9"
       },
       "locked": {
         "lastModified": 1793129411,
@@ -1510,17 +1810,17 @@
         "typesafe-hs-src": "typesafe-hs-src"
       },
       "locked": {
-        "lastModified": 1793129411,
-        "narHash": "sha256-JNffLhgDb+5NtzkcNoPwrCqHN8xN+XsjtAAqlVTFKt8=",
+        "lastModified": 1795294532,
+        "narHash": "sha256-TrmVzI2k0JYgkSH10K/5STG+NZFFCZaBbwnhLO5hdJA=",
         "owner": "shinzui",
         "repo": "haskell-nix",
-        "rev": "dedd4d81589e99d97137eb36f88423c70c7d69f5",
+        "rev": "d6195ae3bb0f89ec26163dc2eba5ce9ffebb162e",
         "type": "github"
       },
       "original": {
         "owner": "shinzui",
         "repo": "haskell-nix",
-        "rev": "dedd4d81589e99d97137eb36f88423c70c7d69f5",
+        "rev": "d6195ae3bb0f89ec26163dc2eba5ce9ffebb162e",
         "type": "github"
       }
     },
@@ -1528,13 +1828,15 @@
       "inputs": {
         "baikai-src": "baikai-src_5",
         "flake-parts": [
-          "nihongo",
+          "mori",
+          "okf",
           "haskell-nix",
           "haskell-nix-dev",
           "flake-parts"
         ],
         "haskell-nix-dev": [
-          "nihongo",
+          "mori",
+          "okf",
           "haskell-nix-dev"
         ],
         "heni-src": "heni-src_2",
@@ -1544,7 +1846,8 @@
         "kioku-src": "kioku-src_5",
         "kiroku-src": "kiroku-src_5",
         "nixpkgs": [
-          "nihongo",
+          "mori",
+          "okf",
           "nixpkgs"
         ],
         "okf-src": "okf-src_5",
@@ -1558,7 +1861,8 @@
         "shikumi-src": "shikumi-src_5",
         "shoko-src": "shoko-src_2",
         "treefmt-nix": [
-          "nihongo",
+          "mori",
+          "okf",
           "haskell-nix",
           "haskell-nix-dev",
           "treefmt-nix"
@@ -1584,15 +1888,15 @@
       "inputs": {
         "baikai-src": "baikai-src_6",
         "flake-parts": [
-          "nihongo",
-          "okf",
+          "mori-rei-app",
+          "rei",
           "haskell-nix",
           "haskell-nix-dev",
           "flake-parts"
         ],
         "haskell-nix-dev": [
-          "nihongo",
-          "okf",
+          "mori-rei-app",
+          "rei",
           "haskell-nix-dev"
         ],
         "heni-src": "heni-src_3",
@@ -1602,8 +1906,8 @@
         "kioku-src": "kioku-src_6",
         "kiroku-src": "kiroku-src_6",
         "nixpkgs": [
-          "nihongo",
-          "okf",
+          "mori-rei-app",
+          "rei",
           "nixpkgs"
         ],
         "okf-src": "okf-src_6",
@@ -1617,13 +1921,69 @@
         "shikumi-src": "shikumi-src_6",
         "shoko-src": "shoko-src_3",
         "treefmt-nix": [
-          "nihongo",
-          "okf",
+          "mori-rei-app",
+          "rei",
           "haskell-nix",
           "haskell-nix-dev",
           "treefmt-nix"
         ],
         "typesafe-hs-src": "typesafe-hs-src_3"
+      },
+      "locked": {
+        "lastModified": 1794190879,
+        "narHash": "sha256-SUuVXujaADGTIFwFMjbj2UvRG8Gh2DDUeI7tZ/k81Es=",
+        "owner": "shinzui",
+        "repo": "haskell-nix",
+        "rev": "4c09c0d4c1b11c5799598df6153605cec2aa05ff",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "haskell-nix",
+        "rev": "4c09c0d4c1b11c5799598df6153605cec2aa05ff",
+        "type": "github"
+      }
+    },
+    "haskell-nix_7": {
+      "inputs": {
+        "baikai-src": "baikai-src_7",
+        "flake-parts": [
+          "nihongo",
+          "haskell-nix",
+          "haskell-nix-dev",
+          "flake-parts"
+        ],
+        "haskell-nix-dev": [
+          "nihongo",
+          "haskell-nix-dev"
+        ],
+        "heni-src": "heni-src_4",
+        "hinagata-src": "hinagata-src_4",
+        "keiki-src": "keiki-src_7",
+        "keiro-src": "keiro-src_7",
+        "kioku-src": "kioku-src_7",
+        "kiroku-src": "kiroku-src_7",
+        "nixpkgs": [
+          "nihongo",
+          "nixpkgs"
+        ],
+        "okf-src": "okf-src_7",
+        "openapi-hs-src": "openapi-hs-src_7",
+        "pg-migrate-src": "pg-migrate-src_7",
+        "pgmq-hs-src": "pgmq-hs-src_7",
+        "relay-pagination-src": "relay-pagination-src_7",
+        "servant-openapi-hs-src": "servant-openapi-hs-src_7",
+        "settei-src": "settei-src_7",
+        "shibuya-src": "shibuya-src_7",
+        "shikumi-src": "shikumi-src_7",
+        "shoko-src": "shoko-src_4",
+        "treefmt-nix": [
+          "nihongo",
+          "haskell-nix",
+          "haskell-nix-dev",
+          "treefmt-nix"
+        ],
+        "typesafe-hs-src": "typesafe-hs-src_4"
       },
       "locked": {
         "lastModified": 1793129411,
@@ -1640,9 +2000,69 @@
         "type": "github"
       }
     },
-    "haskell-nix_7": {
+    "haskell-nix_8": {
       "inputs": {
-        "baikai-src": "baikai-src_7",
+        "baikai-src": "baikai-src_8",
+        "flake-parts": [
+          "nihongo",
+          "okf",
+          "haskell-nix",
+          "haskell-nix-dev",
+          "flake-parts"
+        ],
+        "haskell-nix-dev": [
+          "nihongo",
+          "okf",
+          "haskell-nix-dev"
+        ],
+        "heni-src": "heni-src_5",
+        "hinagata-src": "hinagata-src_5",
+        "keiki-src": "keiki-src_8",
+        "keiro-src": "keiro-src_8",
+        "kioku-src": "kioku-src_8",
+        "kiroku-src": "kiroku-src_8",
+        "nixpkgs": [
+          "nihongo",
+          "okf",
+          "nixpkgs"
+        ],
+        "okf-src": "okf-src_8",
+        "openapi-hs-src": "openapi-hs-src_8",
+        "pg-migrate-src": "pg-migrate-src_8",
+        "pgmq-hs-src": "pgmq-hs-src_8",
+        "relay-pagination-src": "relay-pagination-src_8",
+        "servant-openapi-hs-src": "servant-openapi-hs-src_8",
+        "settei-src": "settei-src_8",
+        "shibuya-src": "shibuya-src_8",
+        "shikumi-src": "shikumi-src_8",
+        "shoko-src": "shoko-src_5",
+        "treefmt-nix": [
+          "nihongo",
+          "okf",
+          "haskell-nix",
+          "haskell-nix-dev",
+          "treefmt-nix"
+        ],
+        "typesafe-hs-src": "typesafe-hs-src_5"
+      },
+      "locked": {
+        "lastModified": 1793129411,
+        "narHash": "sha256-JNffLhgDb+5NtzkcNoPwrCqHN8xN+XsjtAAqlVTFKt8=",
+        "owner": "shinzui",
+        "repo": "haskell-nix",
+        "rev": "dedd4d81589e99d97137eb36f88423c70c7d69f5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "haskell-nix",
+        "rev": "dedd4d81589e99d97137eb36f88423c70c7d69f5",
+        "type": "github"
+      }
+    },
+    "haskell-nix_9": {
+      "inputs": {
+        "baikai-src": "baikai-src_9",
         "flake-parts": [
           "notion-cli",
           "haskell-nix",
@@ -1653,23 +2073,23 @@
           "notion-cli",
           "haskell-nix-dev"
         ],
-        "keiki-src": "keiki-src_7",
-        "keiro-src": "keiro-src_7",
-        "kioku-src": "kioku-src_7",
-        "kiroku-src": "kiroku-src_7",
+        "keiki-src": "keiki-src_9",
+        "keiro-src": "keiro-src_9",
+        "kioku-src": "kioku-src_9",
+        "kiroku-src": "kiroku-src_9",
         "nixpkgs": [
           "notion-cli",
           "nixpkgs"
         ],
-        "okf-src": "okf-src_7",
-        "openapi-hs-src": "openapi-hs-src_7",
-        "pg-migrate-src": "pg-migrate-src_7",
-        "pgmq-hs-src": "pgmq-hs-src_7",
-        "relay-pagination-src": "relay-pagination-src_7",
-        "servant-openapi-hs-src": "servant-openapi-hs-src_7",
-        "settei-src": "settei-src_7",
-        "shibuya-src": "shibuya-src_7",
-        "shikumi-src": "shikumi-src_7",
+        "okf-src": "okf-src_9",
+        "openapi-hs-src": "openapi-hs-src_9",
+        "pg-migrate-src": "pg-migrate-src_9",
+        "pgmq-hs-src": "pgmq-hs-src_9",
+        "relay-pagination-src": "relay-pagination-src_9",
+        "servant-openapi-hs-src": "servant-openapi-hs-src_9",
+        "settei-src": "settei-src_9",
+        "shibuya-src": "shibuya-src_9",
+        "shikumi-src": "shikumi-src_9",
         "treefmt-nix": [
           "notion-cli",
           "haskell-nix",
@@ -1689,114 +2109,6 @@
         "owner": "shinzui",
         "repo": "haskell-nix",
         "rev": "d13245db8a3e2c1c559185c0adf87285259b7ab2",
-        "type": "github"
-      }
-    },
-    "haskell-nix_8": {
-      "inputs": {
-        "baikai-src": "baikai-src_9",
-        "flake-parts": [
-          "notion-hub",
-          "haskell-nix",
-          "haskell-nix-dev",
-          "flake-parts"
-        ],
-        "haskell-nix-dev": [
-          "notion-hub",
-          "haskell-nix-dev"
-        ],
-        "keiki-src": "keiki-src_8",
-        "keiro-src": "keiro-src_8",
-        "kioku-src": "kioku-src_8",
-        "kiroku-src": "kiroku-src_8",
-        "nixpkgs": [
-          "notion-hub",
-          "nixpkgs"
-        ],
-        "okf-src": "okf-src_8",
-        "openapi-hs-src": "openapi-hs-src_8",
-        "pg-migrate-src": "pg-migrate-src_8",
-        "pgmq-hs-src": "pgmq-hs-src_8",
-        "relay-pagination-src": "relay-pagination-src_8",
-        "servant-openapi-hs-src": "servant-openapi-hs-src_8",
-        "settei-src": "settei-src_8",
-        "shibuya-src": "shibuya-src_8",
-        "shikumi-src": "shikumi-src_8",
-        "treefmt-nix": [
-          "notion-hub",
-          "haskell-nix",
-          "haskell-nix-dev",
-          "treefmt-nix"
-        ]
-      },
-      "locked": {
-        "lastModified": 1792018113,
-        "narHash": "sha256-6MJUN1k2CxScOsHgXiHo3oGRt3Qwv+Pzk9EHEgRo1jc=",
-        "owner": "shinzui",
-        "repo": "haskell-nix",
-        "rev": "5cb50cab752945d1a0278c9347edaa5918f6d158",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "haskell-nix",
-        "rev": "5cb50cab752945d1a0278c9347edaa5918f6d158",
-        "type": "github"
-      }
-    },
-    "haskell-nix_9": {
-      "inputs": {
-        "baikai-src": "baikai-src_10",
-        "flake-parts": [
-          "okf",
-          "haskell-nix",
-          "haskell-nix-dev",
-          "flake-parts"
-        ],
-        "haskell-nix-dev": [
-          "okf",
-          "haskell-nix-dev"
-        ],
-        "heni-src": "heni-src_4",
-        "hinagata-src": "hinagata-src_4",
-        "keiki-src": "keiki-src_9",
-        "keiro-src": "keiro-src_10",
-        "kioku-src": "kioku-src_9",
-        "kiroku-src": "kiroku-src_10",
-        "nixpkgs": [
-          "okf",
-          "nixpkgs"
-        ],
-        "okf-src": "okf-src_10",
-        "openapi-hs-src": "openapi-hs-src_9",
-        "pg-migrate-src": "pg-migrate-src_10",
-        "pgmq-hs-src": "pgmq-hs-src_9",
-        "relay-pagination-src": "relay-pagination-src_9",
-        "servant-openapi-hs-src": "servant-openapi-hs-src_9",
-        "settei-src": "settei-src_9",
-        "shibuya-src": "shibuya-src_10",
-        "shikumi-src": "shikumi-src_9",
-        "shoko-src": "shoko-src_4",
-        "treefmt-nix": [
-          "okf",
-          "haskell-nix",
-          "haskell-nix-dev",
-          "treefmt-nix"
-        ],
-        "typesafe-hs-src": "typesafe-hs-src_4"
-      },
-      "locked": {
-        "lastModified": 1793129411,
-        "narHash": "sha256-JNffLhgDb+5NtzkcNoPwrCqHN8xN+XsjtAAqlVTFKt8=",
-        "owner": "shinzui",
-        "repo": "haskell-nix",
-        "rev": "dedd4d81589e99d97137eb36f88423c70c7d69f5",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "haskell-nix",
-        "rev": "dedd4d81589e99d97137eb36f88423c70c7d69f5",
         "type": "github"
       }
     },
@@ -1897,6 +2209,38 @@
       }
     },
     "heni-src_7": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792885298,
+        "narHash": "sha256-Cs2uQGjDuXVrJr8yY6Kks8NrSpXIPSAhxmKuPnVW51I=",
+        "owner": "shinzui",
+        "repo": "heni",
+        "rev": "81696f8a2b1263312497e703bae7ac7f2139cd8b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "heni",
+        "type": "github"
+      }
+    },
+    "heni-src_8": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792885298,
+        "narHash": "sha256-Cs2uQGjDuXVrJr8yY6Kks8NrSpXIPSAhxmKuPnVW51I=",
+        "owner": "shinzui",
+        "repo": "heni",
+        "rev": "81696f8a2b1263312497e703bae7ac7f2139cd8b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "heni",
+        "type": "github"
+      }
+    },
+    "heni-src_9": {
       "flake": false,
       "locked": {
         "lastModified": 1792885298,
@@ -2024,6 +2368,38 @@
         "type": "github"
       }
     },
+    "hinagata-src_8": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792362786,
+        "narHash": "sha256-+XpiY3NpbdtHshaGAfJLVDckJcIihWTGjIzkHsdDCxA=",
+        "owner": "shinzui",
+        "repo": "hinagata",
+        "rev": "a0c1059743e5957e66e4b8cee9e485ad89471937",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "hinagata",
+        "type": "github"
+      }
+    },
+    "hinagata-src_9": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792362786,
+        "narHash": "sha256-+XpiY3NpbdtHshaGAfJLVDckJcIihWTGjIzkHsdDCxA=",
+        "owner": "shinzui",
+        "repo": "hinagata",
+        "rev": "a0c1059743e5957e66e4b8cee9e485ad89471937",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "hinagata",
+        "type": "github"
+      }
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -2048,7 +2424,7 @@
     "home-manager_10": {
       "inputs": {
         "nixpkgs": [
-          "notion-hub",
+          "notion-cli",
           "redpanda-container",
           "nixpkgs"
         ]
@@ -2071,7 +2447,7 @@
     "home-manager_11": {
       "inputs": {
         "nixpkgs": [
-          "okf",
+          "notion-hub",
           "redpanda-container",
           "nixpkgs"
         ]
@@ -2094,6 +2470,7 @@
     "home-manager_12": {
       "inputs": {
         "nixpkgs": [
+          "okf",
           "redpanda-container",
           "nixpkgs"
         ]
@@ -2116,7 +2493,6 @@
     "home-manager_13": {
       "inputs": {
         "nixpkgs": [
-          "rei",
           "redpanda-container",
           "nixpkgs"
         ]
@@ -2139,7 +2515,7 @@
     "home-manager_14": {
       "inputs": {
         "nixpkgs": [
-          "reiko",
+          "rei",
           "redpanda-container",
           "nixpkgs"
         ]
@@ -2162,7 +2538,7 @@
     "home-manager_15": {
       "inputs": {
         "nixpkgs": [
-          "seihou",
+          "reiko",
           "redpanda-container",
           "nixpkgs"
         ]
@@ -2183,6 +2559,29 @@
       }
     },
     "home-manager_16": {
+      "inputs": {
+        "nixpkgs": [
+          "seihou",
+          "redpanda-container",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1786031233,
+        "narHash": "sha256-TIDlLTLI1/pB7IqgjzcKQjpODQsZE2oII4XGG9B6KjI=",
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "7834e82588860aaf780cec1366524456a70898d7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "ref": "master",
+        "repo": "home-manager",
+        "type": "github"
+      }
+    },
+    "home-manager_17": {
       "inputs": {
         "nixpkgs": [
           "shiki",
@@ -2344,7 +2743,8 @@
     "home-manager_8": {
       "inputs": {
         "nixpkgs": [
-          "nihongo",
+          "mori-rei-app",
+          "rei",
           "redpanda-container",
           "nixpkgs"
         ]
@@ -2367,7 +2767,7 @@
     "home-manager_9": {
       "inputs": {
         "nixpkgs": [
-          "notion-cli",
+          "nihongo",
           "redpanda-container",
           "nixpkgs"
         ]
@@ -2463,11 +2863,11 @@
     "keiki-src_10": {
       "flake": false,
       "locked": {
-        "lastModified": 1791171930,
-        "narHash": "sha256-Xdo8joG7HgHKSTgaS8+v42oX7uzSDgM34aktBKntczA=",
+        "lastModified": 1789840360,
+        "narHash": "sha256-/6QqKnNfV3qCcFqeOwUuAR7uoeBe2gq+5WW05Imnetg=",
         "owner": "shinzui",
         "repo": "keiki",
-        "rev": "b6a60c25ad5cdaa50c79d7592790a1b073ba7846",
+        "rev": "3ed37eb08bde38ab8af8c0855d9e8cca87db7f4e",
         "type": "github"
       },
       "original": {
@@ -2479,11 +2879,11 @@
     "keiki-src_11": {
       "flake": false,
       "locked": {
-        "lastModified": 1789840360,
-        "narHash": "sha256-/6QqKnNfV3qCcFqeOwUuAR7uoeBe2gq+5WW05Imnetg=",
+        "lastModified": 1791171930,
+        "narHash": "sha256-Xdo8joG7HgHKSTgaS8+v42oX7uzSDgM34aktBKntczA=",
         "owner": "shinzui",
         "repo": "keiki",
-        "rev": "3ed37eb08bde38ab8af8c0855d9e8cca87db7f4e",
+        "rev": "b6a60c25ad5cdaa50c79d7592790a1b073ba7846",
         "type": "github"
       },
       "original": {
@@ -2493,22 +2893,6 @@
       }
     },
     "keiki-src_12": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1789840360,
-        "narHash": "sha256-/6QqKnNfV3qCcFqeOwUuAR7uoeBe2gq+5WW05Imnetg=",
-        "owner": "shinzui",
-        "repo": "keiki",
-        "rev": "3ed37eb08bde38ab8af8c0855d9e8cca87db7f4e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "keiki",
-        "type": "github"
-      }
-    },
-    "keiki-src_13": {
       "flake": false,
       "locked": {
         "lastModified": 1791171930,
@@ -2524,7 +2908,55 @@
         "type": "github"
       }
     },
+    "keiki-src_13": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1789840360,
+        "narHash": "sha256-/6QqKnNfV3qCcFqeOwUuAR7uoeBe2gq+5WW05Imnetg=",
+        "owner": "shinzui",
+        "repo": "keiki",
+        "rev": "3ed37eb08bde38ab8af8c0855d9e8cca87db7f4e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "keiki",
+        "type": "github"
+      }
+    },
     "keiki-src_14": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1789840360,
+        "narHash": "sha256-/6QqKnNfV3qCcFqeOwUuAR7uoeBe2gq+5WW05Imnetg=",
+        "owner": "shinzui",
+        "repo": "keiki",
+        "rev": "3ed37eb08bde38ab8af8c0855d9e8cca87db7f4e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "keiki",
+        "type": "github"
+      }
+    },
+    "keiki-src_15": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791171930,
+        "narHash": "sha256-Xdo8joG7HgHKSTgaS8+v42oX7uzSDgM34aktBKntczA=",
+        "owner": "shinzui",
+        "repo": "keiki",
+        "rev": "b6a60c25ad5cdaa50c79d7592790a1b073ba7846",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "keiki",
+        "type": "github"
+      }
+    },
+    "keiki-src_16": {
       "flake": false,
       "locked": {
         "lastModified": 1791171930,
@@ -2623,11 +3055,11 @@
     "keiki-src_7": {
       "flake": false,
       "locked": {
-        "lastModified": 1789840360,
-        "narHash": "sha256-/6QqKnNfV3qCcFqeOwUuAR7uoeBe2gq+5WW05Imnetg=",
+        "lastModified": 1791171930,
+        "narHash": "sha256-Xdo8joG7HgHKSTgaS8+v42oX7uzSDgM34aktBKntczA=",
         "owner": "shinzui",
         "repo": "keiki",
-        "rev": "3ed37eb08bde38ab8af8c0855d9e8cca87db7f4e",
+        "rev": "b6a60c25ad5cdaa50c79d7592790a1b073ba7846",
         "type": "github"
       },
       "original": {
@@ -2639,11 +3071,11 @@
     "keiki-src_8": {
       "flake": false,
       "locked": {
-        "lastModified": 1789840360,
-        "narHash": "sha256-/6QqKnNfV3qCcFqeOwUuAR7uoeBe2gq+5WW05Imnetg=",
+        "lastModified": 1791171930,
+        "narHash": "sha256-Xdo8joG7HgHKSTgaS8+v42oX7uzSDgM34aktBKntczA=",
         "owner": "shinzui",
         "repo": "keiki",
-        "rev": "3ed37eb08bde38ab8af8c0855d9e8cca87db7f4e",
+        "rev": "b6a60c25ad5cdaa50c79d7592790a1b073ba7846",
         "type": "github"
       },
       "original": {
@@ -2655,11 +3087,11 @@
     "keiki-src_9": {
       "flake": false,
       "locked": {
-        "lastModified": 1791171930,
-        "narHash": "sha256-Xdo8joG7HgHKSTgaS8+v42oX7uzSDgM34aktBKntczA=",
+        "lastModified": 1789840360,
+        "narHash": "sha256-/6QqKnNfV3qCcFqeOwUuAR7uoeBe2gq+5WW05Imnetg=",
         "owner": "shinzui",
         "repo": "keiki",
-        "rev": "b6a60c25ad5cdaa50c79d7592790a1b073ba7846",
+        "rev": "3ed37eb08bde38ab8af8c0855d9e8cca87db7f4e",
         "type": "github"
       },
       "original": {
@@ -2687,6 +3119,39 @@
     "keiro-src_10": {
       "flake": false,
       "locked": {
+        "lastModified": 1792010775,
+        "narHash": "sha256-0UpFsMdhX6xnNKfISl9/YCmsDJvjLo0OMODkt/Yq/2w=",
+        "owner": "shinzui",
+        "repo": "keiro",
+        "rev": "e6ef560b0a8db0dc091d0f8d7da1bb08c29155be",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "keiro",
+        "type": "github"
+      }
+    },
+    "keiro-src_11": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792010775,
+        "narHash": "sha256-0UpFsMdhX6xnNKfISl9/YCmsDJvjLo0OMODkt/Yq/2w=",
+        "owner": "shinzui",
+        "repo": "keiro",
+        "rev": "e6ef560b0a8db0dc091d0f8d7da1bb08c29155be",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "keiro",
+        "rev": "e6ef560b0a8db0dc091d0f8d7da1bb08c29155be",
+        "type": "github"
+      }
+    },
+    "keiro-src_12": {
+      "flake": false,
+      "locked": {
         "lastModified": 1793124937,
         "narHash": "sha256-BIYoEQPsq2sSlYJuY4WLe5LS81y9scYx3pPL0nvo+aM=",
         "owner": "shinzui",
@@ -2700,7 +3165,7 @@
         "type": "github"
       }
     },
-    "keiro-src_11": {
+    "keiro-src_13": {
       "flake": false,
       "locked": {
         "lastModified": 1795057810,
@@ -2716,39 +3181,39 @@
         "type": "github"
       }
     },
-    "keiro-src_12": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1792010775,
-        "narHash": "sha256-0UpFsMdhX6xnNKfISl9/YCmsDJvjLo0OMODkt/Yq/2w=",
-        "owner": "shinzui",
-        "repo": "keiro",
-        "rev": "e6ef560b0a8db0dc091d0f8d7da1bb08c29155be",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "keiro",
-        "type": "github"
-      }
-    },
-    "keiro-src_13": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1792010775,
-        "narHash": "sha256-0UpFsMdhX6xnNKfISl9/YCmsDJvjLo0OMODkt/Yq/2w=",
-        "owner": "shinzui",
-        "repo": "keiro",
-        "rev": "e6ef560b0a8db0dc091d0f8d7da1bb08c29155be",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "keiro",
-        "type": "github"
-      }
-    },
     "keiro-src_14": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792010775,
+        "narHash": "sha256-0UpFsMdhX6xnNKfISl9/YCmsDJvjLo0OMODkt/Yq/2w=",
+        "owner": "shinzui",
+        "repo": "keiro",
+        "rev": "e6ef560b0a8db0dc091d0f8d7da1bb08c29155be",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "keiro",
+        "type": "github"
+      }
+    },
+    "keiro-src_15": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792010775,
+        "narHash": "sha256-0UpFsMdhX6xnNKfISl9/YCmsDJvjLo0OMODkt/Yq/2w=",
+        "owner": "shinzui",
+        "repo": "keiro",
+        "rev": "e6ef560b0a8db0dc091d0f8d7da1bb08c29155be",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "keiro",
+        "type": "github"
+      }
+    },
+    "keiro-src_16": {
       "flake": false,
       "locked": {
         "lastModified": 1793124937,
@@ -2764,7 +3229,7 @@
         "type": "github"
       }
     },
-    "keiro-src_15": {
+    "keiro-src_17": {
       "flake": false,
       "locked": {
         "lastModified": 1793124937,
@@ -2815,11 +3280,11 @@
     "keiro-src_4": {
       "flake": false,
       "locked": {
-        "lastModified": 1793124937,
-        "narHash": "sha256-BIYoEQPsq2sSlYJuY4WLe5LS81y9scYx3pPL0nvo+aM=",
+        "lastModified": 1795057810,
+        "narHash": "sha256-ZqtLb/WyOWt9wCDmXNIapG3GVihzC9x1jA/+ULkSw4k=",
         "owner": "shinzui",
         "repo": "keiro",
-        "rev": "b28201f2063fa4f6dcb724cbf474959107e36b74",
+        "rev": "b08c775fdf882ef07d9c100ea3a934847ca43565",
         "type": "github"
       },
       "original": {
@@ -2847,6 +3312,22 @@
     "keiro-src_6": {
       "flake": false,
       "locked": {
+        "lastModified": 1793906349,
+        "narHash": "sha256-XnQ6gBx7HKxjXGQsJ9ifNSRpW/58geXPOetIZ9Y8bfM=",
+        "owner": "shinzui",
+        "repo": "keiro",
+        "rev": "ec47c9228e14fbaa7f786503f95228a0fa295024",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "keiro",
+        "type": "github"
+      }
+    },
+    "keiro-src_7": {
+      "flake": false,
+      "locked": {
         "lastModified": 1793124937,
         "narHash": "sha256-BIYoEQPsq2sSlYJuY4WLe5LS81y9scYx3pPL0nvo+aM=",
         "owner": "shinzui",
@@ -2860,30 +3341,14 @@
         "type": "github"
       }
     },
-    "keiro-src_7": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1792010775,
-        "narHash": "sha256-0UpFsMdhX6xnNKfISl9/YCmsDJvjLo0OMODkt/Yq/2w=",
-        "owner": "shinzui",
-        "repo": "keiro",
-        "rev": "e6ef560b0a8db0dc091d0f8d7da1bb08c29155be",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "keiro",
-        "type": "github"
-      }
-    },
     "keiro-src_8": {
       "flake": false,
       "locked": {
-        "lastModified": 1792010775,
-        "narHash": "sha256-0UpFsMdhX6xnNKfISl9/YCmsDJvjLo0OMODkt/Yq/2w=",
+        "lastModified": 1793124937,
+        "narHash": "sha256-BIYoEQPsq2sSlYJuY4WLe5LS81y9scYx3pPL0nvo+aM=",
         "owner": "shinzui",
         "repo": "keiro",
-        "rev": "e6ef560b0a8db0dc091d0f8d7da1bb08c29155be",
+        "rev": "b28201f2063fa4f6dcb724cbf474959107e36b74",
         "type": "github"
       },
       "original": {
@@ -2905,7 +3370,6 @@
       "original": {
         "owner": "shinzui",
         "repo": "keiro",
-        "rev": "e6ef560b0a8db0dc091d0f8d7da1bb08c29155be",
         "type": "github"
       }
     },
@@ -2984,6 +3448,38 @@
     "kioku-src_10": {
       "flake": false,
       "locked": {
+        "lastModified": 1792016688,
+        "narHash": "sha256-xcQyMf3/PHowLSsZhe40GhSgBT2AYjFdEQ7q5PjDynY=",
+        "owner": "shinzui",
+        "repo": "kioku",
+        "rev": "79bf8b963a285ed2bbb852dd5889af47fc325c23",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "kioku",
+        "type": "github"
+      }
+    },
+    "kioku-src_11": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792456524,
+        "narHash": "sha256-SfNh4bVDqAJWwaUFHDFDGQeWHbI7ZkfYoxf/xeMyUt8=",
+        "owner": "shinzui",
+        "repo": "kioku",
+        "rev": "b0c1ae11daded6a1ac7d7f7dd20b495e5a5a3ca4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "kioku",
+        "type": "github"
+      }
+    },
+    "kioku-src_12": {
+      "flake": false,
+      "locked": {
         "lastModified": 1795292461,
         "narHash": "sha256-fvEBI5C3qqZcGKhncmJ/nOL6quk/tS9OrWmKqpbw8xg=",
         "owner": "shinzui",
@@ -2997,7 +3493,7 @@
         "type": "github"
       }
     },
-    "kioku-src_11": {
+    "kioku-src_13": {
       "flake": false,
       "locked": {
         "lastModified": 1792153673,
@@ -3013,39 +3509,39 @@
         "type": "github"
       }
     },
-    "kioku-src_12": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1792456524,
-        "narHash": "sha256-SfNh4bVDqAJWwaUFHDFDGQeWHbI7ZkfYoxf/xeMyUt8=",
-        "owner": "shinzui",
-        "repo": "kioku",
-        "rev": "b0c1ae11daded6a1ac7d7f7dd20b495e5a5a3ca4",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "kioku",
-        "type": "github"
-      }
-    },
-    "kioku-src_13": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1792456524,
-        "narHash": "sha256-SfNh4bVDqAJWwaUFHDFDGQeWHbI7ZkfYoxf/xeMyUt8=",
-        "owner": "shinzui",
-        "repo": "kioku",
-        "rev": "b0c1ae11daded6a1ac7d7f7dd20b495e5a5a3ca4",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "kioku",
-        "type": "github"
-      }
-    },
     "kioku-src_14": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792456524,
+        "narHash": "sha256-SfNh4bVDqAJWwaUFHDFDGQeWHbI7ZkfYoxf/xeMyUt8=",
+        "owner": "shinzui",
+        "repo": "kioku",
+        "rev": "b0c1ae11daded6a1ac7d7f7dd20b495e5a5a3ca4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "kioku",
+        "type": "github"
+      }
+    },
+    "kioku-src_15": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792456524,
+        "narHash": "sha256-SfNh4bVDqAJWwaUFHDFDGQeWHbI7ZkfYoxf/xeMyUt8=",
+        "owner": "shinzui",
+        "repo": "kioku",
+        "rev": "b0c1ae11daded6a1ac7d7f7dd20b495e5a5a3ca4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "kioku",
+        "type": "github"
+      }
+    },
+    "kioku-src_16": {
       "flake": false,
       "locked": {
         "lastModified": 1792456524,
@@ -3096,11 +3592,11 @@
     "kioku-src_4": {
       "flake": false,
       "locked": {
-        "lastModified": 1792456524,
-        "narHash": "sha256-SfNh4bVDqAJWwaUFHDFDGQeWHbI7ZkfYoxf/xeMyUt8=",
+        "lastModified": 1795292461,
+        "narHash": "sha256-fvEBI5C3qqZcGKhncmJ/nOL6quk/tS9OrWmKqpbw8xg=",
         "owner": "shinzui",
         "repo": "kioku",
-        "rev": "b0c1ae11daded6a1ac7d7f7dd20b495e5a5a3ca4",
+        "rev": "545fa1c8964676e53dcd426005bf917ed7811082",
         "type": "github"
       },
       "original": {
@@ -3128,11 +3624,11 @@
     "kioku-src_6": {
       "flake": false,
       "locked": {
-        "lastModified": 1792456524,
-        "narHash": "sha256-SfNh4bVDqAJWwaUFHDFDGQeWHbI7ZkfYoxf/xeMyUt8=",
+        "lastModified": 1794179315,
+        "narHash": "sha256-TynB6xOIWZPQIa7musGMgx2SRAuo4xKAHeaqtD+pSJU=",
         "owner": "shinzui",
         "repo": "kioku",
-        "rev": "b0c1ae11daded6a1ac7d7f7dd20b495e5a5a3ca4",
+        "rev": "ac4393d5d41353d361c72af7edcc2c5cee825f23",
         "type": "github"
       },
       "original": {
@@ -3160,11 +3656,11 @@
     "kioku-src_8": {
       "flake": false,
       "locked": {
-        "lastModified": 1792016688,
-        "narHash": "sha256-xcQyMf3/PHowLSsZhe40GhSgBT2AYjFdEQ7q5PjDynY=",
+        "lastModified": 1792456524,
+        "narHash": "sha256-SfNh4bVDqAJWwaUFHDFDGQeWHbI7ZkfYoxf/xeMyUt8=",
         "owner": "shinzui",
         "repo": "kioku",
-        "rev": "79bf8b963a285ed2bbb852dd5889af47fc325c23",
+        "rev": "b0c1ae11daded6a1ac7d7f7dd20b495e5a5a3ca4",
         "type": "github"
       },
       "original": {
@@ -3208,6 +3704,39 @@
     "kiroku-src_10": {
       "flake": false,
       "locked": {
+        "lastModified": 1791832883,
+        "narHash": "sha256-VUtT3gjNwbyTK+8Nbd1xai4pUK3Bp40U86S9h03b4I0=",
+        "owner": "shinzui",
+        "repo": "kiroku",
+        "rev": "76ffe79804e88feed5bc5fc07e2f43fb2a71b9a5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "kiroku",
+        "type": "github"
+      }
+    },
+    "kiroku-src_11": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791735066,
+        "narHash": "sha256-3ZJKQSVktjQznC7Vf/Fl3jDwf+te4lyG1hmgPxgBJZ4=",
+        "owner": "shinzui",
+        "repo": "kiroku",
+        "rev": "7394055de458bef8f6ec2e68231f3ca7932bb9be",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "kiroku",
+        "rev": "7394055de458bef8f6ec2e68231f3ca7932bb9be",
+        "type": "github"
+      }
+    },
+    "kiroku-src_12": {
+      "flake": false,
+      "locked": {
         "lastModified": 1793118232,
         "narHash": "sha256-lwyKZ0xyoOxku1YfDaurFLZsTRgh7/QViR635yDtKKI=",
         "owner": "shinzui",
@@ -3221,7 +3750,7 @@
         "type": "github"
       }
     },
-    "kiroku-src_11": {
+    "kiroku-src_13": {
       "flake": false,
       "locked": {
         "lastModified": 1794673845,
@@ -3237,7 +3766,7 @@
         "type": "github"
       }
     },
-    "kiroku-src_12": {
+    "kiroku-src_14": {
       "flake": false,
       "locked": {
         "lastModified": 1791832883,
@@ -3253,7 +3782,7 @@
         "type": "github"
       }
     },
-    "kiroku-src_13": {
+    "kiroku-src_15": {
       "flake": false,
       "locked": {
         "lastModified": 1792460542,
@@ -3269,7 +3798,7 @@
         "type": "github"
       }
     },
-    "kiroku-src_14": {
+    "kiroku-src_16": {
       "flake": false,
       "locked": {
         "lastModified": 1793118232,
@@ -3285,7 +3814,7 @@
         "type": "github"
       }
     },
-    "kiroku-src_15": {
+    "kiroku-src_17": {
       "flake": false,
       "locked": {
         "lastModified": 1793118232,
@@ -3336,11 +3865,11 @@
     "kiroku-src_4": {
       "flake": false,
       "locked": {
-        "lastModified": 1793118232,
-        "narHash": "sha256-lwyKZ0xyoOxku1YfDaurFLZsTRgh7/QViR635yDtKKI=",
+        "lastModified": 1794673845,
+        "narHash": "sha256-gl1aHMZ+2kENFxzuzj+9btKvzh20FjusD7Maqly40ew=",
         "owner": "shinzui",
         "repo": "kiroku",
-        "rev": "53c43e9fbc282886841e044630bd3fb99da4f85c",
+        "rev": "a1f9423b925190058e71a1a66f2b19a1eb8113f9",
         "type": "github"
       },
       "original": {
@@ -3368,6 +3897,22 @@
     "kiroku-src_6": {
       "flake": false,
       "locked": {
+        "lastModified": 1793408841,
+        "narHash": "sha256-RLXG4h56fuQXG2FWhPLWPk4+AzLHA+i6lf23PvZayKg=",
+        "owner": "shinzui",
+        "repo": "kiroku",
+        "rev": "aa2c6abf44faf8ed6fe27fc201625d8b965cf6b4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "kiroku",
+        "type": "github"
+      }
+    },
+    "kiroku-src_7": {
+      "flake": false,
+      "locked": {
         "lastModified": 1793118232,
         "narHash": "sha256-lwyKZ0xyoOxku1YfDaurFLZsTRgh7/QViR635yDtKKI=",
         "owner": "shinzui",
@@ -3381,7 +3926,23 @@
         "type": "github"
       }
     },
-    "kiroku-src_7": {
+    "kiroku-src_8": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1793118232,
+        "narHash": "sha256-lwyKZ0xyoOxku1YfDaurFLZsTRgh7/QViR635yDtKKI=",
+        "owner": "shinzui",
+        "repo": "kiroku",
+        "rev": "53c43e9fbc282886841e044630bd3fb99da4f85c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "kiroku",
+        "type": "github"
+      }
+    },
+    "kiroku-src_9": {
       "flake": false,
       "locked": {
         "lastModified": 1792460542,
@@ -3394,39 +3955,6 @@
       "original": {
         "owner": "shinzui",
         "repo": "kiroku",
-        "type": "github"
-      }
-    },
-    "kiroku-src_8": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1791832883,
-        "narHash": "sha256-VUtT3gjNwbyTK+8Nbd1xai4pUK3Bp40U86S9h03b4I0=",
-        "owner": "shinzui",
-        "repo": "kiroku",
-        "rev": "76ffe79804e88feed5bc5fc07e2f43fb2a71b9a5",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "kiroku",
-        "type": "github"
-      }
-    },
-    "kiroku-src_9": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1791735066,
-        "narHash": "sha256-3ZJKQSVktjQznC7Vf/Fl3jDwf+te4lyG1hmgPxgBJZ4=",
-        "owner": "shinzui",
-        "repo": "kiroku",
-        "rev": "7394055de458bef8f6ec2e68231f3ca7932bb9be",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "kiroku",
-        "rev": "7394055de458bef8f6ec2e68231f3ca7932bb9be",
         "type": "github"
       }
     },
@@ -3523,6 +4051,7 @@
           "haskell-nix-dev",
           "nixpkgs"
         ],
+        "okf": "okf",
         "pre-commit-hooks": [
           "mori",
           "haskell-nix-dev",
@@ -3536,11 +4065,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795369167,
-        "narHash": "sha256-zmh4XasE7YXacq5nQ5XBezModqPFtwvHR5VkuvAQTtc=",
+        "lastModified": 1796824146,
+        "narHash": "sha256-YP0cCexKYJR7pdEMtqBfx9POWaMIg6RVEYVTtqI+Uq4=",
         "owner": "shinzui",
         "repo": "mori",
-        "rev": "f2fe565eeac24631b7ecbe99f2baa583e4515200",
+        "rev": "dbbaf01ef40de4471cee8abea11b71856a88e976",
         "type": "github"
       },
       "original": {
@@ -3579,12 +4108,15 @@
           "haskell-nix"
         ],
         "haskell-nix-dev": [
+          "mori-rei-app",
+          "rei",
           "haskell-nix-dev"
         ],
         "mori-app-src": "mori-app-src",
         "mori-src": "mori-src_2",
         "nixpkgs": [
-          "haskell-nix-dev",
+          "mori-rei-app",
+          "rei",
           "nixpkgs"
         ],
         "pre-commit-hooks": [
@@ -3593,9 +4125,7 @@
           "pre-commit-hooks"
         ],
         "redpanda-container": "redpanda-container_4",
-        "rei": [
-          "rei"
-        ],
+        "rei": "rei",
         "treefmt-nix": [
           "mori-rei-app",
           "rei",
@@ -3654,10 +4184,10 @@
     "mori-ui": {
       "inputs": {
         "bun2nix": "bun2nix_4",
-        "flake-parts": "flake-parts_8",
-        "nix2container": "nix2container_3",
-        "nixpkgs": "nixpkgs_6",
-        "pre-commit-hooks": "pre-commit-hooks_4"
+        "flake-parts": "flake-parts_9",
+        "nix2container": "nix2container_4",
+        "nixpkgs": "nixpkgs_8",
+        "pre-commit-hooks": "pre-commit-hooks_5"
       },
       "locked": {
         "lastModified": 1795380465,
@@ -3680,23 +4210,23 @@
           "haskell-nix-dev",
           "flake-parts"
         ],
-        "haskell-nix": "haskell-nix_5",
+        "haskell-nix": "haskell-nix_7",
         "haskell-nix-dev": [
           "haskell-nix-dev"
         ],
         "kanjivg-src": "kanjivg-src",
-        "nix2container": "nix2container_4",
+        "nix2container": "nix2container_5",
         "nixpkgs": [
           "haskell-nix-dev",
           "nixpkgs"
         ],
-        "okf": "okf",
+        "okf": "okf_2",
         "pre-commit-hooks": [
           "nihongo",
           "haskell-nix-dev",
           "pre-commit-hooks"
         ],
-        "redpanda-container": "redpanda-container_5",
+        "redpanda-container": "redpanda-container_6",
         "treefmt-nix": [
           "nihongo",
           "haskell-nix-dev",
@@ -3781,8 +4311,8 @@
     },
     "nix-neovimplugins": {
       "inputs": {
-        "flake-utils": "flake-utils_2",
-        "nixpkgs": "nixpkgs_7",
+        "flake-utils": "flake-utils_3",
+        "nixpkgs": "nixpkgs_9",
         "poetry2nix": "poetry2nix"
       },
       "locked": {
@@ -3846,7 +4376,8 @@
     "nix2container_3": {
       "inputs": {
         "nixpkgs": [
-          "mori-ui",
+          "mori-rei-app",
+          "rei",
           "nixpkgs"
         ]
       },
@@ -3868,7 +4399,7 @@
     "nix2container_4": {
       "inputs": {
         "nixpkgs": [
-          "nihongo",
+          "mori-ui",
           "nixpkgs"
         ]
       },
@@ -3890,7 +4421,7 @@
     "nix2container_5": {
       "inputs": {
         "nixpkgs": [
-          "okf",
+          "nihongo",
           "nixpkgs"
         ]
       },
@@ -3912,7 +4443,7 @@
     "nix2container_6": {
       "inputs": {
         "nixpkgs": [
-          "rei",
+          "okf",
           "nixpkgs"
         ]
       },
@@ -3932,6 +4463,28 @@
       }
     },
     "nix2container_7": {
+      "inputs": {
+        "nixpkgs": [
+          "rei",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1790160110,
+        "narHash": "sha256-B/YSNS4NKubJ2oZZ395ZksuCGOun89reJtJMOCaM+WY=",
+        "owner": "nlewo",
+        "repo": "nix2container",
+        "rev": "e503eb81630a0c5d7ec244e08e0733650235d8f1",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nlewo",
+        "repo": "nix2container",
+        "rev": "e503eb81630a0c5d7ec244e08e0733650235d8f1",
+        "type": "github"
+      }
+    },
+    "nix2container_8": {
       "inputs": {
         "nixpkgs": [
           "shiki",
@@ -4017,6 +4570,70 @@
     },
     "nixpkgs_10": {
       "locked": {
+        "lastModified": 1739482815,
+        "narHash": "sha256-/5Lwtmp/8j+ro32gXzitucSdyjJ6QehfJCL58WNA7N0=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "ba0939c506a03c60a765cd7f7c43794816540eec",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_11": {
+      "locked": {
+        "lastModified": 1789012029,
+        "narHash": "sha256-1CBkBf+Nhggykzlx0jvXrj5rk20btl+tK8Fa8Ml/BL4=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "d5dfd8e6716dde34398bc14bc87c10dece9c8c68",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "d5dfd8e6716dde34398bc14bc87c10dece9c8c68",
+        "type": "github"
+      }
+    },
+    "nixpkgs_12": {
+      "locked": {
+        "lastModified": 1770107345,
+        "narHash": "sha256-tbS0Ebx2PiA1FRW8mt8oejR0qMXmziJmPaU1d4kYY9g=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "4533d9293756b63904b7238acb84ac8fe4c8c2c4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_13": {
+      "locked": {
+        "lastModified": 1789012029,
+        "narHash": "sha256-1CBkBf+Nhggykzlx0jvXrj5rk20btl+tK8Fa8Ml/BL4=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "d5dfd8e6716dde34398bc14bc87c10dece9c8c68",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "d5dfd8e6716dde34398bc14bc87c10dece9c8c68",
+        "type": "github"
+      }
+    },
+    "nixpkgs_14": {
+      "locked": {
         "lastModified": 1770107345,
         "narHash": "sha256-tbS0Ebx2PiA1FRW8mt8oejR0qMXmziJmPaU1d4kYY9g=",
         "owner": "nixos",
@@ -4095,6 +4712,38 @@
     },
     "nixpkgs_6": {
       "locked": {
+        "lastModified": 1789012029,
+        "narHash": "sha256-1CBkBf+Nhggykzlx0jvXrj5rk20btl+tK8Fa8Ml/BL4=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "d5dfd8e6716dde34398bc14bc87c10dece9c8c68",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "d5dfd8e6716dde34398bc14bc87c10dece9c8c68",
+        "type": "github"
+      }
+    },
+    "nixpkgs_7": {
+      "locked": {
+        "lastModified": 1770107345,
+        "narHash": "sha256-tbS0Ebx2PiA1FRW8mt8oejR0qMXmziJmPaU1d4kYY9g=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "4533d9293756b63904b7238acb84ac8fe4c8c2c4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_8": {
+      "locked": {
         "lastModified": 1791366222,
         "narHash": "sha256-o0N4g6uSOIppU7CGToNvGlMf5vC+B6O6ukFHKY/TKOY=",
         "owner": "NixOS",
@@ -4109,7 +4758,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_7": {
+    "nixpkgs_9": {
       "locked": {
         "lastModified": 1689844446,
         "narHash": "sha256-ud/6XYWbXFAJuTTApWyYlFtlc54NAxChS1T9Ns+qT7M=",
@@ -4125,38 +4774,6 @@
         "type": "github"
       }
     },
-    "nixpkgs_8": {
-      "locked": {
-        "lastModified": 1739482815,
-        "narHash": "sha256-/5Lwtmp/8j+ro32gXzitucSdyjJ6QehfJCL58WNA7N0=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "ba0939c506a03c60a765cd7f7c43794816540eec",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "nixpkgs-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_9": {
-      "locked": {
-        "lastModified": 1789012029,
-        "narHash": "sha256-1CBkBf+Nhggykzlx0jvXrj5rk20btl+tK8Fa8Ml/BL4=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "d5dfd8e6716dde34398bc14bc87c10dece9c8c68",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "d5dfd8e6716dde34398bc14bc87c10dece9c8c68",
-        "type": "github"
-      }
-    },
     "notion-cli": {
       "inputs": {
         "flake-parts": [
@@ -4164,7 +4781,7 @@
           "haskell-nix-dev",
           "flake-parts"
         ],
-        "haskell-nix": "haskell-nix_7",
+        "haskell-nix": "haskell-nix_9",
         "haskell-nix-dev": [
           "haskell-nix-dev"
         ],
@@ -4177,7 +4794,7 @@
           "haskell-nix-dev",
           "pre-commit-hooks"
         ],
-        "redpanda-container": "redpanda-container_6",
+        "redpanda-container": "redpanda-container_7",
         "treefmt-nix": [
           "notion-cli",
           "haskell-nix-dev",
@@ -4234,33 +4851,33 @@
     },
     "notion-hub": {
       "inputs": {
-        "baikai-src": "baikai-src_8",
+        "baikai-src": "baikai-src_10",
         "flake-parts": [
           "notion-hub",
           "haskell-nix-dev",
           "flake-parts"
         ],
-        "haskell-nix": "haskell-nix_8",
+        "haskell-nix": "haskell-nix_10",
         "haskell-nix-dev": [
           "haskell-nix-dev"
         ],
-        "keiro-src": "keiro-src_9",
-        "kiroku-src": "kiroku-src_9",
+        "keiro-src": "keiro-src_11",
+        "kiroku-src": "kiroku-src_11",
         "nixpkgs": [
           "haskell-nix-dev",
           "nixpkgs"
         ],
         "notion-cli-src": "notion-cli-src",
         "notion-client-src": "notion-client-src",
-        "okf-src": "okf-src_9",
-        "pg-migrate-src": "pg-migrate-src_9",
+        "okf-src": "okf-src_11",
+        "pg-migrate-src": "pg-migrate-src_11",
         "pre-commit-hooks": [
           "notion-hub",
           "haskell-nix-dev",
           "pre-commit-hooks"
         ],
-        "redpanda-container": "redpanda-container_7",
-        "shibuya-src": "shibuya-src_9",
+        "redpanda-container": "redpanda-container_8",
+        "shibuya-src": "shibuya-src_11",
         "tan-effectful-src": "tan-effectful-src",
         "treefmt-nix": [
           "notion-hub",
@@ -4286,38 +4903,38 @@
     "okf": {
       "inputs": {
         "flake-parts": [
-          "nihongo",
+          "mori",
           "okf",
           "haskell-nix-dev",
           "flake-parts"
         ],
-        "haskell-nix": "haskell-nix_6",
+        "haskell-nix": "haskell-nix_5",
         "haskell-nix-dev": [
-          "nihongo",
+          "mori",
           "haskell-nix-dev"
         ],
         "nix2container": [
-          "nihongo",
+          "mori",
           "nix2container"
         ],
         "nixpkgs": [
-          "nihongo",
+          "mori",
           "okf",
           "haskell-nix-dev",
           "nixpkgs"
         ],
         "pre-commit-hooks": [
-          "nihongo",
+          "mori",
           "okf",
           "haskell-nix-dev",
           "pre-commit-hooks"
         ],
         "redpanda-container": [
-          "nihongo",
+          "mori",
           "redpanda-container"
         ],
         "treefmt-nix": [
-          "nihongo",
+          "mori",
           "okf",
           "haskell-nix-dev",
           "treefmt-nix"
@@ -4373,16 +4990,17 @@
     "okf-src_11": {
       "flake": false,
       "locked": {
-        "lastModified": 1793190172,
-        "narHash": "sha256-XNXstA1Fc/cru8mqW/E4GPi9O1OLStzxy+qhapxA384=",
+        "lastModified": 1791321028,
+        "narHash": "sha256-QnABmBTVQ486/UBDgFhGzczRKEYIc1quMvxVyPqkCRo=",
         "owner": "shinzui",
         "repo": "okf",
-        "rev": "296b6180f296e566e2b6f5e2bd95fb00a2d830bd",
+        "rev": "b57510200f949a72d48cb009d932be1d1cc11888",
         "type": "github"
       },
       "original": {
         "owner": "shinzui",
         "repo": "okf",
+        "rev": "b57510200f949a72d48cb009d932be1d1cc11888",
         "type": "github"
       }
     },
@@ -4405,11 +5023,11 @@
     "okf-src_13": {
       "flake": false,
       "locked": {
-        "lastModified": 1791321656,
-        "narHash": "sha256-Uw+i0t4noXYLYwJcweBF/cIiRGvghm2frhj008QLw0c=",
+        "lastModified": 1793190172,
+        "narHash": "sha256-XNXstA1Fc/cru8mqW/E4GPi9O1OLStzxy+qhapxA384=",
         "owner": "shinzui",
         "repo": "okf",
-        "rev": "2f18238864f7c528a5d4c574248792ef96468c13",
+        "rev": "296b6180f296e566e2b6f5e2bd95fb00a2d830bd",
         "type": "github"
       },
       "original": {
@@ -4435,6 +5053,38 @@
       }
     },
     "okf-src_15": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791321656,
+        "narHash": "sha256-Uw+i0t4noXYLYwJcweBF/cIiRGvghm2frhj008QLw0c=",
+        "owner": "shinzui",
+        "repo": "okf",
+        "rev": "2f18238864f7c528a5d4c574248792ef96468c13",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "okf",
+        "type": "github"
+      }
+    },
+    "okf-src_16": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791321656,
+        "narHash": "sha256-Uw+i0t4noXYLYwJcweBF/cIiRGvghm2frhj008QLw0c=",
+        "owner": "shinzui",
+        "repo": "okf",
+        "rev": "2f18238864f7c528a5d4c574248792ef96468c13",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "okf",
+        "type": "github"
+      }
+    },
+    "okf-src_17": {
       "flake": false,
       "locked": {
         "lastModified": 1791321656,
@@ -4485,11 +5135,11 @@
     "okf-src_4": {
       "flake": false,
       "locked": {
-        "lastModified": 1791321656,
-        "narHash": "sha256-Uw+i0t4noXYLYwJcweBF/cIiRGvghm2frhj008QLw0c=",
+        "lastModified": 1793190172,
+        "narHash": "sha256-XNXstA1Fc/cru8mqW/E4GPi9O1OLStzxy+qhapxA384=",
         "owner": "shinzui",
         "repo": "okf",
-        "rev": "2f18238864f7c528a5d4c574248792ef96468c13",
+        "rev": "296b6180f296e566e2b6f5e2bd95fb00a2d830bd",
         "type": "github"
       },
       "original": {
@@ -4517,11 +5167,11 @@
     "okf-src_6": {
       "flake": false,
       "locked": {
-        "lastModified": 1791321656,
-        "narHash": "sha256-Uw+i0t4noXYLYwJcweBF/cIiRGvghm2frhj008QLw0c=",
+        "lastModified": 1793190172,
+        "narHash": "sha256-XNXstA1Fc/cru8mqW/E4GPi9O1OLStzxy+qhapxA384=",
         "owner": "shinzui",
         "repo": "okf",
-        "rev": "2f18238864f7c528a5d4c574248792ef96468c13",
+        "rev": "296b6180f296e566e2b6f5e2bd95fb00a2d830bd",
         "type": "github"
       },
       "original": {
@@ -4565,32 +5215,86 @@
     "okf-src_9": {
       "flake": false,
       "locked": {
-        "lastModified": 1791321028,
-        "narHash": "sha256-QnABmBTVQ486/UBDgFhGzczRKEYIc1quMvxVyPqkCRo=",
+        "lastModified": 1791321656,
+        "narHash": "sha256-Uw+i0t4noXYLYwJcweBF/cIiRGvghm2frhj008QLw0c=",
         "owner": "shinzui",
         "repo": "okf",
-        "rev": "b57510200f949a72d48cb009d932be1d1cc11888",
+        "rev": "2f18238864f7c528a5d4c574248792ef96468c13",
         "type": "github"
       },
       "original": {
         "owner": "shinzui",
         "repo": "okf",
-        "rev": "b57510200f949a72d48cb009d932be1d1cc11888",
         "type": "github"
       }
     },
     "okf_2": {
       "inputs": {
         "flake-parts": [
+          "nihongo",
           "okf",
           "haskell-nix-dev",
           "flake-parts"
         ],
-        "haskell-nix": "haskell-nix_9",
+        "haskell-nix": "haskell-nix_8",
+        "haskell-nix-dev": [
+          "nihongo",
+          "haskell-nix-dev"
+        ],
+        "nix2container": [
+          "nihongo",
+          "nix2container"
+        ],
+        "nixpkgs": [
+          "nihongo",
+          "okf",
+          "haskell-nix-dev",
+          "nixpkgs"
+        ],
+        "pre-commit-hooks": [
+          "nihongo",
+          "okf",
+          "haskell-nix-dev",
+          "pre-commit-hooks"
+        ],
+        "redpanda-container": [
+          "nihongo",
+          "redpanda-container"
+        ],
+        "treefmt-nix": [
+          "nihongo",
+          "okf",
+          "haskell-nix-dev",
+          "treefmt-nix"
+        ]
+      },
+      "locked": {
+        "lastModified": 1794165548,
+        "narHash": "sha256-hzH69E2JAqjCOLzYKzQU/sGMcpslLwiCOaeGAeO2IxI=",
+        "owner": "shinzui",
+        "repo": "okf",
+        "rev": "e0dd9e3047285caff6c4c4d9c6aee06e6ebb31b7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "okf",
+        "rev": "e0dd9e3047285caff6c4c4d9c6aee06e6ebb31b7",
+        "type": "github"
+      }
+    },
+    "okf_3": {
+      "inputs": {
+        "flake-parts": [
+          "okf",
+          "haskell-nix-dev",
+          "flake-parts"
+        ],
+        "haskell-nix": "haskell-nix_11",
         "haskell-nix-dev": [
           "haskell-nix-dev"
         ],
-        "nix2container": "nix2container_5",
+        "nix2container": "nix2container_6",
         "nixpkgs": [
           "haskell-nix-dev",
           "nixpkgs"
@@ -4600,7 +5304,7 @@
           "haskell-nix-dev",
           "pre-commit-hooks"
         ],
-        "redpanda-container": "redpanda-container_8",
+        "redpanda-container": "redpanda-container_9",
         "treefmt-nix": [
           "okf",
           "haskell-nix-dev",
@@ -4621,7 +5325,7 @@
         "type": "github"
       }
     },
-    "okf_3": {
+    "okf_4": {
       "inputs": {
         "flake-parts": [
           "shiki",
@@ -4629,7 +5333,7 @@
           "haskell-nix-dev",
           "flake-parts"
         ],
-        "haskell-nix": "haskell-nix_14",
+        "haskell-nix": "haskell-nix_16",
         "haskell-nix-dev": [
           "shiki",
           "haskell-nix-dev"
@@ -4757,6 +5461,38 @@
       }
     },
     "openapi-hs-src_14": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1784666864,
+        "narHash": "sha256-2dgC1aL4L3W5ABzsvaBIT7KLSypZpGihZbdFHFfMrhs=",
+        "owner": "shinzui",
+        "repo": "openapi-hs",
+        "rev": "06fc11713094bf39ac00353b052f4ded5a534567",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "openapi-hs",
+        "type": "github"
+      }
+    },
+    "openapi-hs-src_15": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1784666864,
+        "narHash": "sha256-2dgC1aL4L3W5ABzsvaBIT7KLSypZpGihZbdFHFfMrhs=",
+        "owner": "shinzui",
+        "repo": "openapi-hs",
+        "rev": "06fc11713094bf39ac00353b052f4ded5a534567",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "openapi-hs",
+        "type": "github"
+      }
+    },
+    "openapi-hs-src_16": {
       "flake": false,
       "locked": {
         "lastModified": 1784666864,
@@ -4945,6 +5681,7 @@
       "original": {
         "owner": "shinzui",
         "repo": "pg-migrate",
+        "rev": "13865052bef62688c40576ad36889221a0ba7e08",
         "type": "github"
       }
     },
@@ -4997,6 +5734,38 @@
       }
     },
     "pg-migrate-src_15": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1789758139,
+        "narHash": "sha256-X8VRyF5ngPv4VTgRBlZQAoV5WnYuc1pg1wGz8aNg1Uo=",
+        "owner": "shinzui",
+        "repo": "pg-migrate",
+        "rev": "13865052bef62688c40576ad36889221a0ba7e08",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "pg-migrate",
+        "type": "github"
+      }
+    },
+    "pg-migrate-src_16": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1789758139,
+        "narHash": "sha256-X8VRyF5ngPv4VTgRBlZQAoV5WnYuc1pg1wGz8aNg1Uo=",
+        "owner": "shinzui",
+        "repo": "pg-migrate",
+        "rev": "13865052bef62688c40576ad36889221a0ba7e08",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "pg-migrate",
+        "type": "github"
+      }
+    },
+    "pg-migrate-src_17": {
       "flake": false,
       "locked": {
         "lastModified": 1789758139,
@@ -5137,7 +5906,6 @@
       "original": {
         "owner": "shinzui",
         "repo": "pg-migrate",
-        "rev": "13865052bef62688c40576ad36889221a0ba7e08",
         "type": "github"
       }
     },
@@ -5160,11 +5928,11 @@
     "pgmq-hs-src_10": {
       "flake": false,
       "locked": {
-        "lastModified": 1793031588,
-        "narHash": "sha256-7PE8lqWDk82sW9WZcO7so3XFdjR5+OHqAxSupsfeYM4=",
+        "lastModified": 1790381620,
+        "narHash": "sha256-jzLKmuvNKnejCcQgeurUbDixz5Lc4QAH+SQJPJzc+eI=",
         "owner": "shinzui",
         "repo": "pgmq-hs",
-        "rev": "88afb93802f790c1ecfbd3ed8bcce196c4430d13",
+        "rev": "696b6bd28f29e1ea53d07bf66d2d6d59f1182fa3",
         "type": "github"
       },
       "original": {
@@ -5176,11 +5944,11 @@
     "pgmq-hs-src_11": {
       "flake": false,
       "locked": {
-        "lastModified": 1790381620,
-        "narHash": "sha256-jzLKmuvNKnejCcQgeurUbDixz5Lc4QAH+SQJPJzc+eI=",
+        "lastModified": 1793031588,
+        "narHash": "sha256-7PE8lqWDk82sW9WZcO7so3XFdjR5+OHqAxSupsfeYM4=",
         "owner": "shinzui",
         "repo": "pgmq-hs",
-        "rev": "696b6bd28f29e1ea53d07bf66d2d6d59f1182fa3",
+        "rev": "88afb93802f790c1ecfbd3ed8bcce196c4430d13",
         "type": "github"
       },
       "original": {
@@ -5190,22 +5958,6 @@
       }
     },
     "pgmq-hs-src_12": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1790381620,
-        "narHash": "sha256-jzLKmuvNKnejCcQgeurUbDixz5Lc4QAH+SQJPJzc+eI=",
-        "owner": "shinzui",
-        "repo": "pgmq-hs",
-        "rev": "696b6bd28f29e1ea53d07bf66d2d6d59f1182fa3",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "pgmq-hs",
-        "type": "github"
-      }
-    },
-    "pgmq-hs-src_13": {
       "flake": false,
       "locked": {
         "lastModified": 1793031588,
@@ -5221,7 +5973,55 @@
         "type": "github"
       }
     },
+    "pgmq-hs-src_13": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1790381620,
+        "narHash": "sha256-jzLKmuvNKnejCcQgeurUbDixz5Lc4QAH+SQJPJzc+eI=",
+        "owner": "shinzui",
+        "repo": "pgmq-hs",
+        "rev": "696b6bd28f29e1ea53d07bf66d2d6d59f1182fa3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "pgmq-hs",
+        "type": "github"
+      }
+    },
     "pgmq-hs-src_14": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1790381620,
+        "narHash": "sha256-jzLKmuvNKnejCcQgeurUbDixz5Lc4QAH+SQJPJzc+eI=",
+        "owner": "shinzui",
+        "repo": "pgmq-hs",
+        "rev": "696b6bd28f29e1ea53d07bf66d2d6d59f1182fa3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "pgmq-hs",
+        "type": "github"
+      }
+    },
+    "pgmq-hs-src_15": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1793031588,
+        "narHash": "sha256-7PE8lqWDk82sW9WZcO7so3XFdjR5+OHqAxSupsfeYM4=",
+        "owner": "shinzui",
+        "repo": "pgmq-hs",
+        "rev": "88afb93802f790c1ecfbd3ed8bcce196c4430d13",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "pgmq-hs",
+        "type": "github"
+      }
+    },
+    "pgmq-hs-src_16": {
       "flake": false,
       "locked": {
         "lastModified": 1793031588,
@@ -5320,11 +6120,11 @@
     "pgmq-hs-src_7": {
       "flake": false,
       "locked": {
-        "lastModified": 1790381620,
-        "narHash": "sha256-jzLKmuvNKnejCcQgeurUbDixz5Lc4QAH+SQJPJzc+eI=",
+        "lastModified": 1793031588,
+        "narHash": "sha256-7PE8lqWDk82sW9WZcO7so3XFdjR5+OHqAxSupsfeYM4=",
         "owner": "shinzui",
         "repo": "pgmq-hs",
-        "rev": "696b6bd28f29e1ea53d07bf66d2d6d59f1182fa3",
+        "rev": "88afb93802f790c1ecfbd3ed8bcce196c4430d13",
         "type": "github"
       },
       "original": {
@@ -5336,11 +6136,11 @@
     "pgmq-hs-src_8": {
       "flake": false,
       "locked": {
-        "lastModified": 1790381620,
-        "narHash": "sha256-jzLKmuvNKnejCcQgeurUbDixz5Lc4QAH+SQJPJzc+eI=",
+        "lastModified": 1793031588,
+        "narHash": "sha256-7PE8lqWDk82sW9WZcO7so3XFdjR5+OHqAxSupsfeYM4=",
         "owner": "shinzui",
         "repo": "pgmq-hs",
-        "rev": "696b6bd28f29e1ea53d07bf66d2d6d59f1182fa3",
+        "rev": "88afb93802f790c1ecfbd3ed8bcce196c4430d13",
         "type": "github"
       },
       "original": {
@@ -5352,11 +6152,11 @@
     "pgmq-hs-src_9": {
       "flake": false,
       "locked": {
-        "lastModified": 1793031588,
-        "narHash": "sha256-7PE8lqWDk82sW9WZcO7so3XFdjR5+OHqAxSupsfeYM4=",
+        "lastModified": 1790381620,
+        "narHash": "sha256-jzLKmuvNKnejCcQgeurUbDixz5Lc4QAH+SQJPJzc+eI=",
         "owner": "shinzui",
         "repo": "pgmq-hs",
-        "rev": "88afb93802f790c1ecfbd3ed8bcce196c4430d13",
+        "rev": "696b6bd28f29e1ea53d07bf66d2d6d59f1182fa3",
         "type": "github"
       },
       "original": {
@@ -5463,6 +6263,30 @@
       "inputs": {
         "flake-compat": "flake-compat_6",
         "nixpkgs": [
+          "mori-rei-app",
+          "rei",
+          "haskell-nix-dev",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1788267358,
+        "narHash": "sha256-nt+lUqYVpc9Y6JeMd2WmXzCDojasdadKo0mWcluvY2Y=",
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "rev": "27555e2624241fb116b49095df4caaee85a25691",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "type": "github"
+      }
+    },
+    "pre-commit-hooks_5": {
+      "inputs": {
+        "flake-compat": "flake-compat_7",
+        "nixpkgs": [
           "mori-ui",
           "nixpkgs"
         ]
@@ -5482,9 +6306,32 @@
         "type": "github"
       }
     },
-    "pre-commit-hooks_5": {
+    "pre-commit-hooks_6": {
       "inputs": {
-        "flake-compat": "flake-compat_7",
+        "flake-compat": "flake-compat_8",
+        "nixpkgs": [
+          "rei",
+          "haskell-nix-dev",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1788267358,
+        "narHash": "sha256-nt+lUqYVpc9Y6JeMd2WmXzCDojasdadKo0mWcluvY2Y=",
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "rev": "27555e2624241fb116b49095df4caaee85a25691",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "type": "github"
+      }
+    },
+    "pre-commit-hooks_7": {
+      "inputs": {
+        "flake-compat": "flake-compat_9",
         "nixpkgs": [
           "reiko",
           "haskell-nix",
@@ -5508,8 +6355,8 @@
     },
     "private-fonts": {
       "inputs": {
-        "flake-utils": "flake-utils_3",
-        "nixpkgs": "nixpkgs_8"
+        "flake-utils": "flake-utils_4",
+        "nixpkgs": "nixpkgs_10"
       },
       "locked": {
         "lastModified": 1755733544,
@@ -5552,22 +6399,20 @@
       "inputs": {
         "home-manager": "home-manager_13",
         "nixpkgs": [
-          "rei",
-          "nixpkgs"
+          "nixpkgs-unstable"
         ]
       },
       "locked": {
-        "lastModified": 1789429337,
-        "narHash": "sha256-OkG7kcZ02xD1xSJU2vPbTQn4HwUMYRl1RMi5pXyMC04=",
+        "lastModified": 1786245063,
+        "narHash": "sha256-TriVbROnOUK7ZLWhEjoAVkRWj/FgxSVMMFlKCuLZx4Q=",
         "owner": "shinzui",
         "repo": "redpanda-container",
-        "rev": "c2ccecf589b93e3430b758165de7d2a2bb92f328",
+        "rev": "e9d419de5d32d2942e9f9952417ccb3890e33699",
         "type": "github"
       },
       "original": {
         "owner": "shinzui",
         "repo": "redpanda-container",
-        "rev": "c2ccecf589b93e3430b758165de7d2a2bb92f328",
         "type": "github"
       }
     },
@@ -5575,7 +6420,7 @@
       "inputs": {
         "home-manager": "home-manager_14",
         "nixpkgs": [
-          "reiko",
+          "rei",
           "nixpkgs"
         ]
       },
@@ -5598,7 +6443,7 @@
       "inputs": {
         "home-manager": "home-manager_15",
         "nixpkgs": [
-          "seihou",
+          "reiko",
           "nixpkgs"
         ]
       },
@@ -5620,6 +6465,29 @@
     "redpanda-container_13": {
       "inputs": {
         "home-manager": "home-manager_16",
+        "nixpkgs": [
+          "seihou",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1789429337,
+        "narHash": "sha256-OkG7kcZ02xD1xSJU2vPbTQn4HwUMYRl1RMi5pXyMC04=",
+        "owner": "shinzui",
+        "repo": "redpanda-container",
+        "rev": "c2ccecf589b93e3430b758165de7d2a2bb92f328",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "redpanda-container",
+        "rev": "c2ccecf589b93e3430b758165de7d2a2bb92f328",
+        "type": "github"
+      }
+    },
+    "redpanda-container_14": {
+      "inputs": {
+        "home-manager": "home-manager_17",
         "nixpkgs": [
           "shiki",
           "nixpkgs"
@@ -5672,17 +6540,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1789429337,
-        "narHash": "sha256-OkG7kcZ02xD1xSJU2vPbTQn4HwUMYRl1RMi5pXyMC04=",
+        "lastModified": 1794592826,
+        "narHash": "sha256-VBwsVfjHtD+CsLQEJbkQH8sSXOMEpFJxCGlKEi9naaI=",
         "owner": "shinzui",
         "repo": "redpanda-container",
-        "rev": "c2ccecf589b93e3430b758165de7d2a2bb92f328",
+        "rev": "2107c2856a19e586a8c65d0280bb54f221678b6f",
         "type": "github"
       },
       "original": {
         "owner": "shinzui",
         "repo": "redpanda-container",
-        "rev": "c2ccecf589b93e3430b758165de7d2a2bb92f328",
+        "rev": "2107c2856a19e586a8c65d0280bb54f221678b6f",
         "type": "github"
       }
     },
@@ -5713,6 +6581,30 @@
       "inputs": {
         "home-manager": "home-manager_8",
         "nixpkgs": [
+          "mori-rei-app",
+          "rei",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1789429337,
+        "narHash": "sha256-OkG7kcZ02xD1xSJU2vPbTQn4HwUMYRl1RMi5pXyMC04=",
+        "owner": "shinzui",
+        "repo": "redpanda-container",
+        "rev": "c2ccecf589b93e3430b758165de7d2a2bb92f328",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "redpanda-container",
+        "rev": "c2ccecf589b93e3430b758165de7d2a2bb92f328",
+        "type": "github"
+      }
+    },
+    "redpanda-container_6": {
+      "inputs": {
+        "home-manager": "home-manager_9",
+        "nixpkgs": [
           "nihongo",
           "nixpkgs"
         ]
@@ -5732,34 +6624,11 @@
         "type": "github"
       }
     },
-    "redpanda-container_6": {
-      "inputs": {
-        "home-manager": "home-manager_9",
-        "nixpkgs": [
-          "notion-cli",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1789429337,
-        "narHash": "sha256-OkG7kcZ02xD1xSJU2vPbTQn4HwUMYRl1RMi5pXyMC04=",
-        "owner": "shinzui",
-        "repo": "redpanda-container",
-        "rev": "c2ccecf589b93e3430b758165de7d2a2bb92f328",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "redpanda-container",
-        "rev": "c2ccecf589b93e3430b758165de7d2a2bb92f328",
-        "type": "github"
-      }
-    },
     "redpanda-container_7": {
       "inputs": {
         "home-manager": "home-manager_10",
         "nixpkgs": [
-          "notion-hub",
+          "notion-cli",
           "nixpkgs"
         ]
       },
@@ -5782,7 +6651,7 @@
       "inputs": {
         "home-manager": "home-manager_11",
         "nixpkgs": [
-          "okf",
+          "notion-hub",
           "nixpkgs"
         ]
       },
@@ -5805,36 +6674,83 @@
       "inputs": {
         "home-manager": "home-manager_12",
         "nixpkgs": [
-          "nixpkgs-unstable"
+          "okf",
+          "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1786245063,
-        "narHash": "sha256-TriVbROnOUK7ZLWhEjoAVkRWj/FgxSVMMFlKCuLZx4Q=",
+        "lastModified": 1789429337,
+        "narHash": "sha256-OkG7kcZ02xD1xSJU2vPbTQn4HwUMYRl1RMi5pXyMC04=",
         "owner": "shinzui",
         "repo": "redpanda-container",
-        "rev": "e9d419de5d32d2942e9f9952417ccb3890e33699",
+        "rev": "c2ccecf589b93e3430b758165de7d2a2bb92f328",
         "type": "github"
       },
       "original": {
         "owner": "shinzui",
         "repo": "redpanda-container",
+        "rev": "c2ccecf589b93e3430b758165de7d2a2bb92f328",
         "type": "github"
       }
     },
     "rei": {
       "inputs": {
         "flake-parts": [
+          "mori-rei-app",
           "rei",
           "haskell-nix-dev",
           "flake-parts"
         ],
-        "haskell-nix": "haskell-nix_10",
-        "haskell-nix-dev": [
-          "haskell-nix-dev"
-        ],
-        "nix2container": "nix2container_6",
+        "haskell-nix": "haskell-nix_6",
+        "haskell-nix-dev": "haskell-nix-dev_2",
+        "nix2container": "nix2container_3",
         "nixpkgs": [
+          "mori-rei-app",
+          "rei",
+          "haskell-nix-dev",
+          "nixpkgs"
+        ],
+        "pre-commit-hooks": [
+          "mori-rei-app",
+          "rei",
+          "haskell-nix-dev",
+          "pre-commit-hooks"
+        ],
+        "redpanda-container": "redpanda-container_5",
+        "treefmt-nix": [
+          "mori-rei-app",
+          "rei",
+          "haskell-nix-dev",
+          "treefmt-nix"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795115014,
+        "narHash": "sha256-I1upLm2Q/3t87qdHH6vVBFN6lTvTzFJh3t7w2m+vYaw=",
+        "owner": "shinzui",
+        "repo": "rei",
+        "rev": "6c6502e3fe19f29d66f1c463aad84f36bbd2383e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "rei",
+        "rev": "6c6502e3fe19f29d66f1c463aad84f36bbd2383e",
+        "type": "github"
+      }
+    },
+    "rei_2": {
+      "inputs": {
+        "flake-parts": [
+          "rei",
+          "haskell-nix-dev",
+          "flake-parts"
+        ],
+        "haskell-nix": "haskell-nix_12",
+        "haskell-nix-dev": "haskell-nix-dev_3",
+        "nix2container": "nix2container_7",
+        "nixpkgs": [
+          "rei",
           "haskell-nix-dev",
           "nixpkgs"
         ],
@@ -5843,7 +6759,7 @@
           "haskell-nix-dev",
           "pre-commit-hooks"
         ],
-        "redpanda-container": "redpanda-container_10",
+        "redpanda-container": "redpanda-container_11",
         "treefmt-nix": [
           "rei",
           "haskell-nix-dev",
@@ -5872,7 +6788,7 @@
           "haskell-nix",
           "flake-parts"
         ],
-        "haskell-nix": "haskell-nix_11",
+        "haskell-nix": "haskell-nix_13",
         "haskell-nix-dev": [
           "haskell-nix-dev"
         ],
@@ -5885,7 +6801,7 @@
           "haskell-nix-dev",
           "pre-commit-hooks"
         ],
-        "redpanda-container": "redpanda-container_11",
+        "redpanda-container": "redpanda-container_12",
         "treefmt-nix": [
           "reiko",
           "haskell-nix-dev",
@@ -5987,6 +6903,38 @@
       }
     },
     "relay-pagination-src_14": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791309138,
+        "narHash": "sha256-BXBkXA0c0IarUQNwuBDuzbs3IEJQ7TsvicUx882+dOE=",
+        "owner": "shinzui",
+        "repo": "relay-pagination",
+        "rev": "4f8cfbaf0bc82394482df9e30233a5eafca1ddf7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "relay-pagination",
+        "type": "github"
+      }
+    },
+    "relay-pagination-src_15": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791309138,
+        "narHash": "sha256-BXBkXA0c0IarUQNwuBDuzbs3IEJQ7TsvicUx882+dOE=",
+        "owner": "shinzui",
+        "repo": "relay-pagination",
+        "rev": "4f8cfbaf0bc82394482df9e30233a5eafca1ddf7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "relay-pagination",
+        "type": "github"
+      }
+    },
+    "relay-pagination-src_16": {
       "flake": false,
       "locked": {
         "lastModified": 1791309138,
@@ -6155,10 +7103,10 @@
         "nixpkgs-unstable": "nixpkgs-unstable",
         "notion-cli": "notion-cli",
         "notion-hub": "notion-hub",
-        "okf": "okf_2",
+        "okf": "okf_3",
         "private-fonts": "private-fonts",
-        "redpanda-container": "redpanda-container_9",
-        "rei": "rei",
+        "redpanda-container": "redpanda-container_10",
+        "rei": "rei_2",
         "reiko": "reiko",
         "seihou": "seihou",
         "shiki": "shiki",
@@ -6172,7 +7120,7 @@
           "haskell-nix-dev",
           "flake-parts"
         ],
-        "haskell-nix": "haskell-nix_12",
+        "haskell-nix": "haskell-nix_14",
         "haskell-nix-dev": [
           "haskell-nix-dev"
         ],
@@ -6185,7 +7133,7 @@
           "haskell-nix-dev",
           "pre-commit-hooks"
         ],
-        "redpanda-container": "redpanda-container_12",
+        "redpanda-container": "redpanda-container_13",
         "seihou-schema-src": "seihou-schema-src",
         "treefmt-nix": [
           "seihou",
@@ -6305,6 +7253,38 @@
       }
     },
     "servant-openapi-hs-src_14": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1784742636,
+        "narHash": "sha256-GgK9nkn1SpncCqyO06x9JKw9w4qj3zaL0U7TWMWFXAM=",
+        "owner": "shinzui",
+        "repo": "servant-openapi-hs",
+        "rev": "181ca609688af3cad994a73988492605c71bc2d0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "servant-openapi-hs",
+        "type": "github"
+      }
+    },
+    "servant-openapi-hs-src_15": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1784742636,
+        "narHash": "sha256-GgK9nkn1SpncCqyO06x9JKw9w4qj3zaL0U7TWMWFXAM=",
+        "owner": "shinzui",
+        "repo": "servant-openapi-hs",
+        "rev": "181ca609688af3cad994a73988492605c71bc2d0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "servant-openapi-hs",
+        "type": "github"
+      }
+    },
+    "servant-openapi-hs-src_16": {
       "flake": false,
       "locked": {
         "lastModified": 1784742636,
@@ -6467,11 +7447,11 @@
     "settei-src_10": {
       "flake": false,
       "locked": {
-        "lastModified": 1792615132,
-        "narHash": "sha256-+7+rPT0FJkJ6TjcXI3ABYvS/01vYcTFe3VFGujaPx60=",
+        "lastModified": 1784521789,
+        "narHash": "sha256-bXMbbCerfobJHs45KQrjyp2H9VS4tKuK7EEFySYgJqQ=",
         "owner": "shinzui",
         "repo": "settei",
-        "rev": "53c9bb7c6d01c247233888637fb5ad9c04f3e811",
+        "rev": "1bf62b0af110b4f42fe2528e9d459e0ccf12d626",
         "type": "github"
       },
       "original": {
@@ -6483,11 +7463,11 @@
     "settei-src_11": {
       "flake": false,
       "locked": {
-        "lastModified": 1784521789,
-        "narHash": "sha256-bXMbbCerfobJHs45KQrjyp2H9VS4tKuK7EEFySYgJqQ=",
+        "lastModified": 1792615132,
+        "narHash": "sha256-+7+rPT0FJkJ6TjcXI3ABYvS/01vYcTFe3VFGujaPx60=",
         "owner": "shinzui",
         "repo": "settei",
-        "rev": "1bf62b0af110b4f42fe2528e9d459e0ccf12d626",
+        "rev": "53c9bb7c6d01c247233888637fb5ad9c04f3e811",
         "type": "github"
       },
       "original": {
@@ -6497,22 +7477,6 @@
       }
     },
     "settei-src_12": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1784521789,
-        "narHash": "sha256-bXMbbCerfobJHs45KQrjyp2H9VS4tKuK7EEFySYgJqQ=",
-        "owner": "shinzui",
-        "repo": "settei",
-        "rev": "1bf62b0af110b4f42fe2528e9d459e0ccf12d626",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "settei",
-        "type": "github"
-      }
-    },
-    "settei-src_13": {
       "flake": false,
       "locked": {
         "lastModified": 1792615132,
@@ -6528,7 +7492,55 @@
         "type": "github"
       }
     },
+    "settei-src_13": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1784521789,
+        "narHash": "sha256-bXMbbCerfobJHs45KQrjyp2H9VS4tKuK7EEFySYgJqQ=",
+        "owner": "shinzui",
+        "repo": "settei",
+        "rev": "1bf62b0af110b4f42fe2528e9d459e0ccf12d626",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "settei",
+        "type": "github"
+      }
+    },
     "settei-src_14": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1784521789,
+        "narHash": "sha256-bXMbbCerfobJHs45KQrjyp2H9VS4tKuK7EEFySYgJqQ=",
+        "owner": "shinzui",
+        "repo": "settei",
+        "rev": "1bf62b0af110b4f42fe2528e9d459e0ccf12d626",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "settei",
+        "type": "github"
+      }
+    },
+    "settei-src_15": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792615132,
+        "narHash": "sha256-+7+rPT0FJkJ6TjcXI3ABYvS/01vYcTFe3VFGujaPx60=",
+        "owner": "shinzui",
+        "repo": "settei",
+        "rev": "53c9bb7c6d01c247233888637fb5ad9c04f3e811",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "settei",
+        "type": "github"
+      }
+    },
+    "settei-src_16": {
       "flake": false,
       "locked": {
         "lastModified": 1792615132,
@@ -6627,11 +7639,11 @@
     "settei-src_7": {
       "flake": false,
       "locked": {
-        "lastModified": 1784521789,
-        "narHash": "sha256-bXMbbCerfobJHs45KQrjyp2H9VS4tKuK7EEFySYgJqQ=",
+        "lastModified": 1792615132,
+        "narHash": "sha256-+7+rPT0FJkJ6TjcXI3ABYvS/01vYcTFe3VFGujaPx60=",
         "owner": "shinzui",
         "repo": "settei",
-        "rev": "1bf62b0af110b4f42fe2528e9d459e0ccf12d626",
+        "rev": "53c9bb7c6d01c247233888637fb5ad9c04f3e811",
         "type": "github"
       },
       "original": {
@@ -6643,11 +7655,11 @@
     "settei-src_8": {
       "flake": false,
       "locked": {
-        "lastModified": 1784521789,
-        "narHash": "sha256-bXMbbCerfobJHs45KQrjyp2H9VS4tKuK7EEFySYgJqQ=",
+        "lastModified": 1792615132,
+        "narHash": "sha256-+7+rPT0FJkJ6TjcXI3ABYvS/01vYcTFe3VFGujaPx60=",
         "owner": "shinzui",
         "repo": "settei",
-        "rev": "1bf62b0af110b4f42fe2528e9d459e0ccf12d626",
+        "rev": "53c9bb7c6d01c247233888637fb5ad9c04f3e811",
         "type": "github"
       },
       "original": {
@@ -6659,11 +7671,11 @@
     "settei-src_9": {
       "flake": false,
       "locked": {
-        "lastModified": 1792615132,
-        "narHash": "sha256-+7+rPT0FJkJ6TjcXI3ABYvS/01vYcTFe3VFGujaPx60=",
+        "lastModified": 1784521789,
+        "narHash": "sha256-bXMbbCerfobJHs45KQrjyp2H9VS4tKuK7EEFySYgJqQ=",
         "owner": "shinzui",
         "repo": "settei",
-        "rev": "53c9bb7c6d01c247233888637fb5ad9c04f3e811",
+        "rev": "1bf62b0af110b4f42fe2528e9d459e0ccf12d626",
         "type": "github"
       },
       "original": {
@@ -6691,6 +7703,39 @@
     "shibuya-src_10": {
       "flake": false,
       "locked": {
+        "lastModified": 1791261797,
+        "narHash": "sha256-L3gTzAFB7oFEYORNSvFcPgM9xUT7/SfJWsDQySQ4Nb0=",
+        "owner": "shinzui",
+        "repo": "shibuya",
+        "rev": "de42f07a874bd7d59aff7e41e7ac07b7333f1397",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "shibuya",
+        "type": "github"
+      }
+    },
+    "shibuya-src_11": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791261797,
+        "narHash": "sha256-L3gTzAFB7oFEYORNSvFcPgM9xUT7/SfJWsDQySQ4Nb0=",
+        "owner": "shinzui",
+        "repo": "shibuya",
+        "rev": "de42f07a874bd7d59aff7e41e7ac07b7333f1397",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "shibuya",
+        "rev": "de42f07a874bd7d59aff7e41e7ac07b7333f1397",
+        "type": "github"
+      }
+    },
+    "shibuya-src_12": {
+      "flake": false,
+      "locked": {
         "lastModified": 1793059720,
         "narHash": "sha256-OBRi1EE8q8U6mxxz6CYKaoyer7hV8oBh0s2NNF0WU5Q=",
         "owner": "shinzui",
@@ -6704,7 +7749,7 @@
         "type": "github"
       }
     },
-    "shibuya-src_11": {
+    "shibuya-src_13": {
       "flake": false,
       "locked": {
         "lastModified": 1794691647,
@@ -6720,39 +7765,39 @@
         "type": "github"
       }
     },
-    "shibuya-src_12": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1791261797,
-        "narHash": "sha256-L3gTzAFB7oFEYORNSvFcPgM9xUT7/SfJWsDQySQ4Nb0=",
-        "owner": "shinzui",
-        "repo": "shibuya",
-        "rev": "de42f07a874bd7d59aff7e41e7ac07b7333f1397",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "shibuya",
-        "type": "github"
-      }
-    },
-    "shibuya-src_13": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1791261797,
-        "narHash": "sha256-L3gTzAFB7oFEYORNSvFcPgM9xUT7/SfJWsDQySQ4Nb0=",
-        "owner": "shinzui",
-        "repo": "shibuya",
-        "rev": "de42f07a874bd7d59aff7e41e7ac07b7333f1397",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "shibuya",
-        "type": "github"
-      }
-    },
     "shibuya-src_14": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791261797,
+        "narHash": "sha256-L3gTzAFB7oFEYORNSvFcPgM9xUT7/SfJWsDQySQ4Nb0=",
+        "owner": "shinzui",
+        "repo": "shibuya",
+        "rev": "de42f07a874bd7d59aff7e41e7ac07b7333f1397",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "shibuya",
+        "type": "github"
+      }
+    },
+    "shibuya-src_15": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791261797,
+        "narHash": "sha256-L3gTzAFB7oFEYORNSvFcPgM9xUT7/SfJWsDQySQ4Nb0=",
+        "owner": "shinzui",
+        "repo": "shibuya",
+        "rev": "de42f07a874bd7d59aff7e41e7ac07b7333f1397",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "shibuya",
+        "type": "github"
+      }
+    },
+    "shibuya-src_16": {
       "flake": false,
       "locked": {
         "lastModified": 1793059720,
@@ -6768,7 +7813,7 @@
         "type": "github"
       }
     },
-    "shibuya-src_15": {
+    "shibuya-src_17": {
       "flake": false,
       "locked": {
         "lastModified": 1793059720,
@@ -6819,11 +7864,11 @@
     "shibuya-src_4": {
       "flake": false,
       "locked": {
-        "lastModified": 1793059720,
-        "narHash": "sha256-OBRi1EE8q8U6mxxz6CYKaoyer7hV8oBh0s2NNF0WU5Q=",
+        "lastModified": 1794691647,
+        "narHash": "sha256-sspHdOj1mLsslIrsKejv7DNGFp10TwEtLWl0CegY6GM=",
         "owner": "shinzui",
         "repo": "shibuya",
-        "rev": "19b9ad54d15a2e942b181c8490b9f517ebf12888",
+        "rev": "85156aa84d19cdd187c6079cdf3f5a722adbb07c",
         "type": "github"
       },
       "original": {
@@ -6867,11 +7912,11 @@
     "shibuya-src_7": {
       "flake": false,
       "locked": {
-        "lastModified": 1791261797,
-        "narHash": "sha256-L3gTzAFB7oFEYORNSvFcPgM9xUT7/SfJWsDQySQ4Nb0=",
+        "lastModified": 1793059720,
+        "narHash": "sha256-OBRi1EE8q8U6mxxz6CYKaoyer7hV8oBh0s2NNF0WU5Q=",
         "owner": "shinzui",
         "repo": "shibuya",
-        "rev": "de42f07a874bd7d59aff7e41e7ac07b7333f1397",
+        "rev": "19b9ad54d15a2e942b181c8490b9f517ebf12888",
         "type": "github"
       },
       "original": {
@@ -6883,11 +7928,11 @@
     "shibuya-src_8": {
       "flake": false,
       "locked": {
-        "lastModified": 1791261797,
-        "narHash": "sha256-L3gTzAFB7oFEYORNSvFcPgM9xUT7/SfJWsDQySQ4Nb0=",
+        "lastModified": 1793059720,
+        "narHash": "sha256-OBRi1EE8q8U6mxxz6CYKaoyer7hV8oBh0s2NNF0WU5Q=",
         "owner": "shinzui",
         "repo": "shibuya",
-        "rev": "de42f07a874bd7d59aff7e41e7ac07b7333f1397",
+        "rev": "19b9ad54d15a2e942b181c8490b9f517ebf12888",
         "type": "github"
       },
       "original": {
@@ -6909,7 +7954,6 @@
       "original": {
         "owner": "shinzui",
         "repo": "shibuya",
-        "rev": "de42f07a874bd7d59aff7e41e7ac07b7333f1397",
         "type": "github"
       }
     },
@@ -6920,22 +7964,22 @@
           "haskell-nix-dev",
           "flake-parts"
         ],
-        "haskell-nix": "haskell-nix_13",
+        "haskell-nix": "haskell-nix_15",
         "haskell-nix-dev": [
           "haskell-nix-dev"
         ],
-        "nix2container": "nix2container_7",
+        "nix2container": "nix2container_8",
         "nixpkgs": [
           "haskell-nix-dev",
           "nixpkgs"
         ],
-        "okf": "okf_3",
+        "okf": "okf_4",
         "pre-commit-hooks": [
           "shiki",
           "haskell-nix-dev",
           "pre-commit-hooks"
         ],
-        "redpanda-container": "redpanda-container_13",
+        "redpanda-container": "redpanda-container_14",
         "treefmt-nix": [
           "shiki",
           "haskell-nix-dev",
@@ -6975,11 +8019,11 @@
     "shikumi-src_10": {
       "flake": false,
       "locked": {
-        "lastModified": 1793879575,
-        "narHash": "sha256-rhlCn1oC/IgiMzJmvrI+18ajmJ00fXGUTZYv9gaORvk=",
+        "lastModified": 1791310865,
+        "narHash": "sha256-LF4JcegYy4K0zYD6fF0agv8DFwPv7VEOAt1y7uyBe+A=",
         "owner": "shinzui",
         "repo": "shikumi",
-        "rev": "3a12aa87c38904fa44ae7d5ab83fa16dc3c98937",
+        "rev": "5d2249696783c3a589d07b830c0fcc316c59fddb",
         "type": "github"
       },
       "original": {
@@ -7007,11 +8051,11 @@
     "shikumi-src_12": {
       "flake": false,
       "locked": {
-        "lastModified": 1792148923,
-        "narHash": "sha256-FFDS2EoxWwYiwBLMvhtQPhw3BEafTi1BJwCCgMQy8W8=",
+        "lastModified": 1793879575,
+        "narHash": "sha256-rhlCn1oC/IgiMzJmvrI+18ajmJ00fXGUTZYv9gaORvk=",
         "owner": "shinzui",
         "repo": "shikumi",
-        "rev": "db4eb373803552762edc9e86a231dfb529f8105b",
+        "rev": "3a12aa87c38904fa44ae7d5ab83fa16dc3c98937",
         "type": "github"
       },
       "original": {
@@ -7037,6 +8081,38 @@
       }
     },
     "shikumi-src_14": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792148923,
+        "narHash": "sha256-FFDS2EoxWwYiwBLMvhtQPhw3BEafTi1BJwCCgMQy8W8=",
+        "owner": "shinzui",
+        "repo": "shikumi",
+        "rev": "db4eb373803552762edc9e86a231dfb529f8105b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "shikumi",
+        "type": "github"
+      }
+    },
+    "shikumi-src_15": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792148923,
+        "narHash": "sha256-FFDS2EoxWwYiwBLMvhtQPhw3BEafTi1BJwCCgMQy8W8=",
+        "owner": "shinzui",
+        "repo": "shikumi",
+        "rev": "db4eb373803552762edc9e86a231dfb529f8105b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "shikumi",
+        "type": "github"
+      }
+    },
+    "shikumi-src_16": {
       "flake": false,
       "locked": {
         "lastModified": 1792148923,
@@ -7087,11 +8163,11 @@
     "shikumi-src_4": {
       "flake": false,
       "locked": {
-        "lastModified": 1792148923,
-        "narHash": "sha256-FFDS2EoxWwYiwBLMvhtQPhw3BEafTi1BJwCCgMQy8W8=",
+        "lastModified": 1793879575,
+        "narHash": "sha256-rhlCn1oC/IgiMzJmvrI+18ajmJ00fXGUTZYv9gaORvk=",
         "owner": "shinzui",
         "repo": "shikumi",
-        "rev": "db4eb373803552762edc9e86a231dfb529f8105b",
+        "rev": "3a12aa87c38904fa44ae7d5ab83fa16dc3c98937",
         "type": "github"
       },
       "original": {
@@ -7119,11 +8195,11 @@
     "shikumi-src_6": {
       "flake": false,
       "locked": {
-        "lastModified": 1792148923,
-        "narHash": "sha256-FFDS2EoxWwYiwBLMvhtQPhw3BEafTi1BJwCCgMQy8W8=",
+        "lastModified": 1793879575,
+        "narHash": "sha256-rhlCn1oC/IgiMzJmvrI+18ajmJ00fXGUTZYv9gaORvk=",
         "owner": "shinzui",
         "repo": "shikumi",
-        "rev": "db4eb373803552762edc9e86a231dfb529f8105b",
+        "rev": "3a12aa87c38904fa44ae7d5ab83fa16dc3c98937",
         "type": "github"
       },
       "original": {
@@ -7151,11 +8227,11 @@
     "shikumi-src_8": {
       "flake": false,
       "locked": {
-        "lastModified": 1791310865,
-        "narHash": "sha256-LF4JcegYy4K0zYD6fF0agv8DFwPv7VEOAt1y7uyBe+A=",
+        "lastModified": 1792148923,
+        "narHash": "sha256-FFDS2EoxWwYiwBLMvhtQPhw3BEafTi1BJwCCgMQy8W8=",
         "owner": "shinzui",
         "repo": "shikumi",
-        "rev": "5d2249696783c3a589d07b830c0fcc316c59fddb",
+        "rev": "db4eb373803552762edc9e86a231dfb529f8105b",
         "type": "github"
       },
       "original": {
@@ -7292,7 +8368,69 @@
         "type": "github"
       }
     },
+    "shoko-src_8": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1793054464,
+        "narHash": "sha256-6Doh6bZWdgLMJqA86NZjfjub115HVkhxEFhhC4Wk0Ho=",
+        "owner": "shinzui",
+        "repo": "shoko",
+        "rev": "58adca36ef5f65ae78a4fa15626dba1ff967fcaf",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "shoko",
+        "type": "github"
+      }
+    },
+    "shoko-src_9": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1793054464,
+        "narHash": "sha256-6Doh6bZWdgLMJqA86NZjfjub115HVkhxEFhhC4Wk0Ho=",
+        "owner": "shinzui",
+        "repo": "shoko",
+        "rev": "58adca36ef5f65ae78a4fa15626dba1ff967fcaf",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "shoko",
+        "type": "github"
+      }
+    },
     "systems": {
+      "locked": {
+        "lastModified": 1681028828,
+        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "repo": "default",
+        "type": "github"
+      }
+    },
+    "systems_10": {
+      "locked": {
+        "lastModified": 1681028828,
+        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "repo": "default",
+        "type": "github"
+      }
+    },
+    "systems_11": {
       "locked": {
         "lastModified": 1681028828,
         "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
@@ -7369,21 +8507,6 @@
     },
     "systems_6": {
       "locked": {
-        "lastModified": 1776166891,
-        "narHash": "sha256-bI8yrEGjrohR5hkQox7UrxDH7XqrYMwI8SL/LrJ1+S8=",
-        "owner": "nix-systems",
-        "repo": "triplet",
-        "rev": "6de7bc09397911ce03636afbcf6118745ab2cda0",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-systems",
-        "repo": "triplet",
-        "type": "github"
-      }
-    },
-    "systems_7": {
-      "locked": {
         "lastModified": 1681028828,
         "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
         "owner": "nix-systems",
@@ -7394,6 +8517,21 @@
       "original": {
         "owner": "nix-systems",
         "repo": "default",
+        "type": "github"
+      }
+    },
+    "systems_7": {
+      "locked": {
+        "lastModified": 1776166891,
+        "narHash": "sha256-bI8yrEGjrohR5hkQox7UrxDH7XqrYMwI8SL/LrJ1+S8=",
+        "owner": "nix-systems",
+        "repo": "triplet",
+        "rev": "6de7bc09397911ce03636afbcf6118745ab2cda0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "repo": "triplet",
         "type": "github"
       }
     },
@@ -7529,6 +8667,24 @@
     },
     "treefmt-nix_5": {
       "inputs": {
+        "nixpkgs": "nixpkgs_7"
+      },
+      "locked": {
+        "lastModified": 1786901030,
+        "narHash": "sha256-WSFCsDSE5ffgD2MqzkM2CYjeFiKhRF/dJUN8uedb6YE=",
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "rev": "27b3b12a8e6375f28ebe122f07d230ca5459bbfa",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
+    "treefmt-nix_6": {
+      "inputs": {
         "nixpkgs": [
           "mori-ui",
           "bun2nix",
@@ -7549,9 +8705,27 @@
         "type": "github"
       }
     },
-    "treefmt-nix_6": {
+    "treefmt-nix_7": {
       "inputs": {
-        "nixpkgs": "nixpkgs_10"
+        "nixpkgs": "nixpkgs_12"
+      },
+      "locked": {
+        "lastModified": 1786901030,
+        "narHash": "sha256-WSFCsDSE5ffgD2MqzkM2CYjeFiKhRF/dJUN8uedb6YE=",
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "rev": "27b3b12a8e6375f28ebe122f07d230ca5459bbfa",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
+    "treefmt-nix_8": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_14"
       },
       "locked": {
         "lastModified": 1786901030,
@@ -7681,6 +8855,38 @@
       }
     },
     "typesafe-hs-src_7": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792929355,
+        "narHash": "sha256-BdiUx8CCkiCCkLNu1O5zXdEBURNz/9e2TjKDO0aHLg4=",
+        "owner": "shinzui",
+        "repo": "typesafe-hs",
+        "rev": "c4b56a01dd23f8844d44440887692f6ac64ef564",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "typesafe-hs",
+        "type": "github"
+      }
+    },
+    "typesafe-hs-src_8": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792929355,
+        "narHash": "sha256-BdiUx8CCkiCCkLNu1O5zXdEBURNz/9e2TjKDO0aHLg4=",
+        "owner": "shinzui",
+        "repo": "typesafe-hs",
+        "rev": "c4b56a01dd23f8844d44440887692f6ac64ef564",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "typesafe-hs",
+        "type": "github"
+      }
+    },
+    "typesafe-hs-src_9": {
       "flake": false,
       "locked": {
         "lastModified": 1792929355,
