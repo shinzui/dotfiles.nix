@@ -4065,11 +4065,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796824146,
-        "narHash": "sha256-YP0cCexKYJR7pdEMtqBfx9POWaMIg6RVEYVTtqI+Uq4=",
+        "lastModified": 1796861167,
+        "narHash": "sha256-/uTgDKaMP/lO3NAo7AEfkYmMEzeenZNTB/d8e1UWwi0=",
         "owner": "shinzui",
         "repo": "mori",
-        "rev": "dbbaf01ef40de4471cee8abea11b71856a88e976",
+        "rev": "d9e89efe5cb4d8796cdcd4928cdd6e2c3ca22ac9",
         "type": "github"
       },
       "original": {
