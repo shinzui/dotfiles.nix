@@ -123,6 +123,15 @@
       url = "github:shinzui/mori-rei-app/bca7f8bf7d5a07af870f1194adc81bf49b48bb08";
       # The HTTP client uses its own qualified source and package cohort.
     };
+    mori-kaizen-src.url = "github:shinzui/mori-kaizen/ffac8aa228b16ceb52814f4bd539192064e0490b";
+    mori-kaizen-mori-src = {
+      url = "github:shinzui/mori/9fb14656f6e53226d5f8bd1bdc2b43ae9e3fae80";
+      flake = false;
+    };
+    mori-kaizen-app-src = {
+      url = "github:shinzui/mori-app/e77fc97871bb895d6b8b6f323808f957844e4eef";
+      flake = false;
+    };
     notion-hub = {
       url = "github:shinzui/notion-hub";
       inputs.tan-effectful-src.url = "git+ssh://git@github.com/topagentnetwork/tan-effectful?rev=5e081ad8019b4731d1da37003c80aaaac6ccb5b5";

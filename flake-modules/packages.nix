@@ -41,6 +41,7 @@
           pg_rman
           bootstrap-repos
           mina
+          mori-kaizen
           shiki
           okf
           ;

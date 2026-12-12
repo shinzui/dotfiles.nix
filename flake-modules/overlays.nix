@@ -95,6 +95,10 @@
         shiki = hsBin "shiki" (hsPkg "shiki");
         okf = hsBin "okf" (hsPkg "okf");
         mori-rei-app = hsBin "mori-rei-app" (hsPkg "mori-rei-app");
+        mori-kaizen = hsBin "mori-kaizen" (import ../derivations/mori-kaizen.nix {
+          inherit inputs;
+          inherit (prev.stdenv.hostPlatform) system;
+        });
         notion-cli = hsBin "notion-cli" (hsPkg "notion-cli");
         notion-hub = hsBin "notion-hub" (hsPkg "notion-hub");
         notion-hub-subscriptions = hsBin "notion-hub-subscriptions"
