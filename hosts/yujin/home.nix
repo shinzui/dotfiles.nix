@@ -1,6 +1,11 @@
 { lib, ... }:
 {
-  imports = [ ../rei-mori-cutover-phase.nix ];
+  imports = [
+    ../rei-mori-cutover-phase.nix
+    ../../home/mori-kaizen.nix
+  ];
+
+  services.postgresql.pgvector = true;
 
   # Yujin is the destination of the runtime move. Until the cutover phase hands
   # it the runtime it is a client of Sungkyung: a private database tunnel, the

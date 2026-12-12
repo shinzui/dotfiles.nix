@@ -7,6 +7,7 @@ in
 {
   "sesh.toml.age".publicKeys = workstationRecipients;
   "mori-rei-app-webhook-secret.age".publicKeys = workstationRecipients;
+  "mori-kaizen-webhook-secret.age".publicKeys = workstationRecipients;
   "rei-api-tokens.age".publicKeys = workstationRecipients;
   "mori-rei-app-recorder.age".publicKeys = workstationRecipients;
 }

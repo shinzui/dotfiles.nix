@@ -173,10 +173,17 @@ registered in `flake-modules/modules.nix`. Apple Container itself is packaged in
 | rei worker (kiroku) | `home/rei.nix` | `com.shinzui.rei-worker-kiroku` | kiroku worker; metrics on `127.0.0.1:9091` |
 | mori automate | `home/mori.nix` | `com.shinzui.mori-automate` | `mori automate daemon`, 10-min ingest interval |
 | mori-rei-app | `home/mori-rei-app.nix` | `com.shinzui.mori-rei-app` | webhook receiver (`mori-rei-app serve`) |
+| mori-kaizen | `home/mori-kaizen.nix` | `com.shinzui.mori-kaizen` | Yujin webhook receiver and reconciliation worker on `127.0.0.1:26863` |
 | notion-hub | `home/notion-hub.nix` | `com.shinzui.notion-hub-subscription` | Notion subscription/sync |
 | rei watchdog | `home/rei-doctor.nix` | `com.shinzui.rei-watchdog` | health check every 5 min (`rei-doctor --heal --notify`); **not** KeepAlive |
 
 See [`rei.md`](rei.md) and [`mori.md`](mori.md) for per-system detail.
+
+The `mori://shinzui/mori-kaizen/packages/mori-kaizen` agent waits for PostgreSQL
+and its agenix webhook secret, creates the `mori_kaizen` database if needed,
+and applies migrations before serving. Check it with
+`curl -fsS http://127.0.0.1:26863/health`. Its logs are in
+`~/.mori-kaizen/logs/`.
 
 Notion Hub's CLI and worker use the same pinned revision from
 `mori://shinzui/notion-hub`. `nhub-db-setup` creates its global database and
