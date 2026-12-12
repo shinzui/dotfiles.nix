@@ -1,7 +1,9 @@
 { config, pkgs, lib, ... }:
 
 let
-  pg = pkgs.postgresql_18;
+  pg = if config.services.postgresql.pgvector
+    then pkgs.postgresql_18.withPackages (extensions: [ extensions.pgvector ])
+    else pkgs.postgresql_18;
   pgDataDir = "${config.home.homeDirectory}/.local/share/postgresql";
   pgData = "${pgDataDir}/data";
   pgStateDir = "${config.home.homeDirectory}/.local/state/postgresql";
@@ -244,6 +246,8 @@ let
 in
 {
   options.services.postgresql = {
+    pgvector = lib.mkEnableOption "the pgvector extension for PostgreSQL";
+
     socketDir = lib.mkOption {
       type = lib.types.str;
       default = pgSocket;
