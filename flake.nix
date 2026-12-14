@@ -109,6 +109,10 @@
       inputs.nixpkgs.follows = "haskell-nix-dev/nixpkgs";
       inputs.haskell-nix-dev.follows = "haskell-nix-dev";
     };
+    # The Hanmoto CLI (mori://shinzui/hanmoto). No follows: the flake rev-pins its
+    # own haskell-nix-dev and Keiro runtime selection, so it builds the same
+    # closure as the project's dev shell and the cachix-warmed dependencies.
+    hanmoto.url = "github:shinzui/hanmoto";
     okf = {
       url = "github:shinzui/okf";
       inputs.nixpkgs.follows = "haskell-nix-dev/nixpkgs";

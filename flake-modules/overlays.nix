@@ -94,6 +94,9 @@
         nihongo = hsBin "nihongo" (hsPkg "nihongo");
         shiki = hsBin "shiki" (hsPkg "shiki");
         okf = hsBin "okf" (hsPkg "okf");
+        # `packages.default` is the server; the CLI is its own output.
+        hanmoto = hsBin "hanmoto"
+          (noHaddock inputs.hanmoto.packages.${prev.stdenv.hostPlatform.system}.hanmoto);
         mori-rei-app = hsBin "mori-rei-app" (hsPkg "mori-rei-app");
         mori-kaizen = hsBin "mori-kaizen" (import ../derivations/mori-kaizen.nix {
           inherit inputs;

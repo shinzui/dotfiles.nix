@@ -61,6 +61,7 @@ in
     ./mori-ui.nix
     ./nihongo.nix
     ./okf.nix
+    ./hanmoto.nix
     ./shiki.nix
     ./notion-cli.nix
     ./notion-hub.nix
