@@ -40,15 +40,14 @@ shikigami-local grant repo-digest --in "$PWD"
 shikigami-local doctor --workspace "$PWD"
 shikigami-local run repo-digest --no-confirm
 shikigami-local runs
-shikigami-local ledger --run "$run_id"
 ```
 
+Use the workflow ID from `runs` with `shikigami-local ledger --run "$run_id"`.
 Reports and approval requests live under
-`${XDG_STATE_HOME:-$HOME/.local/state}/shikigami`. Use the workflow ID from
-`runs` for the ledger. If a run pauses, keep its declaration, database and
-state directory available. Confirm the prompt describes the intended output,
-resolve the review ID once, then resume the same workflow with the same
-declaration and approval settings.
+`${XDG_STATE_HOME:-$HOME/.local/state}/shikigami`. If a run pauses, keep its
+declaration, database and state directory available. Confirm the prompt
+describes the intended output, resolve the review ID once, then resume the
+workflow with the same declaration and approval settings.
 
 ```bash
 shikigami-local approvals pending
@@ -90,7 +89,8 @@ absent.
 ## Qualification
 
 See [ExecPlan 9](plans/9-deploy-standalone-shikigami-through-dotfiles.md) for the
-acceptance procedure and current milestone status. The pinned Shikigami
+acceptance procedure and current milestone status. The implementation commit
+is `8d9e708`. The pinned Shikigami
 revision is `d114ca57bee9c7fa50204d8fd5e35a88fc1bffc2`. The initial Yujin build
 used macOS 27.2.1 (26B131), PostgreSQL 18.7 and Claude Code 2.1.348.
 
@@ -107,3 +107,10 @@ used macOS 27.2.1 (26B131), PostgreSQL 18.7 and Claude Code 2.1.348.
   delivered one report, preserved the single trial commit and reused the
   existing model work. The read-only trial used Claude Code to read the seeded
   README and quoted it in its report.
+
+- A disposable launchd job ran the granted routine, skipped its changed schedule,
+  and resumed scheduling after a fresh grant. Revoking the fixture grants left
+  the job idle with exit code zero. The trial job was removed.
+- Yujin's privileged switch, installed workflow and scheduler enable/disable
+  qualification are pending administrator authentication. Scheduling defaults
+  to disabled.

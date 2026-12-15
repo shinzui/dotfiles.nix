@@ -53,6 +53,7 @@ After a Yujin dotfiles switch, Shikigami should work from an ordinary Git checko
 - The upstream macOS trial proved the installed Claude Code bridge and approval recovery against a disposable database. The successful live trial retained the operator's normal `HOME`, `USER` and `LOGNAME`. A launchd job needs its own environment because it does not source the operator's shell configuration.
 - The review found that `pg-ensure-db` embeds its socket directory and leaves the port to the client. A shell override cannot redirect the generated wrappers reliably. On 2026-12-15 a read-only check on the workstation socket returned role `shinzui`, port 5432, PostgreSQL 18.7 and no `shikigami_local` database.
 - The pinned migrator's `plan` reads the embedded plan without connecting. The runtime's `--check-config` validates settings without running the command. Use a live verification and a recorded run to prove routing.
+- The administrator switch requires interactive authentication on Yujin ([FRIC-1](../friction-log/1-live-dotfiles-switch-requires-an-interactive-administrator.md)). The prepared profile and disposable trials can be checked in advance.
 
 ## Decision Log
 
@@ -73,8 +74,20 @@ it. The branch stayed at its single commit, no additional model session ran,
 and the ledger gained one report delivery.
 
 The disposable test also verified that a missing scheduler gate or injected
-schema-verification failure prevents entry to `shikigami-local up`. Yujin
-activation, the second workflow and the launchd scheduling trial remain open.
+schema-verification failure prevents entry to `shikigami-local up`. The
+opt-in Home Manager generation built and its plist passed `plutil -lint`.
+A temporary launchd job used that plist's lifecycle settings with the
+disposable package and private trial directories. It delivered scheduled
+workflow `f2c1cbfb-c1c8-5e62-b795-69a5dd22c175`, skipped the changed schedule
+through a due minute, and delivered workflow
+`8ccb4334-6a00-5a1d-be1c-e2d35cc79140` at 23:10 UTC after a fresh grant.
+After revocation the job exited zero, stayed idle through its restart
+interval, and was removed. The disposable PostgreSQL cluster was stopped.
+
+Yujin activation, the installed workflow and the installed scheduler
+enable/disable trial remain open. The pre-switch inventory confirmed that
+the workstation socket still has no `shikigami_local` database. FRIC-1 was
+accepted and the switch requires authentication in the prepared Rex terminal.
 
 ## Context and Orientation
 

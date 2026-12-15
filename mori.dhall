@@ -21,6 +21,15 @@ in  Schema.Project::{
         }
       ]
     , packages = ./mori/packages.dhall
+    , okfBundles =
+      [ Schema.OkfBundle::{
+        , name = "friction-log"
+        , path = "docs/friction-log"
+        , okfVersion = "0.2"
+        , profile = Some "docs/friction-log/profile.dhall"
+        , description = Some "Friction met while implementing plans, before triage into bug reports and requests"
+        }
+      ]
     , dependencies = [ "hercules-ci/flake-parts" ]
     , dependencyRefs =
       [ Schema.MoriRef::{ namespace = "hercules-ci", name = "flake-parts" } ]
