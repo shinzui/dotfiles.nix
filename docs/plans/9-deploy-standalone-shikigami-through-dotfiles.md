@@ -21,6 +21,11 @@ provenance:
       at: 2026-12-15T22:54:55Z
       mode: "update"
       note: "Separate host and disposable checks, specify wrapper targets and approval evidence, and gate launchd on verified migrations."
+    - model: "gpt-6.2-sol"
+      harness: "codex-cli"
+      at: 2026-12-15T23:04:07Z
+      mode: "implement"
+      note: "Implement pinned standalone CLI, database activation, and opt-in scheduler with disposable checks"
 ---
 
 # Deploy standalone Shikigami through dotfiles
@@ -35,8 +40,8 @@ After a Yujin dotfiles switch, Shikigami should work from an ordinary Git checko
 
 ## Progress
 
-- [ ] M1. Build the dotfiles profile with the pinned standalone package and host-scoped configuration. Verify installed schema discovery and configuration from an unrelated checkout before switching.
-- [ ] M2. Prove fresh setup, repeat setup, conflicting environment handling and failure with PostgreSQL unavailable using a disposable cluster and the generated activation step.
+- [x] M1 (2026-12-15). Built the full Yujin system and user profile at Shikigami `d114ca5`. The four commands reported the pin, a fresh checkout scaffold imported the installed schema, and configuration and migration-plan checks passed. Sungkyung evaluated with the option disabled and no managed package.
+- [x] M2 (2026-12-15). The disposable activation left the catalog empty in dry-run mode, applied 129 migrations with conflicting environment variables, reported all 129 as already applied on rerun, passed both verifiers and failed as expected with the cluster stopped or the verifier injected to fail.
 - [ ] M3. Pass doctor, a live report and approval recovery on Yujin. Also prove the pending run survives a database restart in a separate disposable trial.
 - [ ] M4. Qualify opt-in routine supervision under launchd. Observe a scheduled report, a changed declaration skipped until it receives a fresh grant, and a clean stop.
 
@@ -59,7 +64,17 @@ After a Yujin dotfiles switch, Shikigami should work from an ordinary Git checko
 
 ## Outcomes & Retrospective
 
-Implementation and live activation are pending.
+The package, activation and opt-in launchd definitions are implemented. The
+disposable live trial passed doctor, used Claude Code 2.1.348 to read and report
+on the fixture, and recovered workflow `8aaca178-a7be-5e9e-9a65-8e7a6e166a52`.
+The same review stayed pending after restarting the disposable PostgreSQL
+18.7 cluster on port 55432. A new process resolved it once and another resumed
+it. The branch stayed at its single commit, no additional model session ran,
+and the ledger gained one report delivery.
+
+The disposable test also verified that a missing scheduler gate or injected
+schema-verification failure prevents entry to `shikigami-local up`. Yujin
+activation, the second workflow and the launchd scheduling trial remain open.
 
 ## Context and Orientation
 
@@ -71,7 +86,7 @@ A routine consists of a Dhall declaration (a typed configuration file describing
 
 The first immutable standalone package qualified on arm64 macOS was `d114ca57bee9c7fa50204d8fd5e35a88fc1bffc2`. It exports `packages.aarch64-darwin.shikigami-local` with `shikigami-local`, `shikigami-agent-run`, `shikigami-agent-launch`, `shikigami-migrate` and the Dhall schema. The later qualification record at `mori://shinzui/shikigami/plans/31-deployable-service-stack-process-compose-packaging-and-configuration` corrects the install check to use `plan` and documents the trial of this exact package. See `mori://shinzui/shikigami/plans/144-run-claude-code-and-codex-as-governed-skill-model-providers-through-a-per-run-mcp-bridge` for live bridge qualification. If Mori resolves only `mori://shinzui/shikigami`, open the corresponding `docs/plans/<slug>.md` under that root using the full final URI segment. The operator guides resolve as `mori://shinzui/shikigami/okf/user/concepts/DOC-24` and `mori://shinzui/shikigami/okf/user/concepts/DOC-21`.
 
-In `mori://shinzui/shikigami`, the roles share one frozen set of Cabal dependencies, migrations read their own configuration, and the local vendor CLI calls tools through the governed bridge. See project-relative `docs/adr/0039-deployment-roles-share-a-frozen-cabal-source-closure.md`, `docs/adr/0032-the-migration-cli-keeps-a-dedicated-configuration-boundary.md` and `docs/adr/0140-cli-sessions-are-turn-mapped-model-providers-behind-a-per-run-mcp-bridge.md`. These are plain Markdown decisions with artifact-level references pending.
+In `mori://shinzui/shikigami`, the roles share one frozen set of Cabal dependencies, migrations read their own configuration, and the local vendor CLI calls tools through the governed bridge. See project-relative `docs/adr/0039-deployment-roles-share-a-frozen-cabal-source-closure.md`, `docs/adr/0032-the-migration-cli-keeps-a-dedicated-configuration-boundary.md` and `docs/adr/0140-cli-sessions-are-turn-mapped-model-providers-behind-a-per-run-mcp-bridge.md`. These are plain Markdown decisions with artifact-level references pending. The workstation rollout decision is recorded in [Keep standalone Shikigami state on the workstation](../adr/3-keep-standalone-shikigami-on-the-workstation.md).
 
 ## Plan of Work
 
@@ -180,7 +195,7 @@ nix build --impure --out-link "$trial/profile" --expr '
 export PATH="$trial/profile/bin:$PATH"
 ```
 
-Repeat the catalog query after the dry invocation and expect no row. Execute the real activation fragment twice with `PG_CONNECTION_STRING` and `DATABASE_URL` set to `host=/missing dbname=wrong`, `PGPORT=1` and `PGUSER=wrong` for the managed commands only. Expect one database on the test socket, the first migration pass to apply the schema, and only `already_applied` entries on the second pass. Require both verification commands to succeed. Inject a failing verifier in a test build and expect a nonzero setup result. In live mode continue through the M3 procedure before shutdown. At the end of the trial stop the cluster, disarm the stop trap and rerun init. Expect a bounded readiness error and no fallback to the workstation. Fail the driver on any missing observation.
+Repeat the catalog query after the dry invocation and expect no row. Execute the real activation fragment twice with `PG_CONNECTION_STRING` and `DATABASE_URL` set to `host=/missing dbname=wrong`, `PGPORT=1` and `PGUSER=wrong` for the managed commands only. Expect one database on the test socket, the first migration pass to apply the schema, and only `already_applied` entries on the second pass. The first pass uses the migrator label `applied_now`. Require both verification commands to succeed. Inject a failing verifier in a test build and expect a nonzero setup result. In live mode continue through the M3 procedure before shutdown. At the end of the trial stop the cluster, disarm the stop trap and rerun init. Expect a bounded readiness error and no fallback to the workstation. Fail the driver on any missing observation.
 
 ### M3. Activate and exercise the installed commands
 

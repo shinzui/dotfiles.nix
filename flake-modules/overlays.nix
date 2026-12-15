@@ -93,6 +93,7 @@
         keiro-ui = inputs.keiro-ui.packages.${prev.stdenv.hostPlatform.system}.console;
         nihongo = hsBin "nihongo" (hsPkg "nihongo");
         shiki = hsBin "shiki" (hsPkg "shiki");
+        shikigami-local = hsBinShare "shikigami-local" inputs.shikigami.packages.${prev.stdenv.hostPlatform.system}.shikigami-local;
         okf = hsBin "okf" (hsPkg "okf");
         # `packages.default` is the server; the CLI is its own output.
         hanmoto = hsBin "hanmoto"

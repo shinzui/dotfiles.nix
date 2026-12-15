@@ -55,30 +55,11 @@ let
     exec "${pg}/bin/$tool" "$@"
   '';
 
-  pg-ensure-db = pkgs.writeShellScriptBin "pg-ensure-db" ''
-    set -euo pipefail
-    DBNAME="''${1:?Usage: pg-ensure-db <database-name>}"
-    PGHOST="${pgSocket}"
-
-    echo "Waiting for PostgreSQL..."
-    for i in $(seq 1 30); do
-      if ${pg}/bin/pg_isready -h "$PGHOST" > /dev/null 2>&1; then break; fi
-      sleep 1
-    done
-
-    if ! ${pg}/bin/pg_isready -h "$PGHOST" > /dev/null 2>&1; then
-      echo "Error: PostgreSQL not ready. Check: launchctl list | grep postgresql"
-      exit 1
-    fi
-
-    if ! ${pg}/bin/psql -h "$PGHOST" -lqt | cut -d \| -f 1 | grep -qw "$DBNAME"; then
-      echo "Creating $DBNAME database..."
-      ${pg}/bin/createdb -h "$PGHOST" "$DBNAME"
-      echo "Database '$DBNAME' created."
-    else
-      echo "Database '$DBNAME' already exists."
-    fi
-  '';
+  pg-ensure-db = (import ./pg-ensure-db.nix {
+    inherit pkgs;
+    postgresql = pg;
+    socketDir = pgSocket;
+  }).ensure;
 
   pg-backup = pkgs.writeShellScriptBin "pg-backup" (''
     set -euo pipefail

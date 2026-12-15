@@ -39,6 +39,7 @@ in
     ./television.nix
     ./nix-search-tv.nix
     ./postgresql.nix
+    ./shikigami.nix
     ./local-web-proxy.nix
     ./apple-container.nix
     ./redpanda.nix

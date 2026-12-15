@@ -6,6 +6,7 @@
   ];
 
   services.postgresql.pgvector = true;
+  workstation.shikigami.enable = true;
 
   # Yujin is the destination of the runtime move. Until the cutover phase hands
   # it the runtime it is a client of Sungkyung: a private database tunnel, the
