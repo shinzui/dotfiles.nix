@@ -8,7 +8,15 @@ and named rejections; processes, routers, workflows, operations; integration
 contracts, intakes, emits and publishers; work queues, dispatches and read
 models. It also scans the service's Haskell sources for coordination code the
 DSL does not declare (hand-written process managers, routers, workflows,
-queues) so the model is not limited to what the specs happen to cover.
+queues, subscription consumers) so the model is not limited to what the specs
+happen to cover, flags spec aggregates that are the state stream of a
+hand-written process manager, and lists the committed service-topology
+documents.
+
+Inside a git work tree only files git tracks, or would track, are read, so
+ignored build and scratch copies of the repository are not mistaken for more
+services. The directory tree is walked instead outside git, and when git lists
+no file of the wanted kind (a superproject whose services are submodules).
 
 This is a line-oriented reader, not the keiro-dsl parser. It relies on the
 DSL's layout conventions: top-level nodes start in column 0 and their bodies
@@ -20,21 +28,25 @@ Usage:
     keiro_inventory.py [PROJECT_DIR] --summary  # human-readable summary
     keiro_inventory.py --workspace path/to/svc.keiro-workspace
     keiro_inventory.py --spec a.keiro --spec b.keiro
+    keiro_inventory.py [PROJECT_DIR] --only domain/a.keiro   # whole service read, one spec printed
     keiro_inventory.py [PROJECT_DIR] --no-haskell
 """
 
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
+import subprocess
 import sys
 from pathlib import Path
 
 EXCLUDED_DIRS = {
     ".git",
     ".tmp",
+    ".dev",
     ".backups",
     ".direnv",
     "dist-newstyle",
@@ -79,6 +91,11 @@ HASKELL_COORDINATION_MODULES = {
     "Keiro.PGMQ": "queue",
     "Keiro.Inbox": "inbox",
     "Keiro.Outbox": "outbox",
+    # Consumers of the event log that use none of the keiro coordination
+    # modules: hand-rolled followers and subscription workers. Reactors are
+    # usually written this way; so are projections and plumbing.
+    "Kiroku.Store.Subscription": "subscription",
+    "Shibuya.Adapter": "subscription",
 }
 
 IDENT = r"[A-Za-z_][A-Za-z0-9_'.-]*"
@@ -88,7 +105,41 @@ def skip_dir(name: str) -> bool:
     return name in EXCLUDED_DIRS or name.startswith(".keiro-dsl-")
 
 
+_GIT_FILES: dict[Path, list[Path] | None] = {}
+
+
+def git_files(root: Path) -> list[Path] | None:
+    """Files git tracks or would track under root, or None when root is not in a work tree.
+
+    Ignored directories often hold whole copies of the repository (build
+    baselines, scratch worktrees), each with its own manifest and sources.
+    Reading them reports every service and module several times over.
+    """
+    if root not in _GIT_FILES:
+        try:
+            out = subprocess.run(
+                ["git", "-C", str(root), "ls-files", "-z", "--cached", "--others", "--exclude-standard"],
+                capture_output=True, check=True, timeout=120,
+            ).stdout
+            _GIT_FILES[root] = [root / f for f in out.decode("utf-8", "replace").split("\0") if f]
+        except (OSError, subprocess.SubprocessError):
+            _GIT_FILES[root] = None
+    return _GIT_FILES[root]
+
+
 def walk(root: Path, suffix: str):
+    """Yield files under root with this suffix: git's view when there is one, else the tree."""
+    listed = [f for f in git_files(root) or [] if f.name.endswith(suffix)]
+    if listed:
+        def order(p: Path):
+            # Same order as the tree walk below: a directory's files, then its subdirectories.
+            parts = p.relative_to(root).parts
+            return tuple((1, d) for d in parts[:-1]) + ((0, parts[-1]),)
+
+        for p in sorted(set(listed), key=order):
+            if not any(skip_dir(d) for d in p.relative_to(root).parts[:-1]) and p.is_file():
+                yield p
+        return
     for dirpath, dirnames, filenames in os.walk(root):
         dirnames[:] = sorted(d for d in dirnames if not skip_dir(d))
         for f in sorted(filenames):
@@ -185,6 +236,26 @@ def words(s: str) -> list[str]:
     return s.replace("{", " ").replace("}", " ").split()
 
 
+def apply_transition_clauses(transition: dict, text: str) -> None:
+    """Record the clauses of a transition: one per line, or several joined by `;`
+    after the arrow (`A -- Cmd --> emit E ; goto B`)."""
+    for clause in text.split(";"):
+        c = clause.strip()
+        if not c:
+            continue
+        w = c.split()
+        if w[0] == "guard":
+            transition["guard"] = c[len("guard"):].strip()
+        elif w[0] == "outcome":
+            transition["outcome"] = c[len("outcome"):].strip()
+        elif w[0] == "emit":
+            transition["emits"].extend(w[1:2])
+        elif w[0] == "goto":
+            transition["to"] = w[1] if len(w) > 1 else None
+        elif c.startswith("implementation hole"):
+            transition["implementationHole"] = True
+
+
 def parse_aggregate(name, block, doc):
     agg = {
         "name": name,
@@ -221,6 +292,7 @@ def parse_aggregate(name, block, doc):
                 "line": no,
             }
             agg["transitions"].append(current)
+            apply_transition_clauses(current, s[m.end():].split("#", 1)[0])
             section = "transition"
             continue
         head = s.split()[0]
@@ -269,16 +341,7 @@ def parse_aggregate(name, block, doc):
                 agg["registers"].append({"name": rm.group(1), "type": rm.group(2)})
             continue
         if section == "transition" and current is not None:
-            if head == "guard":
-                current["guard"] = s[len("guard"):].strip()
-            elif head == "outcome":
-                current["outcome"] = s[len("outcome"):].strip()
-            elif head == "emit":
-                current["emits"].extend(s.split()[1:2])
-            elif head == "goto":
-                current["to"] = s.split()[1] if len(s.split()) > 1 else None
-            elif s.startswith("implementation hole"):
-                current["implementationHole"] = True
+            apply_transition_clauses(current, s)
     agg["rejections"] = sorted(
         {
             t["outcome"].split(None, 1)[1]
@@ -653,9 +716,34 @@ def read_spec(path: Path) -> dict:
 # Haskell coordination scan
 
 
+ANY_IMPORT = re.compile(r'^import\s+(?:"[^"]*"\s+)?(?:qualified\s+)?([A-Z][A-Za-z0-9_.\']*)')
+STREAM_CATEGORY = re.compile(r'\b(?:categoryUnsafe|CategoryName)\s+"([^"]+)"')
+
+
+def generated_import(module: str) -> tuple[str, str] | None:
+    """(owner, piece) for an import of a keiro-dsl generated module, else None.
+
+    Three layouts exist: `Generated.<Root>.<Owner>.<Piece>`,
+    `<Root>.Generated.<Context>.<Owner>.<Piece>` and `<Root>.<Owner>.Generated.<Piece>`.
+    The owner is an aggregate (or process) name; the piece is Domain, Codec,
+    EventStream, Transducer and so on. Service-level modules (a projection
+    catalog, say) come back under the namespace segment that stands where an
+    owner would. Shared structural types have no owner and are skipped.
+    """
+    segs = module.split(".")
+    if "Generated" not in segs:
+        return None
+    g = segs.index("Generated")
+    after = len(segs) - g - 1
+    if after == 0 or "Structural" in segs[g + 1 :]:
+        return None
+    if after == 1:
+        return (segs[g - 1], segs[-1]) if g >= 1 else None
+    return (segs[-2], segs[-1])
+
+
 def scan_haskell(root: Path) -> list[dict]:
     found = []
-    import_re = re.compile(r"^import\s+(?:qualified\s+)?(Keiro\.[A-Za-z.]+)")
     for path in walk(root, ".hs"):
         parts = set(path.parts)
         if "Generated" in parts or parts & {"test", "tests", "bench"} or any(
@@ -663,21 +751,78 @@ def scan_haskell(root: Path) -> list[dict]:
         ):
             continue
         kinds = set()
+        generated: dict[str, set[str]] = {}
+        categories: set[str] = set()
         try:
             with path.open(errors="replace") as fh:
                 for line in fh:
-                    m = import_re.match(line)
+                    categories.update(STREAM_CATEGORY.findall(line))
+                    m = ANY_IMPORT.match(line)
                     if not m:
                         continue
                     mod = m.group(1)
+                    gen = generated_import(mod)
+                    if gen:
+                        generated.setdefault(gen[0], set()).add(gen[1])
                     for prefix, kind in HASKELL_COORDINATION_MODULES.items():
                         if mod == prefix or mod.startswith(prefix + "."):
                             kinds.add(kind)
         except OSError:
             continue
         if kinds:
-            found.append({"path": str(path.relative_to(root)), "kinds": sorted(kinds)})
+            found.append(
+                {
+                    "path": str(path.relative_to(root)),
+                    "kinds": sorted(kinds),
+                    # Generated modules this module imports, by owner name, and the
+                    # stream category literals it mentions. Both help tell which
+                    # spec aggregate a hand-written process manager keeps as state.
+                    "generatedImports": {k: sorted(v) for k, v in sorted(generated.items())},
+                    "streamCategories": sorted(categories),
+                }
+            )
     return found
+
+
+TOPOLOGY_SCHEMA_PREFIX = "keiro-dsl/service-topology/"
+FIXTURE_DIRS = {"test", "tests", "fixtures", "test-fixtures", "golden", "goldens"}
+
+
+def find_topology_documents(root: Path) -> list[dict]:
+    """Committed keiro-dsl service-topology documents, recognised by their schema field.
+
+    A document is one long line of JSON, so reading it here saves reading it
+    whole elsewhere. Projects name and place it differently and often keep a
+    second, identical copy for a package to embed.
+    """
+    docs = []
+    for path in walk(root, ".json"):
+        rel = path.relative_to(root)
+        if "topology" not in path.name.lower() or FIXTURE_DIRS & set(rel.parts[:-1]):
+            continue
+        try:
+            raw = path.read_bytes()
+            doc = json.loads(raw)
+        except (OSError, ValueError):
+            continue
+        if not isinstance(doc, dict) or not str(doc.get("schema", "")).startswith(TOPOLOGY_SCHEMA_PREFIX):
+            continue
+        generator = doc.get("generator") if isinstance(doc.get("generator"), dict) else {}
+        source = doc.get("source") if isinstance(doc.get("source"), dict) else {}
+        docs.append(
+            {
+                "path": str(rel),
+                "schema": doc["schema"],
+                "service": doc.get("service"),
+                "generatorVersion": generator.get("version"),
+                "source": source.get("path"),
+                "members": len(doc.get("members") or []),
+                "sha256": hashlib.sha256(raw).hexdigest(),
+            }
+        )
+    for d in docs:
+        d["identicalTo"] = [o["path"] for o in docs if o is not d and o["sha256"] == d["sha256"]]
+    return docs
 
 
 def find_hole_modules(root: Path) -> list[str]:
@@ -734,22 +879,60 @@ def build(root: Path, workspace: Path | None, specs: list[Path], haskell: bool) 
         "specs": parsed,
         "notes": notes,
     }
+    inventory["topologyDocuments"] = find_topology_documents(root)
     if haskell:
         inventory["haskellCoordination"] = scan_haskell(root)
         inventory["holeModules"] = find_hole_modules(root)
     # Cross-reference: aggregates that are a process's saga are coordination
     # state, not domain aggregates.
     sagas = {pr["saga"] for s in parsed for pr in s["processes"] if pr["saga"]}
+    managers = [
+        h for h in inventory.get("haskellCoordination", []) if "process-manager" in h["kinds"]
+    ]
     for s in parsed:
         for a in s["aggregates"]:
             a["isSaga"] = a["name"] in sagas
+            # A hand-written Keiro.ProcessManager module that imports this
+            # aggregate's generated modules either keeps it as its own state
+            # stream or dispatches commands to it. Importing the Transducer means
+            # the module assembles the stream itself, which is what the owner
+            # does; a target is normally reached through its EventStream alone.
+            # No DSL process names such an aggregate, so isSaga stays false.
+            users = [
+                {"path": h["path"], "generatedModules": h["generatedImports"][a["name"]],
+                 "streamCategories": h["streamCategories"]}
+                for h in managers
+                if a["name"] in h["generatedImports"]
+            ]
+            a["handWrittenProcessManagers"] = users
+            a["isHandWrittenSaga"] = not a["isSaga"] and any(
+                "Transducer" in u["generatedModules"] for u in users
+            )
     return inventory
+
+
+def matches_only(spec_path: str, only: str, root: Path) -> bool:
+    """Does --only name this spec? By path from the project root or the current
+    directory, or by trailing path components (`alert.keiro`, `domain/alert.keiro`)."""
+    target = Path(only)
+    if spec_path in {str((root / target).resolve()), str(target.resolve())}:
+        return True
+    parts = Path(os.path.normpath(only)).parts
+    return Path(spec_path).parts[-len(parts):] == parts
 
 
 def summarize(inv: dict) -> str:
     out = []
     for ws in inv["workspaces"]:
         out.append(f"workspace {ws['path']}  service={ws['service']}  specs={len(ws['specs'])}")
+    for t in inv.get("topologyDocuments", []):
+        same = f"  identical to {', '.join(t['identicalTo'])}" if t["identicalTo"] else ""
+        out.append(
+            f"topology {t['path']}  {t['schema']}  service={t['service']}  members={t['members']}"
+            f"  keiro-dsl {t['generatorVersion']}{same}"
+        )
+    if "topologyDocuments" in inv and not inv["topologyDocuments"]:
+        out.append("topology: no committed service-topology document found")
     for s in inv["specs"]:
         out.append("")
         out.append(f"== {s['path']}  (language {s['language'] or 'unversioned'}, context {s['context']}, module {s['module']})")
@@ -757,6 +940,10 @@ def summarize(inv: dict) -> str:
             out.append("   doc: " + s["headerDoc"].splitlines()[0])
         for a in s["aggregates"]:
             tag = " [saga]" if a["isSaga"] else ""
+            if a.get("isHandWrittenSaga"):
+                tag += " [hand-written saga? state of " + ", ".join(
+                    u["path"] for u in a["handWrittenProcessManagers"] if "Transducer" in u["generatedModules"]
+                ) + "]"
             out.append(f"  aggregate {a['name']}{tag}  states={' '.join(a['states'])}  terminal={','.join(a['terminalStates']) or '-'}")
             out.append(f"    commands: {', '.join(a['commands'])}")
             out.append(f"    events:   {', '.join(e['name'] for e in a['events'])}")
@@ -813,10 +1000,15 @@ def summarize(inv: dict) -> str:
         out.append("")
         out.append("== Hand-written Haskell coordination (not declared in the DSL unless matched above)")
         for h in inv["haskellCoordination"]:
-            out.append(f"  {h['path']}: {', '.join(h['kinds'])}")
+            extra = ""
+            if h.get("generatedImports"):
+                extra += "  generated: " + ", ".join(h["generatedImports"])
+            if h.get("streamCategories"):
+                extra += "  categories: " + ", ".join(h["streamCategories"])
+            out.append(f"  {h['path']}: {', '.join(h['kinds'])}{extra}")
     if inv.get("holeModules"):
         out.append("")
-        out.append(f"== Hole modules ({len(inv['holeModules'])}) — invariant prose often lives here")
+        out.append(f"== Hole modules ({len(inv['holeModules'])}) — hand-written ones may explain a rule; generated ones often hold only witnesses")
         for h in inv["holeModules"]:
             out.append(f"  {h}")
     for n in inv["notes"]:
@@ -830,6 +1022,9 @@ def main() -> int:
     ap.add_argument("project", nargs="?", default=".", help="service project root (default: .)")
     ap.add_argument("--workspace", type=Path, help="read exactly this .keiro-workspace manifest")
     ap.add_argument("--spec", type=Path, action="append", default=[], help="read this .keiro file (repeatable)")
+    ap.add_argument("--only", action="append", default=[], metavar="SPEC",
+                    help="print only this spec's entry (repeatable); the whole service is still read, "
+                         "so cross-references such as isSaga stay correct")
     ap.add_argument("--summary", action="store_true", help="print a human-readable summary instead of JSON")
     ap.add_argument("--no-haskell", action="store_true", help="skip the Haskell coordination scan")
     args = ap.parse_args()
@@ -840,6 +1035,12 @@ def main() -> int:
         return 2
     inv = build(root, args.workspace.resolve() if args.workspace else None,
                 [p.resolve() for p in args.spec], not args.no_haskell)
+    if args.only and inv["specs"]:
+        missing = [o for o in args.only if not any(matches_only(s["path"], o, root) for s in inv["specs"])]
+        if missing:
+            print("--only matches no member spec: " + ", ".join(missing), file=sys.stderr)
+            return 2
+        inv["specs"] = [s for s in inv["specs"] if any(matches_only(s["path"], o, root) for o in args.only)]
     if not inv["specs"]:
         print(f"no keiro-dsl specs found under {root}", file=sys.stderr)
         if args.summary:

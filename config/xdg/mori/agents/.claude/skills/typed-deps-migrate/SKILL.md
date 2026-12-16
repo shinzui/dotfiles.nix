@@ -1,6 +1,6 @@
 ---
 name: typed-deps-migrate
-version: "0.1.1"
+version: "0.2.0"
 description: >
   Migrate a project's mori.dhall from untyped text dependencies to typed MoriRef
   companions, at the right grain — project-grained where the name means a whole project,
@@ -468,3 +468,12 @@ Be honest with the user about the ceiling. A package-grained manifest gives a
   file gains a dependency and `mori.dhall` does not. For Haskell projects, the
   `cabal-deps-sync` skill (`mori kit install cabal-deps-sync`) re-derives the mapping
   from the build files.
+
+## Repository Dhall import boundary
+
+Repository-controlled Dhall is sealed. Use relative imports that stay inside the evaluation
+root, embedded mori-schema URLs, installed extension schema URLs, or other URLs with a Dhall
+sha256 pin. Do not introduce env:, absolute, home-relative, out-of-root, missing, or custom-header
+imports. Symbolic links must also stay inside the root. Run `mori validate` after edits and use
+`mori help sealed-evaluation` to repair a refusal. Hash-pinned external imports can fetch on a
+cache miss; the operator's own user config is outside this repository policy.

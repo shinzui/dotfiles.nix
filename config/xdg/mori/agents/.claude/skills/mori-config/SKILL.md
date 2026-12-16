@@ -1,6 +1,6 @@
 ---
 name: mori-config
-version: "0.5.0"
+version: "0.9.0"
 description: >
   Help author, validate, and edit mori.dhall project configuration files. Covers project
   identity, packages, dependencies, repositories, documentation, skills, and subagents.
@@ -356,6 +356,26 @@ a bundle. Names must match `[a-z][a-z0-9-]*`:
 
 Run `mori help okf` for discovery commands and the addressing rules.
 
+### Platform transition bundles
+
+For cross-project responsibility movements, use the released `coordination.transitions` profile
+from `mori://shinzui/okf-profiles` and its `adopt-transitions` blueprint. Register a normal
+`Schema.OkfBundle` named `transitions`, pinning the descriptor to a release and semantic hash.
+Each `Transition` concept has a coordinator-owned `TR-N` handle, predecessors with independent
+retirement dispositions, known or pending successors, duties, environments and requirement owners.
+
+Run both strict `okf validate --profile PROFILE --strict BUNDLE` and
+`mori transitions validate --path PROJECT`; registration's profile checks remain advisory.
+Refresh declared intent with `mori observe --path PROJECT`. Evidence belongs in immutable
+`mori transitions import-observation FILE` envelopes, separately attributed as declared,
+source-observed, runtime-observed or owner-accepted. Never invent production measurements,
+complete inventories or acceptance from an empty dependency query or a completed plan.
+
+Use `mori transitions retirement --project NAMESPACE/NAME --output review.json` and
+`mori transitions diff review.json --live` to inspect duties, freshness and named owner actions.
+The live diff inherits the capture scope unless selectors are supplied. `mori help transitions`
+is the authoring and evidence contract; readiness authorizes no retirement or lifecycle change.
+
 ### Skills and subagents (optional)
 
 ```dhall
@@ -450,3 +470,40 @@ project *and* its extension files in one pass.
 - `Some value` for optional present, `None Type` for optional absent
 - `Schema.Type::{ field = value }` uses defaults for unspecified fields
 - Enums: `Schema.Language.Haskell`, `Schema.PackageType.Library`, etc.
+
+## Repository Dhall import boundary
+
+Repository-controlled Dhall is sealed. Use relative imports that stay inside the evaluation
+root, embedded mori-schema URLs, installed extension schema URLs, or other URLs with a Dhall
+sha256 pin. Do not introduce env:, absolute, home-relative, out-of-root, missing, or custom-header
+imports. Symbolic links must also stay inside the root. Run `mori validate` after edits and use
+`mori help sealed-evaluation` to repair a refusal. Hash-pinned external imports can fetch on a
+cache miss; the operator's own user config is outside this repository policy.
+
+Observed projects refresh automatically with the daemon; use `mori help registry-refresh`
+and `mori registry freshness` to diagnose stale registrations.
+
+
+## Shared registries and local checkouts
+
+A `mori://` reference identifies an artifact; it does not select a registry server.
+Use the configured registry and do not assume a catalog entry means its checkout exists.
+`mori registry identity show` identifies a local registry; `mori help registry-access`
+explains personal tokens and registry, namespace or project grants. `mori registry push`
+publishes portable checkout snapshots to a shared registry; own and fork projects need
+stable IDs (`mori identity mint --write`) before crossing registries. Publishing requires
+an operator token or a principal with the appropriate `publish` grant; it does not grant
+permission to administer identities or access controls.
+
+On a read-only teammate machine, use `mori-lite sync`, `mori-lite search`, and
+`mori-lite agent context <namespace/name>`. `mori-lite clone` obtains a missing checkout;
+`mori-lite path` resolves files only after a checkout is bound. Read the cloned source
+before making API claims. Grant changes replace the client's cache on sync; a project
+renamed out of a granted namespace currently needs `mori-lite sync --full` to evict it.
+
+
+Documentation discovery is explicit: declare an OKF bundle with
+`Schema.OkfBundle::{ name = "guides", path = "docs", okfVersion = "0.2", isDocumentation = True }`
+when it should appear in `mori registry docs`. The default is `False`; all bundles
+remain discoverable through `mori registry bundles`. Use the completion form so
+future defaulted fields remain compatible.

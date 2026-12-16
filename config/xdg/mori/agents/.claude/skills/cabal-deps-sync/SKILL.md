@@ -1,6 +1,6 @@
 ---
 name: cabal-deps-sync
-version: "1.0.1"
+version: "1.1.0"
 description: >
   Inspect a Haskell project's .cabal files and sync the dependency declarations in its
   mori.dhall against the local mori registry — mapping cabal build-depends to registered
@@ -338,3 +338,12 @@ with your recommendation for each.
 - **A conditional cabal block (`if flag(...)`) hides a dep** → the parser reads
   `build-depends` inside conditionals too, so its deps appear; if a flag is off by
   default and the dep is not really used, drop it when editing.
+
+## Repository Dhall import boundary
+
+Repository-controlled Dhall is sealed. Use relative imports that stay inside the evaluation
+root, embedded mori-schema URLs, installed extension schema URLs, or other URLs with a Dhall
+sha256 pin. Do not introduce env:, absolute, home-relative, out-of-root, missing, or custom-header
+imports. Symbolic links must also stay inside the root. Run `mori validate` after edits and use
+`mori help sealed-evaluation` to repair a refusal. Hash-pinned external imports can fetch on a
+cache miss; the operator's own user config is outside this repository policy.

@@ -1,6 +1,6 @@
 ---
 name: mori-bootstrap-corpus
-version: "0.2.1"
+version: "0.3.0"
 description: >
   Bootstrap a complete corpus project from a repo name — initializes git, adds upstream
   subtrees, writes mori.dhall and Justfile, validates, registers, and optionally sets up
@@ -343,3 +343,12 @@ The user provides a repo name (e.g., `hasql`, `nikita-volkov/hasql`). Drive the 
 - **Subtree add fails** → ensure at least one commit exists in the repo
 - **Branch detection fails** → check the GitHub URL is correct and repo is public
 - **Dependency resolution fails** → ensure corpus is registered (`mori registry list`)
+
+## Repository Dhall import boundary
+
+Repository-controlled Dhall is sealed. Use relative imports that stay inside the evaluation
+root, embedded mori-schema URLs, installed extension schema URLs, or other URLs with a Dhall
+sha256 pin. Do not introduce env:, absolute, home-relative, out-of-root, missing, or custom-header
+imports. Symbolic links must also stay inside the root. Run `mori validate` after edits and use
+`mori help sealed-evaluation` to repair a refusal. Hash-pinned external imports can fetch on a
+cache miss; the operator's own user config is outside this repository policy.

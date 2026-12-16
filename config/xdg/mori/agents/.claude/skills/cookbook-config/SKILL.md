@@ -1,6 +1,6 @@
 ---
 name: cookbook-config
-version: "0.2.0"
+version: "0.3.0"
 description: >
   Help author, validate, and edit mori/cookbook.dhall cookbook extension catalogs. Covers
   entry fields, content types, topics, imports, and validation rules. TRIGGER when: user
@@ -282,3 +282,12 @@ mori extension query cookbook
 mori extension query cookbook --topic database
 mori extension query cookbook --content-type pattern
 ```
+
+## Repository Dhall import boundary
+
+Repository-controlled Dhall is sealed. Use relative imports that stay inside the evaluation
+root, embedded mori-schema URLs, installed extension schema URLs, or other URLs with a Dhall
+sha256 pin. Do not introduce env:, absolute, home-relative, out-of-root, missing, or custom-header
+imports. Symbolic links must also stay inside the root. Run `mori validate` after edits and use
+`mori help sealed-evaluation` to repair a refusal. Hash-pinned external imports can fetch on a
+cache miss; the operator's own user config is outside this repository policy.
