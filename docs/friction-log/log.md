@@ -1,5 +1,11 @@
 # Bundle Update Log
 
+## 2026-12-16
+
+* **Update**: FRIC-2 accepted: Retry the interrupted activation with a temporary Brew environment so the switches can qualify Shikigami.
+
+* **Addition**: FRIC-2 records blocked environment friction with mori://shinzui/dotfiles.nix: Homebrew cask upgrades prompt during the Yujin switch
+
 ## 2026-12-15
 
 * **Update**: FRIC-1 accepted: Treat administrator authentication as part of live workstation activation.

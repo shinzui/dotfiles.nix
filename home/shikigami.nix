@@ -32,7 +32,7 @@ in
         local target="gui/$(id -u)/${label}"
         local job pid
         if job=$(/bin/launchctl print "$target" 2>/dev/null); then
-          pid=$(awk '/^[[:space:]]*pid = /{print $NF; exit}' <<< "$job")
+          pid=$(/usr/bin/awk '/^[[:space:]]*pid = /{print $NF; exit}' <<< "$job")
           run /bin/launchctl bootout "$target"
           while [[ -z "''${DRY_RUN:-}" && -n "$pid" ]] && kill -0 "$pid" 2>/dev/null; do
             sleep 1

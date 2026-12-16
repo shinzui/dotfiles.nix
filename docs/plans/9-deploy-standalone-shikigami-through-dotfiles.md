@@ -42,8 +42,8 @@ After a Yujin dotfiles switch, Shikigami should work from an ordinary Git checko
 
 - [x] M1 (2026-12-15). Built the full Yujin system and user profile at Shikigami `d114ca5`. The four commands reported the pin, a fresh checkout scaffold imported the installed schema, and configuration and migration-plan checks passed. Sungkyung evaluated with the option disabled and no managed package.
 - [x] M2 (2026-12-15). The disposable activation left the catalog empty in dry-run mode, applied 129 migrations with conflicting environment variables, reported all 129 as already applied on rerun, passed both verifiers and failed as expected with the cluster stopped or the verifier injected to fail.
-- [ ] M3. Pass doctor, a live report and approval recovery on Yujin. Also prove the pending run survives a database restart in a separate disposable trial.
-- [ ] M4. Qualify opt-in routine supervision under launchd. Observe a scheduled report, a changed declaration skipped until it receives a fresh grant, and a clean stop.
+- [x] M3 (2026-12-15). Switched Yujin with scheduling disabled and verified all five installed commands from a fresh login shell. The installed digest and the two independent approval-recovery workflows passed. Only the disposable trial's PostgreSQL server was restarted.
+- [x] M4 (2026-12-15). The disposable gate rejected a failing verifier. The installed launchd job delivered a scheduled report, skipped a changed schedule until re-granted, and stayed idle after all fixture grants were revoked. Switching back removed the job and plist.
 
 ## Surprises & Discoveries
 
@@ -54,6 +54,8 @@ After a Yujin dotfiles switch, Shikigami should work from an ordinary Git checko
 - The review found that `pg-ensure-db` embeds its socket directory and leaves the port to the client. A shell override cannot redirect the generated wrappers reliably. On 2026-12-15 a read-only check on the workstation socket returned role `shinzui`, port 5432, PostgreSQL 18.7 and no `shikigami_local` database.
 - The pinned migrator's `plan` reads the embedded plan without connecting. The runtime's `--check-config` validates settings without running the command. Use a live verification and a recorded run to prove routing.
 - The administrator switch requires interactive authentication on Yujin ([FRIC-1](../friction-log/1-live-dotfiles-switch-requires-an-interactive-administrator.md)). The prepared profile and disposable trials can be checked in advance.
+- Homebrew cask upgrades prompted for nested administrator authentication before Home Manager activation ([FRIC-2](../friction-log/2-homebrew-cask-upgrades-prompt-during-the-yujin-switch.md)). The qualification switches temporarily deferred unrelated Homebrew updates and upgrades using Homebrew's user environment file.
+- The first scheduler-disable switch reached a loaded job and found that Home Manager's activation PATH does not expose `awk`. The stop hook now invokes `/usr/bin/awk` to inspect the job before unloading it. The retry removed the job and plist.
 
 ## Decision Log
 
@@ -84,10 +86,31 @@ through a due minute, and delivered workflow
 After revocation the job exited zero, stayed idle through its restart
 interval, and was removed. The disposable PostgreSQL cluster was stopped.
 
-Yujin activation, the installed workflow and the installed scheduler
-enable/disable trial remain open. The pre-switch inventory confirmed that
-the workstation socket still has no `shikigami_local` database. FRIC-1 was
-accepted and the switch requires authentication in the prepared Rex terminal.
+Yujin switched from dotfiles revision `baa339905a5e91abd88f1946e01e8d3918e399d0`
+with the scheduler disabled. Activation created `shikigami_local` owned by
+`shinzui` and applied 129 migrations. The installed repair command reported
+all 129 already applied and both verifications passed while its environment
+pointed at a conflicting database. Doctor loaded the granted declaration and
+the installed CLI delivered digest `60a4d835-bf7b-5347-8726-ff5e7fa72bad`.
+Installed workflow `8e224ab5-704a-5eda-8aac-307e9233b7fd` delivered one
+report after approval and resume. The branch kept its original commit and
+the ledger recorded no additional model session or mutation. The shared
+PostgreSQL process stayed up throughout.
+
+The installed launchd job delivered scheduled workflow
+`71dc5aef-79db-5532-bc1a-668e2b451392` at 01:10 UTC on December 16. After
+the cron edit it logged the missing approval and exited zero. A full
+two-minute cycle produced no report or relaunch. Re-granting delivered
+workflow `e68013ce-e273-5604-95fd-c90bea5195af` at 01:14 UTC. Both reports
+used Claude Code and recorded a permitted workspace read. With the fixture
+grants revoked, the job exited zero and stayed idle past the restart delay.
+The final switch removed the job and plist. No further report appeared
+through the next due time. Migration and schema verification still passed,
+and the shared PostgreSQL process retained its original PID.
+
+FRIC-1 was accepted. The switch used operator authentication in Rex.
+FRIC-2 was accepted. Unrelated Homebrew upgrades were deferred during the
+qualification switches, and the temporary Homebrew environment was removed.
 
 ## Context and Orientation
 

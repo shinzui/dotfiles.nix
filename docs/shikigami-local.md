@@ -63,7 +63,7 @@ See `mori://shinzui/shikigami/okf/user/concepts/DOC-24` and
 ## Schedule routines
 
 Create a routine with `shikigami-local new scheduled-digest --every '0 9 * * *'`,
-write its Skill, and grant it from the intended checkout. Set
+write its Skill, and grant it from the intended checkout. Schedules use UTC. Set
 `workstation.shikigami.scheduler.enable = true;` in `hosts/yujin/home.nix` and
 repeat the build and switch. The per-user launchd job waits for verified
 activation and checks the database again at startup.
@@ -111,6 +111,19 @@ used macOS 27.2.1 (26B131), PostgreSQL 18.7 and Claude Code 2.1.348.
 - A disposable launchd job ran the granted routine, skipped its changed schedule,
   and resumed scheduling after a fresh grant. Revoking the fixture grants left
   the job idle with exit code zero. The trial job was removed.
-- Yujin's privileged switch, installed workflow and scheduler enable/disable
-  qualification are pending administrator authentication. Scheduling defaults
-  to disabled.
+- Yujin switched from dotfiles revision
+  `baa339905a5e91abd88f1946e01e8d3918e399d0` with scheduling disabled.
+  Activation created `shikigami_local` on the workstation socket and applied
+  129 migrations. Installed doctor and both migration verifiers passed.
+  Claude Code 2.1.348 delivered digest `60a4d835-bf7b-5347-8726-ff5e7fa72bad`
+  and resumed approval workflow `8e224ab5-704a-5eda-8aac-307e9233b7fd`
+  with one commit, one model session and one report delivery. The shared
+  PostgreSQL process stayed up.
+
+- The installed launchd trial delivered scheduled reports
+  `71dc5aef-79db-5532-bc1a-668e2b451392` and
+  `e68013ce-e273-5604-95fd-c90bea5195af`. A changed declaration without a
+  fresh grant stayed idle through a due time. Revoking the fixture grants
+  left the job idle with exit code zero. The final switch removed the job
+  and plist, and the next due time passed without another report.
+  Scheduling is disabled on Yujin.
