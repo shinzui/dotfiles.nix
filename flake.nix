@@ -110,7 +110,7 @@
       inputs.haskell-nix-dev.follows = "haskell-nix-dev";
     };
     # Keep the toolchain of the qualified standalone package.
-    shikigami.url = "github:shinzui/shikigami/d114ca57bee9c7fa50204d8fd5e35a88fc1bffc2";
+    shikigami.url = "github:shinzui/shikigami/8e00c6834938d6faee641fdb17191fc0a1468895";
     # The Hanmoto CLI (mori://shinzui/hanmoto). No follows: the flake rev-pins its
     # own haskell-nix-dev and Keiro runtime selection, so it builds the same
     # closure as the project's dev shell and the cachix-warmed dependencies.

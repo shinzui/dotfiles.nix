@@ -10358,17 +10358,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797308005,
-        "narHash": "sha256-cE1e859HIofaZbHtHSFXRvBTkFEfBzl6LU1TO447vPk=",
+        "lastModified": 1797435908,
+        "narHash": "sha256-N5LHRSLZt5q46JZ+VX9uG363exHZwrXjDRDUgwK+FwA=",
         "owner": "shinzui",
         "repo": "shikigami",
-        "rev": "d114ca57bee9c7fa50204d8fd5e35a88fc1bffc2",
+        "rev": "8e00c6834938d6faee641fdb17191fc0a1468895",
         "type": "github"
       },
       "original": {
         "owner": "shinzui",
         "repo": "shikigami",
-        "rev": "d114ca57bee9c7fa50204d8fd5e35a88fc1bffc2",
+        "rev": "8e00c6834938d6faee641fdb17191fc0a1468895",
         "type": "github"
       }
     },

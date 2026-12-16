@@ -90,9 +90,10 @@ absent.
 
 See [ExecPlan 9](plans/9-deploy-standalone-shikigami-through-dotfiles.md) for the
 acceptance procedure and current milestone status. The implementation commit
-is `8d9e708`. The pinned Shikigami
-revision is `d114ca57bee9c7fa50204d8fd5e35a88fc1bffc2`. The initial Yujin build
-used macOS 27.2.1 (26B131), PostgreSQL 18.7 and Claude Code 2.1.348.
+is `8d9e708`. The initial Yujin build used Shikigami
+`d114ca57bee9c7fa50204d8fd5e35a88fc1bffc2`, macOS 27.2.1 (26B131),
+PostgreSQL 18.7 and Claude Code 2.1.348. The current revision is pinned
+in [flake.nix](../flake.nix).
 
 - The Yujin profile exposed all four upstream commands, found its installed
   schema from a fresh Git checkout and passed `--check-config` and migration
