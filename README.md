@@ -53,6 +53,10 @@ the explicitly selected target again before activation. The owner build checks
 the configuration and primes access to private inputs. Activate each full host
 only on its corresponding workstation.
 
+Switches install missing Homebrew packages and apply Brewfile cleanup. Run
+`brew bundle install` as the Homebrew owner in an interactive terminal when you
+want to refresh Homebrew metadata and upgrade installed packages.
+
 To build and activate a host with unpublished local changes, put its input
 overrides in `.local-inputs/<host>`, one input name and flake reference per
 line. Both wrappers use the same file. Use a local Git reference with a full

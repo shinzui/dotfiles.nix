@@ -52,9 +52,9 @@ in
   '';
 
   homebrew.enable = true;
-  #https://daiderd.com/nix-darwin/manual/index.html#opt-homebrew.onActivation.autoUpdate
-  homebrew.onActivation.autoUpdate = true;
-  homebrew.onActivation.upgrade = true;
+  # Run upgrades explicitly so cask administrator prompts happen outside a switch.
+  homebrew.onActivation.autoUpdate = false;
+  homebrew.onActivation.upgrade = false;
   homebrew.onActivation.cleanup = "zap";
   # Homebrew now requires explicit confirmation before `brew bundle --cleanup`
   # removes unlisted packages. `--force-cleanup` performs it non-interactively.
