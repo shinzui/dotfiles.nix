@@ -9,7 +9,7 @@
       "Read(~/Keikaku/**)"
     ]
   },
-  "model": "fable",
+  "model": "opus",
   "hooks": {
     "SessionStart": [
       {
