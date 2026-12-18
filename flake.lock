@@ -66,11 +66,11 @@
     "baikai-src_10": {
       "flake": false,
       "locked": {
-        "lastModified": 1793717563,
-        "narHash": "sha256-DkBWz8kNRlNdwED/gY2gl8U1qhOk5DPB/ahvs2uzz/E=",
+        "lastModified": 1794616224,
+        "narHash": "sha256-zVbvCGBWV3aCJlupC1g/esjPLd/pEEkqiLK3Gp38MuM=",
         "owner": "shinzui",
         "repo": "baikai",
-        "rev": "97befa10b456d17a584f134184b5b4ab30ceb0b9",
+        "rev": "7a1d45ee7437e5f572cec741bcf68e464a3e43c2",
         "type": "github"
       },
       "original": {
@@ -525,8 +525,8 @@
           "mori-ui",
           "nixpkgs"
         ],
-        "systems": "systems_9",
-        "treefmt-nix": "treefmt-nix_8"
+        "systems": "systems_10",
+        "treefmt-nix": "treefmt-nix_9"
       },
       "locked": {
         "lastModified": 1784665499,
@@ -751,6 +751,22 @@
         "type": "github"
       }
     },
+    "flake-compat_13": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1767039857,
+        "narHash": "sha256-vNpUSpF5Nuw8xvDLj2KCwwksIbjua2LZCqhV1LNRDns=",
+        "owner": "NixOS",
+        "repo": "flake-compat",
+        "rev": "5edf11c44bc78a0d334f6334cdaf7d60d732daab",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "flake-compat",
+        "type": "github"
+      }
+    },
     "flake-compat_2": {
       "flake": false,
       "locked": {
@@ -904,7 +920,7 @@
       "inputs": {
         "nixpkgs-lib": [
           "mori-rei-app",
-          "rei",
+          "haskell-nix",
           "haskell-nix-dev",
           "nixpkgs"
         ]
@@ -926,6 +942,28 @@
     "flake-parts_11": {
       "inputs": {
         "nixpkgs-lib": [
+          "mori-rei-app",
+          "haskell-nix-dev",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1788450739,
+        "narHash": "sha256-glZLQlzIn1fXH6PazR2iUmTo7kzzyYSshrWhLS9TqCU=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "31729ca8cbdb4fa927b34e5f4353e6a83f39e993",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_12": {
+      "inputs": {
+        "nixpkgs-lib": [
           "mori-ui",
           "nixpkgs"
         ]
@@ -945,7 +983,7 @@
         "type": "github"
       }
     },
-    "flake-parts_12": {
+    "flake-parts_13": {
       "inputs": {
         "nixpkgs-lib": [
           "rei",
@@ -967,7 +1005,7 @@
         "type": "github"
       }
     },
-    "flake-parts_13": {
+    "flake-parts_14": {
       "inputs": {
         "nixpkgs-lib": [
           "reiko",
@@ -990,7 +1028,7 @@
         "type": "github"
       }
     },
-    "flake-parts_14": {
+    "flake-parts_15": {
       "inputs": {
         "nixpkgs-lib": [
           "shikigami",
@@ -1201,6 +1239,24 @@
         "type": "github"
       }
     },
+    "flake-utils_10": {
+      "inputs": {
+        "systems": "systems_15"
+      },
+      "locked": {
+        "lastModified": 1731533236,
+        "narHash": "sha256-l0KFg5HjrsfsO/JpG+r7fRrqm12kzFHyUHqHCVpMMbI=",
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "type": "github"
+      }
+    },
     "flake-utils_2": {
       "inputs": {
         "systems": "systems_4"
@@ -1257,14 +1313,14 @@
     },
     "flake-utils_5": {
       "inputs": {
-        "systems": "systems_10"
+        "systems": "systems_9"
       },
       "locked": {
-        "lastModified": 1689068808,
-        "narHash": "sha256-6ixXo3wt24N/melDWjq70UuHQLxGV8jZvooRanIHXw0=",
+        "lastModified": 1731533236,
+        "narHash": "sha256-l0KFg5HjrsfsO/JpG+r7fRrqm12kzFHyUHqHCVpMMbI=",
         "owner": "numtide",
         "repo": "flake-utils",
-        "rev": "919d646de7be200f3bf08cb76ae1f09402b6f9b4",
+        "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
         "type": "github"
       },
       "original": {
@@ -1278,11 +1334,11 @@
         "systems": "systems_11"
       },
       "locked": {
-        "lastModified": 1731533236,
-        "narHash": "sha256-l0KFg5HjrsfsO/JpG+r7fRrqm12kzFHyUHqHCVpMMbI=",
+        "lastModified": 1689068808,
+        "narHash": "sha256-6ixXo3wt24N/melDWjq70UuHQLxGV8jZvooRanIHXw0=",
         "owner": "numtide",
         "repo": "flake-utils",
-        "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
+        "rev": "919d646de7be200f3bf08cb76ae1f09402b6f9b4",
         "type": "github"
       },
       "original": {
@@ -1581,27 +1637,26 @@
         "treefmt-nix": "treefmt-nix_7"
       },
       "locked": {
-        "lastModified": 1792264978,
-        "narHash": "sha256-qUddP1X00wrEAeTyYLRfbSn1cLuC78rvuH8BWW/jl/E=",
+        "lastModified": 1789084880,
+        "narHash": "sha256-6M5pGtto99W7pjxPiaqTh/0ERBw4/eOLWQTrAKKjHsI=",
         "owner": "shinzui",
         "repo": "haskell-nix-dev",
-        "rev": "21933607e80ec4660a28a125a6f4c0707e358caf",
+        "rev": "206ecd25bcb4a07581210bdae3e6f43c8fd179d8",
         "type": "github"
       },
       "original": {
         "owner": "shinzui",
         "repo": "haskell-nix-dev",
-        "rev": "21933607e80ec4660a28a125a6f4c0707e358caf",
         "type": "github"
       }
     },
     "haskell-nix-dev_5": {
       "inputs": {
-        "flake-parts": "flake-parts_12",
-        "flake-utils": "flake-utils_7",
-        "nixpkgs": "nixpkgs_15",
-        "pre-commit-hooks": "pre-commit-hooks_8",
-        "treefmt-nix": "treefmt-nix_9"
+        "flake-parts": "flake-parts_11",
+        "flake-utils": "flake-utils_5",
+        "nixpkgs": "nixpkgs_12",
+        "pre-commit-hooks": "pre-commit-hooks_7",
+        "treefmt-nix": "treefmt-nix_8"
       },
       "locked": {
         "lastModified": 1792264978,
@@ -1627,6 +1682,29 @@
         "treefmt-nix": "treefmt-nix_10"
       },
       "locked": {
+        "lastModified": 1792264978,
+        "narHash": "sha256-qUddP1X00wrEAeTyYLRfbSn1cLuC78rvuH8BWW/jl/E=",
+        "owner": "shinzui",
+        "repo": "haskell-nix-dev",
+        "rev": "21933607e80ec4660a28a125a6f4c0707e358caf",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "haskell-nix-dev",
+        "rev": "21933607e80ec4660a28a125a6f4c0707e358caf",
+        "type": "github"
+      }
+    },
+    "haskell-nix-dev_7": {
+      "inputs": {
+        "flake-parts": "flake-parts_14",
+        "flake-utils": "flake-utils_9",
+        "nixpkgs": "nixpkgs_19",
+        "pre-commit-hooks": "pre-commit-hooks_10",
+        "treefmt-nix": "treefmt-nix_11"
+      },
+      "locked": {
         "lastModified": 1789084880,
         "narHash": "sha256-6M5pGtto99W7pjxPiaqTh/0ERBw4/eOLWQTrAKKjHsI=",
         "owner": "shinzui",
@@ -1640,13 +1718,13 @@
         "type": "github"
       }
     },
-    "haskell-nix-dev_7": {
+    "haskell-nix-dev_8": {
       "inputs": {
-        "flake-parts": "flake-parts_14",
-        "flake-utils": "flake-utils_9",
-        "nixpkgs": "nixpkgs_19",
-        "pre-commit-hooks": "pre-commit-hooks_10",
-        "treefmt-nix": "treefmt-nix_11"
+        "flake-parts": "flake-parts_15",
+        "flake-utils": "flake-utils_10",
+        "nixpkgs": "nixpkgs_21",
+        "pre-commit-hooks": "pre-commit-hooks_11",
+        "treefmt-nix": "treefmt-nix_12"
       },
       "locked": {
         "lastModified": 1792264978,
@@ -1668,16 +1746,11 @@
         "baikai-src": "baikai-src_10",
         "flake-parts": [
           "mori-rei-app",
-          "rei",
           "haskell-nix",
           "haskell-nix-dev",
           "flake-parts"
         ],
-        "haskell-nix-dev": [
-          "mori-rei-app",
-          "rei",
-          "haskell-nix-dev"
-        ],
+        "haskell-nix-dev": "haskell-nix-dev_4",
         "heni-src": "heni-src_7",
         "hinagata-src": "hinagata-src_7",
         "keiki-src": "keiki-src_10",
@@ -1686,7 +1759,8 @@
         "kiroku-src": "kiroku-src_10",
         "nixpkgs": [
           "mori-rei-app",
-          "rei",
+          "haskell-nix",
+          "haskell-nix-dev",
           "nixpkgs"
         ],
         "okf-src": "okf-src_10",
@@ -1701,7 +1775,6 @@
         "shoko-src": "shoko-src_7",
         "treefmt-nix": [
           "mori-rei-app",
-          "rei",
           "haskell-nix",
           "haskell-nix-dev",
           "treefmt-nix"
@@ -1709,17 +1782,17 @@
         "typesafe-hs-src": "typesafe-hs-src_7"
       },
       "locked": {
-        "lastModified": 1794190879,
-        "narHash": "sha256-SUuVXujaADGTIFwFMjbj2UvRG8Gh2DDUeI7tZ/k81Es=",
+        "lastModified": 1795294532,
+        "narHash": "sha256-TrmVzI2k0JYgkSH10K/5STG+NZFFCZaBbwnhLO5hdJA=",
         "owner": "shinzui",
         "repo": "haskell-nix",
-        "rev": "4c09c0d4c1b11c5799598df6153605cec2aa05ff",
+        "rev": "d6195ae3bb0f89ec26163dc2eba5ce9ffebb162e",
         "type": "github"
       },
       "original": {
         "owner": "shinzui",
         "repo": "haskell-nix",
-        "rev": "4c09c0d4c1b11c5799598df6153605cec2aa05ff",
+        "rev": "d6195ae3bb0f89ec26163dc2eba5ce9ffebb162e",
         "type": "github"
       }
     },
@@ -2064,7 +2137,7 @@
           "haskell-nix-dev",
           "flake-parts"
         ],
-        "haskell-nix-dev": "haskell-nix-dev_6",
+        "haskell-nix-dev": "haskell-nix-dev_7",
         "keiki-src": "keiki-src_17",
         "keiro-src": "keiro-src_18",
         "kioku-src": "kioku-src_17",
@@ -3233,8 +3306,7 @@
     "home-manager_10": {
       "inputs": {
         "nixpkgs": [
-          "mori-rei-app",
-          "rei",
+          "nihongo",
           "redpanda-container",
           "nixpkgs"
         ]
@@ -3257,7 +3329,7 @@
     "home-manager_11": {
       "inputs": {
         "nixpkgs": [
-          "nihongo",
+          "notion-cli",
           "redpanda-container",
           "nixpkgs"
         ]
@@ -3280,7 +3352,7 @@
     "home-manager_12": {
       "inputs": {
         "nixpkgs": [
-          "notion-cli",
+          "notion-hub",
           "redpanda-container",
           "nixpkgs"
         ]
@@ -3303,7 +3375,7 @@
     "home-manager_13": {
       "inputs": {
         "nixpkgs": [
-          "notion-hub",
+          "okf",
           "redpanda-container",
           "nixpkgs"
         ]
@@ -3326,7 +3398,6 @@
     "home-manager_14": {
       "inputs": {
         "nixpkgs": [
-          "okf",
           "redpanda-container",
           "nixpkgs"
         ]
@@ -3349,6 +3420,7 @@
     "home-manager_15": {
       "inputs": {
         "nixpkgs": [
+          "rei",
           "redpanda-container",
           "nixpkgs"
         ]
@@ -3371,7 +3443,7 @@
     "home-manager_16": {
       "inputs": {
         "nixpkgs": [
-          "rei",
+          "reiko",
           "redpanda-container",
           "nixpkgs"
         ]
@@ -3394,7 +3466,7 @@
     "home-manager_17": {
       "inputs": {
         "nixpkgs": [
-          "reiko",
+          "seihou",
           "redpanda-container",
           "nixpkgs"
         ]
@@ -3417,7 +3489,7 @@
     "home-manager_18": {
       "inputs": {
         "nixpkgs": [
-          "seihou",
+          "shiki",
           "redpanda-container",
           "nixpkgs"
         ]
@@ -3440,7 +3512,7 @@
     "home-manager_19": {
       "inputs": {
         "nixpkgs": [
-          "shiki",
+          "shikigami",
           "redpanda-container",
           "nixpkgs"
         ]
@@ -3479,29 +3551,6 @@
       "original": {
         "owner": "nix-community",
         "ref": "release-26.05",
-        "repo": "home-manager",
-        "type": "github"
-      }
-    },
-    "home-manager_20": {
-      "inputs": {
-        "nixpkgs": [
-          "shikigami",
-          "redpanda-container",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1786031233,
-        "narHash": "sha256-TIDlLTLI1/pB7IqgjzcKQjpODQsZE2oII4XGG9B6KjI=",
-        "owner": "nix-community",
-        "repo": "home-manager",
-        "rev": "7834e82588860aaf780cec1366524456a70898d7",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-community",
-        "ref": "master",
         "repo": "home-manager",
         "type": "github"
       }
@@ -4077,11 +4126,11 @@
     "keiro-src_10": {
       "flake": false,
       "locked": {
-        "lastModified": 1793906349,
-        "narHash": "sha256-XnQ6gBx7HKxjXGQsJ9ifNSRpW/58geXPOetIZ9Y8bfM=",
+        "lastModified": 1795057810,
+        "narHash": "sha256-ZqtLb/WyOWt9wCDmXNIapG3GVihzC9x1jA/+ULkSw4k=",
         "owner": "shinzui",
         "repo": "keiro",
-        "rev": "ec47c9228e14fbaa7f786503f95228a0fa295024",
+        "rev": "b08c775fdf882ef07d9c100ea3a934847ca43565",
         "type": "github"
       },
       "original": {
@@ -4486,11 +4535,11 @@
     "kioku-src_10": {
       "flake": false,
       "locked": {
-        "lastModified": 1794179315,
-        "narHash": "sha256-TynB6xOIWZPQIa7musGMgx2SRAuo4xKAHeaqtD+pSJU=",
+        "lastModified": 1795292461,
+        "narHash": "sha256-fvEBI5C3qqZcGKhncmJ/nOL6quk/tS9OrWmKqpbw8xg=",
         "owner": "shinzui",
         "repo": "kioku",
-        "rev": "ac4393d5d41353d361c72af7edcc2c5cee825f23",
+        "rev": "545fa1c8964676e53dcd426005bf917ed7811082",
         "type": "github"
       },
       "original": {
@@ -4822,11 +4871,11 @@
     "kiroku-src_10": {
       "flake": false,
       "locked": {
-        "lastModified": 1793408841,
-        "narHash": "sha256-RLXG4h56fuQXG2FWhPLWPk4+AzLHA+i6lf23PvZayKg=",
+        "lastModified": 1794673845,
+        "narHash": "sha256-gl1aHMZ+2kENFxzuzj+9btKvzh20FjusD7Maqly40ew=",
         "owner": "shinzui",
         "repo": "kiroku",
-        "rev": "aa2c6abf44faf8ed6fe27fc201625d8b965cf6b4",
+        "rev": "a1f9423b925190058e71a1a66f2b19a1eb8113f9",
         "type": "github"
       },
       "original": {
@@ -5279,17 +5328,17 @@
     "mori-app-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1794148347,
-        "narHash": "sha256-D+3bISWgINnegckejlQitRniPCHVAGVv+V6pBi4e9y4=",
+        "lastModified": 1796337090,
+        "narHash": "sha256-ypdmawZdbjbLlY0MftAYOmvn7anuOZtnfyr5V3XFIwM=",
         "owner": "shinzui",
         "repo": "mori-app",
-        "rev": "c6dfe86bd9d9d586909904c1266173ec3e413d55",
+        "rev": "e77fc97871bb895d6b8b6f323808f957844e4eef",
         "type": "github"
       },
       "original": {
         "owner": "shinzui",
         "repo": "mori-app",
-        "rev": "c6dfe86bd9d9d586909904c1266173ec3e413d55",
+        "rev": "e77fc97871bb895d6b8b6f323808f957844e4eef",
         "type": "github"
       }
     },
@@ -5374,51 +5423,43 @@
       "inputs": {
         "flake-parts": [
           "mori-rei-app",
-          "rei",
+          "haskell-nix-dev",
           "flake-parts"
         ],
-        "haskell-nix": [
-          "mori-rei-app",
-          "rei",
-          "haskell-nix"
-        ],
-        "haskell-nix-dev": [
-          "mori-rei-app",
-          "rei",
-          "haskell-nix-dev"
-        ],
+        "haskell-nix": "haskell-nix_10",
+        "haskell-nix-dev": "haskell-nix-dev_5",
         "mori-app-src": "mori-app-src",
         "mori-src": "mori-src_2",
         "nixpkgs": [
           "mori-rei-app",
-          "rei",
+          "haskell-nix-dev",
           "nixpkgs"
         ],
         "pre-commit-hooks": [
           "mori-rei-app",
-          "rei",
+          "haskell-nix-dev",
           "pre-commit-hooks"
         ],
         "redpanda-container": "redpanda-container_6",
-        "rei": "rei",
+        "rei-src": "rei-src",
         "treefmt-nix": [
           "mori-rei-app",
-          "rei",
+          "haskell-nix-dev",
           "treefmt-nix"
         ]
       },
       "locked": {
-        "lastModified": 1795115631,
-        "narHash": "sha256-XWLpUvU7XI8jFGsdQGXGscSHY7DsPDT5ez/Bs3AYqNc=",
+        "lastModified": 1796533911,
+        "narHash": "sha256-Y/kpT1TVyZsTn4c+fKag4FznX/ff8lPL8WteQugAsHI=",
         "owner": "shinzui",
         "repo": "mori-rei-app",
-        "rev": "bca7f8bf7d5a07af870f1194adc81bf49b48bb08",
+        "rev": "3b421d94f1285082c878ac58695e349d3eb792cb",
         "type": "github"
       },
       "original": {
         "owner": "shinzui",
         "repo": "mori-rei-app",
-        "rev": "bca7f8bf7d5a07af870f1194adc81bf49b48bb08",
+        "rev": "3b421d94f1285082c878ac58695e349d3eb792cb",
         "type": "github"
       }
     },
@@ -5442,27 +5483,27 @@
     "mori-src_2": {
       "flake": false,
       "locked": {
-        "lastModified": 1788911352,
-        "narHash": "sha256-kFSq8hYwUDWZlGQvR+VC/XZLBPlESdlSpBXN1JqAQP0=",
+        "lastModified": 1796246860,
+        "narHash": "sha256-aSh83fV88ab17zw2/T77bPgdNS9CgjwDHPxRK0jmlmU=",
         "owner": "shinzui",
         "repo": "mori",
-        "rev": "32882f2d48bde6735d73cbd81c012c8d30ba11f3",
+        "rev": "9fb14656f6e53226d5f8bd1bdc2b43ae9e3fae80",
         "type": "github"
       },
       "original": {
         "owner": "shinzui",
         "repo": "mori",
-        "rev": "32882f2d48bde6735d73cbd81c012c8d30ba11f3",
+        "rev": "9fb14656f6e53226d5f8bd1bdc2b43ae9e3fae80",
         "type": "github"
       }
     },
     "mori-ui": {
       "inputs": {
         "bun2nix": "bun2nix_4",
-        "flake-parts": "flake-parts_11",
-        "nix2container": "nix2container_6",
-        "nixpkgs": "nixpkgs_12",
-        "pre-commit-hooks": "pre-commit-hooks_7"
+        "flake-parts": "flake-parts_12",
+        "nix2container": "nix2container_5",
+        "nixpkgs": "nixpkgs_14",
+        "pre-commit-hooks": "pre-commit-hooks_8"
       },
       "locked": {
         "lastModified": 1795380465,
@@ -5490,7 +5531,7 @@
           "haskell-nix-dev"
         ],
         "kanjivg-src": "kanjivg-src",
-        "nix2container": "nix2container_7",
+        "nix2container": "nix2container_6",
         "nixpkgs": [
           "haskell-nix-dev",
           "nixpkgs"
@@ -5501,7 +5542,7 @@
           "haskell-nix-dev",
           "pre-commit-hooks"
         ],
-        "redpanda-container": "redpanda-container_8",
+        "redpanda-container": "redpanda-container_7",
         "treefmt-nix": [
           "nihongo",
           "haskell-nix-dev",
@@ -5586,8 +5627,8 @@
     },
     "nix-neovimplugins": {
       "inputs": {
-        "flake-utils": "flake-utils_5",
-        "nixpkgs": "nixpkgs_13",
+        "flake-utils": "flake-utils_6",
+        "nixpkgs": "nixpkgs_15",
         "poetry2nix": "poetry2nix"
       },
       "locked": {
@@ -5627,28 +5668,6 @@
       }
     },
     "nix2container_10": {
-      "inputs": {
-        "nixpkgs": [
-          "shiki",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1790160110,
-        "narHash": "sha256-B/YSNS4NKubJ2oZZ395ZksuCGOun89reJtJMOCaM+WY=",
-        "owner": "nlewo",
-        "repo": "nix2container",
-        "rev": "e503eb81630a0c5d7ec244e08e0733650235d8f1",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nlewo",
-        "repo": "nix2container",
-        "rev": "e503eb81630a0c5d7ec244e08e0733650235d8f1",
-        "type": "github"
-      }
-    },
-    "nix2container_11": {
       "inputs": {
         "nixpkgs": [
           "shikigami",
@@ -5739,8 +5758,7 @@
     "nix2container_5": {
       "inputs": {
         "nixpkgs": [
-          "mori-rei-app",
-          "rei",
+          "mori-ui",
           "nixpkgs"
         ]
       },
@@ -5762,7 +5780,7 @@
     "nix2container_6": {
       "inputs": {
         "nixpkgs": [
-          "mori-ui",
+          "nihongo",
           "nixpkgs"
         ]
       },
@@ -5784,7 +5802,7 @@
     "nix2container_7": {
       "inputs": {
         "nixpkgs": [
-          "nihongo",
+          "okf",
           "nixpkgs"
         ]
       },
@@ -5806,7 +5824,7 @@
     "nix2container_8": {
       "inputs": {
         "nixpkgs": [
-          "okf",
+          "rei",
           "nixpkgs"
         ]
       },
@@ -5828,7 +5846,7 @@
     "nix2container_9": {
       "inputs": {
         "nixpkgs": [
-          "rei",
+          "shiki",
           "nixpkgs"
         ]
       },
@@ -5943,6 +5961,38 @@
     },
     "nixpkgs_12": {
       "locked": {
+        "lastModified": 1789012029,
+        "narHash": "sha256-1CBkBf+Nhggykzlx0jvXrj5rk20btl+tK8Fa8Ml/BL4=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "d5dfd8e6716dde34398bc14bc87c10dece9c8c68",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "d5dfd8e6716dde34398bc14bc87c10dece9c8c68",
+        "type": "github"
+      }
+    },
+    "nixpkgs_13": {
+      "locked": {
+        "lastModified": 1770107345,
+        "narHash": "sha256-tbS0Ebx2PiA1FRW8mt8oejR0qMXmziJmPaU1d4kYY9g=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "4533d9293756b63904b7238acb84ac8fe4c8c2c4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_14": {
+      "locked": {
         "lastModified": 1791366222,
         "narHash": "sha256-o0N4g6uSOIppU7CGToNvGlMf5vC+B6O6ukFHKY/TKOY=",
         "owner": "NixOS",
@@ -5957,7 +6007,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_13": {
+    "nixpkgs_15": {
       "locked": {
         "lastModified": 1689844446,
         "narHash": "sha256-ud/6XYWbXFAJuTTApWyYlFtlc54NAxChS1T9Ns+qT7M=",
@@ -5973,45 +6023,13 @@
         "type": "github"
       }
     },
-    "nixpkgs_14": {
+    "nixpkgs_16": {
       "locked": {
         "lastModified": 1739482815,
         "narHash": "sha256-/5Lwtmp/8j+ro32gXzitucSdyjJ6QehfJCL58WNA7N0=",
         "owner": "nixos",
         "repo": "nixpkgs",
         "rev": "ba0939c506a03c60a765cd7f7c43794816540eec",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "nixpkgs-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_15": {
-      "locked": {
-        "lastModified": 1789012029,
-        "narHash": "sha256-1CBkBf+Nhggykzlx0jvXrj5rk20btl+tK8Fa8Ml/BL4=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "d5dfd8e6716dde34398bc14bc87c10dece9c8c68",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "d5dfd8e6716dde34398bc14bc87c10dece9c8c68",
-        "type": "github"
-      }
-    },
-    "nixpkgs_16": {
-      "locked": {
-        "lastModified": 1770107345,
-        "narHash": "sha256-tbS0Ebx2PiA1FRW8mt8oejR0qMXmziJmPaU1d4kYY9g=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "4533d9293756b63904b7238acb84ac8fe4c8c2c4",
         "type": "github"
       },
       "original": {
@@ -6084,6 +6102,38 @@
       }
     },
     "nixpkgs_20": {
+      "locked": {
+        "lastModified": 1770107345,
+        "narHash": "sha256-tbS0Ebx2PiA1FRW8mt8oejR0qMXmziJmPaU1d4kYY9g=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "4533d9293756b63904b7238acb84ac8fe4c8c2c4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_21": {
+      "locked": {
+        "lastModified": 1789012029,
+        "narHash": "sha256-1CBkBf+Nhggykzlx0jvXrj5rk20btl+tK8Fa8Ml/BL4=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "d5dfd8e6716dde34398bc14bc87c10dece9c8c68",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "d5dfd8e6716dde34398bc14bc87c10dece9c8c68",
+        "type": "github"
+      }
+    },
+    "nixpkgs_22": {
       "locked": {
         "lastModified": 1770107345,
         "narHash": "sha256-tbS0Ebx2PiA1FRW8mt8oejR0qMXmziJmPaU1d4kYY9g=",
@@ -6231,7 +6281,7 @@
           "haskell-nix-dev",
           "pre-commit-hooks"
         ],
-        "redpanda-container": "redpanda-container_9",
+        "redpanda-container": "redpanda-container_8",
         "treefmt-nix": [
           "notion-cli",
           "haskell-nix-dev",
@@ -6313,7 +6363,7 @@
           "haskell-nix-dev",
           "pre-commit-hooks"
         ],
-        "redpanda-container": "redpanda-container_10",
+        "redpanda-container": "redpanda-container_9",
         "shibuya-src": "shibuya-src_15",
         "tan-effectful-src": "tan-effectful-src",
         "treefmt-nix": [
@@ -6921,7 +6971,7 @@
         "haskell-nix-dev": [
           "haskell-nix-dev"
         ],
-        "nix2container": "nix2container_8",
+        "nix2container": "nix2container_7",
         "nixpkgs": [
           "haskell-nix-dev",
           "nixpkgs"
@@ -6931,7 +6981,7 @@
           "haskell-nix-dev",
           "pre-commit-hooks"
         ],
-        "redpanda-container": "redpanda-container_11",
+        "redpanda-container": "redpanda-container_10",
         "treefmt-nix": [
           "okf",
           "haskell-nix-dev",
@@ -8085,6 +8135,30 @@
       "inputs": {
         "flake-compat": "flake-compat_12",
         "nixpkgs": [
+          "reiko",
+          "haskell-nix",
+          "haskell-nix-dev",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1788267358,
+        "narHash": "sha256-nt+lUqYVpc9Y6JeMd2WmXzCDojasdadKo0mWcluvY2Y=",
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "rev": "27555e2624241fb116b49095df4caaee85a25691",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "type": "github"
+      }
+    },
+    "pre-commit-hooks_11": {
+      "inputs": {
+        "flake-compat": "flake-compat_13",
+        "nixpkgs": [
           "shikigami",
           "haskell-nix-dev",
           "nixpkgs"
@@ -8200,7 +8274,7 @@
         "flake-compat": "flake-compat_8",
         "nixpkgs": [
           "mori-rei-app",
-          "rei",
+          "haskell-nix",
           "haskell-nix-dev",
           "nixpkgs"
         ]
@@ -8223,6 +8297,29 @@
       "inputs": {
         "flake-compat": "flake-compat_9",
         "nixpkgs": [
+          "mori-rei-app",
+          "haskell-nix-dev",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1788267358,
+        "narHash": "sha256-nt+lUqYVpc9Y6JeMd2WmXzCDojasdadKo0mWcluvY2Y=",
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "rev": "27555e2624241fb116b49095df4caaee85a25691",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "type": "github"
+      }
+    },
+    "pre-commit-hooks_8": {
+      "inputs": {
+        "flake-compat": "flake-compat_10",
+        "nixpkgs": [
           "mori-ui",
           "nixpkgs"
         ]
@@ -8242,9 +8339,9 @@
         "type": "github"
       }
     },
-    "pre-commit-hooks_8": {
+    "pre-commit-hooks_9": {
       "inputs": {
-        "flake-compat": "flake-compat_10",
+        "flake-compat": "flake-compat_11",
         "nixpkgs": [
           "rei",
           "haskell-nix-dev",
@@ -8265,34 +8362,10 @@
         "type": "github"
       }
     },
-    "pre-commit-hooks_9": {
-      "inputs": {
-        "flake-compat": "flake-compat_11",
-        "nixpkgs": [
-          "reiko",
-          "haskell-nix",
-          "haskell-nix-dev",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1788267358,
-        "narHash": "sha256-nt+lUqYVpc9Y6JeMd2WmXzCDojasdadKo0mWcluvY2Y=",
-        "owner": "cachix",
-        "repo": "git-hooks.nix",
-        "rev": "27555e2624241fb116b49095df4caaee85a25691",
-        "type": "github"
-      },
-      "original": {
-        "owner": "cachix",
-        "repo": "git-hooks.nix",
-        "type": "github"
-      }
-    },
     "private-fonts": {
       "inputs": {
-        "flake-utils": "flake-utils_6",
-        "nixpkgs": "nixpkgs_14"
+        "flake-utils": "flake-utils_7",
+        "nixpkgs": "nixpkgs_16"
       },
       "locked": {
         "lastModified": 1755733544,
@@ -8335,7 +8408,7 @@
       "inputs": {
         "home-manager": "home-manager_13",
         "nixpkgs": [
-          "notion-hub",
+          "okf",
           "nixpkgs"
         ]
       },
@@ -8358,7 +8431,28 @@
       "inputs": {
         "home-manager": "home-manager_14",
         "nixpkgs": [
-          "okf",
+          "nixpkgs-unstable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1786245063,
+        "narHash": "sha256-TriVbROnOUK7ZLWhEjoAVkRWj/FgxSVMMFlKCuLZx4Q=",
+        "owner": "shinzui",
+        "repo": "redpanda-container",
+        "rev": "e9d419de5d32d2942e9f9952417ccb3890e33699",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "redpanda-container",
+        "type": "github"
+      }
+    },
+    "redpanda-container_12": {
+      "inputs": {
+        "home-manager": "home-manager_15",
+        "nixpkgs": [
+          "rei",
           "nixpkgs"
         ]
       },
@@ -8377,32 +8471,11 @@
         "type": "github"
       }
     },
-    "redpanda-container_12": {
-      "inputs": {
-        "home-manager": "home-manager_15",
-        "nixpkgs": [
-          "nixpkgs-unstable"
-        ]
-      },
-      "locked": {
-        "lastModified": 1786245063,
-        "narHash": "sha256-TriVbROnOUK7ZLWhEjoAVkRWj/FgxSVMMFlKCuLZx4Q=",
-        "owner": "shinzui",
-        "repo": "redpanda-container",
-        "rev": "e9d419de5d32d2942e9f9952417ccb3890e33699",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "redpanda-container",
-        "type": "github"
-      }
-    },
     "redpanda-container_13": {
       "inputs": {
         "home-manager": "home-manager_16",
         "nixpkgs": [
-          "rei",
+          "reiko",
           "nixpkgs"
         ]
       },
@@ -8425,7 +8498,7 @@
       "inputs": {
         "home-manager": "home-manager_17",
         "nixpkgs": [
-          "reiko",
+          "seihou",
           "nixpkgs"
         ]
       },
@@ -8448,29 +8521,6 @@
       "inputs": {
         "home-manager": "home-manager_18",
         "nixpkgs": [
-          "seihou",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1789429337,
-        "narHash": "sha256-OkG7kcZ02xD1xSJU2vPbTQn4HwUMYRl1RMi5pXyMC04=",
-        "owner": "shinzui",
-        "repo": "redpanda-container",
-        "rev": "c2ccecf589b93e3430b758165de7d2a2bb92f328",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "redpanda-container",
-        "rev": "c2ccecf589b93e3430b758165de7d2a2bb92f328",
-        "type": "github"
-      }
-    },
-    "redpanda-container_16": {
-      "inputs": {
-        "home-manager": "home-manager_19",
-        "nixpkgs": [
           "shiki",
           "nixpkgs"
         ]
@@ -8490,9 +8540,9 @@
         "type": "github"
       }
     },
-    "redpanda-container_17": {
+    "redpanda-container_16": {
       "inputs": {
-        "home-manager": "home-manager_20",
+        "home-manager": "home-manager_19",
         "nixpkgs": [
           "shikigami",
           "nixpkgs"
@@ -8632,30 +8682,6 @@
       "inputs": {
         "home-manager": "home-manager_10",
         "nixpkgs": [
-          "mori-rei-app",
-          "rei",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1789429337,
-        "narHash": "sha256-OkG7kcZ02xD1xSJU2vPbTQn4HwUMYRl1RMi5pXyMC04=",
-        "owner": "shinzui",
-        "repo": "redpanda-container",
-        "rev": "c2ccecf589b93e3430b758165de7d2a2bb92f328",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "redpanda-container",
-        "rev": "c2ccecf589b93e3430b758165de7d2a2bb92f328",
-        "type": "github"
-      }
-    },
-    "redpanda-container_8": {
-      "inputs": {
-        "home-manager": "home-manager_11",
-        "nixpkgs": [
           "nihongo",
           "nixpkgs"
         ]
@@ -8675,11 +8701,34 @@
         "type": "github"
       }
     },
+    "redpanda-container_8": {
+      "inputs": {
+        "home-manager": "home-manager_11",
+        "nixpkgs": [
+          "notion-cli",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1789429337,
+        "narHash": "sha256-OkG7kcZ02xD1xSJU2vPbTQn4HwUMYRl1RMi5pXyMC04=",
+        "owner": "shinzui",
+        "repo": "redpanda-container",
+        "rev": "c2ccecf589b93e3430b758165de7d2a2bb92f328",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "redpanda-container",
+        "rev": "c2ccecf589b93e3430b758165de7d2a2bb92f328",
+        "type": "github"
+      }
+    },
     "redpanda-container_9": {
       "inputs": {
         "home-manager": "home-manager_12",
         "nixpkgs": [
-          "notion-cli",
+          "notion-hub",
           "nixpkgs"
         ]
       },
@@ -8701,59 +8750,13 @@
     "rei": {
       "inputs": {
         "flake-parts": [
-          "mori-rei-app",
-          "rei",
-          "haskell-nix-dev",
-          "flake-parts"
-        ],
-        "haskell-nix": "haskell-nix_10",
-        "haskell-nix-dev": "haskell-nix-dev_4",
-        "nix2container": "nix2container_5",
-        "nixpkgs": [
-          "mori-rei-app",
-          "rei",
-          "haskell-nix-dev",
-          "nixpkgs"
-        ],
-        "pre-commit-hooks": [
-          "mori-rei-app",
-          "rei",
-          "haskell-nix-dev",
-          "pre-commit-hooks"
-        ],
-        "redpanda-container": "redpanda-container_7",
-        "treefmt-nix": [
-          "mori-rei-app",
-          "rei",
-          "haskell-nix-dev",
-          "treefmt-nix"
-        ]
-      },
-      "locked": {
-        "lastModified": 1795115014,
-        "narHash": "sha256-I1upLm2Q/3t87qdHH6vVBFN6lTvTzFJh3t7w2m+vYaw=",
-        "owner": "shinzui",
-        "repo": "rei",
-        "rev": "6c6502e3fe19f29d66f1c463aad84f36bbd2383e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "shinzui",
-        "repo": "rei",
-        "rev": "6c6502e3fe19f29d66f1c463aad84f36bbd2383e",
-        "type": "github"
-      }
-    },
-    "rei_2": {
-      "inputs": {
-        "flake-parts": [
           "rei",
           "haskell-nix-dev",
           "flake-parts"
         ],
         "haskell-nix": "haskell-nix_16",
-        "haskell-nix-dev": "haskell-nix-dev_5",
-        "nix2container": "nix2container_9",
+        "haskell-nix-dev": "haskell-nix-dev_6",
+        "nix2container": "nix2container_8",
         "nixpkgs": [
           "rei",
           "haskell-nix-dev",
@@ -8764,7 +8767,7 @@
           "haskell-nix-dev",
           "pre-commit-hooks"
         ],
-        "redpanda-container": "redpanda-container_13",
+        "redpanda-container": "redpanda-container_12",
         "treefmt-nix": [
           "rei",
           "haskell-nix-dev",
@@ -8783,6 +8786,23 @@
         "owner": "shinzui",
         "repo": "rei",
         "rev": "d4606665bae13971f271d79c9bbafc959196a7ef",
+        "type": "github"
+      }
+    },
+    "rei-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796453240,
+        "narHash": "sha256-6phSj7L1nQueSOx+b3JQLsnUGKt+ueaA/aGDIG0VC6w=",
+        "owner": "shinzui",
+        "repo": "rei",
+        "rev": "344430edca55b4e20f321ef683be4ce0ee0215e6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "rei",
+        "rev": "344430edca55b4e20f321ef683be4ce0ee0215e6",
         "type": "github"
       }
     },
@@ -8806,7 +8826,7 @@
           "haskell-nix-dev",
           "pre-commit-hooks"
         ],
-        "redpanda-container": "redpanda-container_14",
+        "redpanda-container": "redpanda-container_13",
         "treefmt-nix": [
           "reiko",
           "haskell-nix-dev",
@@ -9194,8 +9214,8 @@
         "notion-hub": "notion-hub",
         "okf": "okf_5",
         "private-fonts": "private-fonts",
-        "redpanda-container": "redpanda-container_12",
-        "rei": "rei_2",
+        "redpanda-container": "redpanda-container_11",
+        "rei": "rei",
         "reiko": "reiko",
         "seihou": "seihou",
         "shiki": "shiki",
@@ -9223,7 +9243,7 @@
           "haskell-nix-dev",
           "pre-commit-hooks"
         ],
-        "redpanda-container": "redpanda-container_15",
+        "redpanda-container": "redpanda-container_14",
         "seihou-schema-src": "seihou-schema-src",
         "treefmt-nix": [
           "seihou",
@@ -9953,11 +9973,11 @@
     "shibuya-src_10": {
       "flake": false,
       "locked": {
-        "lastModified": 1793059720,
-        "narHash": "sha256-OBRi1EE8q8U6mxxz6CYKaoyer7hV8oBh0s2NNF0WU5Q=",
+        "lastModified": 1794691647,
+        "narHash": "sha256-sspHdOj1mLsslIrsKejv7DNGFp10TwEtLWl0CegY6GM=",
         "owner": "shinzui",
         "repo": "shibuya",
-        "rev": "19b9ad54d15a2e942b181c8490b9f517ebf12888",
+        "rev": "85156aa84d19cdd187c6079cdf3f5a722adbb07c",
         "type": "github"
       },
       "original": {
@@ -10298,7 +10318,7 @@
         "haskell-nix-dev": [
           "haskell-nix-dev"
         ],
-        "nix2container": "nix2container_10",
+        "nix2container": "nix2container_9",
         "nixpkgs": [
           "haskell-nix-dev",
           "nixpkgs"
@@ -10309,7 +10329,7 @@
           "haskell-nix-dev",
           "pre-commit-hooks"
         ],
-        "redpanda-container": "redpanda-container_16",
+        "redpanda-container": "redpanda-container_15",
         "treefmt-nix": [
           "shiki",
           "haskell-nix-dev",
@@ -10338,8 +10358,8 @@
           "flake-parts"
         ],
         "haskell-nix": "haskell-nix_21",
-        "haskell-nix-dev": "haskell-nix-dev_7",
-        "nix2container": "nix2container_11",
+        "haskell-nix-dev": "haskell-nix-dev_8",
+        "nix2container": "nix2container_10",
         "nixpkgs": [
           "shikigami",
           "haskell-nix-dev",
@@ -10350,7 +10370,7 @@
           "haskell-nix-dev",
           "pre-commit-hooks"
         ],
-        "redpanda-container": "redpanda-container_17",
+        "redpanda-container": "redpanda-container_16",
         "treefmt-nix": [
           "shikigami",
           "haskell-nix-dev",
@@ -10949,16 +10969,16 @@
     },
     "systems_10": {
       "locked": {
-        "lastModified": 1681028828,
-        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "lastModified": 1776166891,
+        "narHash": "sha256-bI8yrEGjrohR5hkQox7UrxDH7XqrYMwI8SL/LrJ1+S8=",
         "owner": "nix-systems",
-        "repo": "default",
-        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
+        "repo": "triplet",
+        "rev": "6de7bc09397911ce03636afbcf6118745ab2cda0",
         "type": "github"
       },
       "original": {
         "owner": "nix-systems",
-        "repo": "default",
+        "repo": "triplet",
         "type": "github"
       }
     },
@@ -11008,6 +11028,21 @@
       }
     },
     "systems_14": {
+      "locked": {
+        "lastModified": 1681028828,
+        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "repo": "default",
+        "type": "github"
+      }
+    },
+    "systems_15": {
       "locked": {
         "lastModified": 1681028828,
         "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
@@ -11129,16 +11164,16 @@
     },
     "systems_9": {
       "locked": {
-        "lastModified": 1776166891,
-        "narHash": "sha256-bI8yrEGjrohR5hkQox7UrxDH7XqrYMwI8SL/LrJ1+S8=",
+        "lastModified": 1681028828,
+        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
         "owner": "nix-systems",
-        "repo": "triplet",
-        "rev": "6de7bc09397911ce03636afbcf6118745ab2cda0",
+        "repo": "default",
+        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
         "type": "github"
       },
       "original": {
         "owner": "nix-systems",
-        "repo": "triplet",
+        "repo": "default",
         "type": "github"
       }
     },
@@ -11201,6 +11236,24 @@
     "treefmt-nix_11": {
       "inputs": {
         "nixpkgs": "nixpkgs_20"
+      },
+      "locked": {
+        "lastModified": 1786901030,
+        "narHash": "sha256-WSFCsDSE5ffgD2MqzkM2CYjeFiKhRF/dJUN8uedb6YE=",
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "rev": "27b3b12a8e6375f28ebe122f07d230ca5459bbfa",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
+    "treefmt-nix_12": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_22"
       },
       "locked": {
         "lastModified": 1786901030,
@@ -11334,6 +11387,24 @@
     },
     "treefmt-nix_8": {
       "inputs": {
+        "nixpkgs": "nixpkgs_13"
+      },
+      "locked": {
+        "lastModified": 1786901030,
+        "narHash": "sha256-WSFCsDSE5ffgD2MqzkM2CYjeFiKhRF/dJUN8uedb6YE=",
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "rev": "27b3b12a8e6375f28ebe122f07d230ca5459bbfa",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
+    "treefmt-nix_9": {
+      "inputs": {
         "nixpkgs": [
           "mori-ui",
           "bun2nix",
@@ -11346,24 +11417,6 @@
         "owner": "numtide",
         "repo": "treefmt-nix",
         "rev": "df3c0640565d04a0261253cdd89fce78ec50168a",
-        "type": "github"
-      },
-      "original": {
-        "owner": "numtide",
-        "repo": "treefmt-nix",
-        "type": "github"
-      }
-    },
-    "treefmt-nix_9": {
-      "inputs": {
-        "nixpkgs": "nixpkgs_16"
-      },
-      "locked": {
-        "lastModified": 1786901030,
-        "narHash": "sha256-WSFCsDSE5ffgD2MqzkM2CYjeFiKhRF/dJUN8uedb6YE=",
-        "owner": "numtide",
-        "repo": "treefmt-nix",
-        "rev": "27b3b12a8e6375f28ebe122f07d230ca5459bbfa",
         "type": "github"
       },
       "original": {
