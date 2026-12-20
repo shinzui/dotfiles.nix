@@ -18,6 +18,30 @@ let
   pushIssuer = "https://auth.labs.topagentnetwork.net";
   pushSecret = age.secrets.mori-push-shomei.path;
 
+  # Labs Hanmoto, which Mori asks to resolve publications URIs
+  # (mori://shinzui/mori/plans/353-resolve-hanmoto-publications-and-pinned-revisions-through-mori).
+  # Mori authenticates as the Shomei service account in the agenix secret
+  # mori-hanmoto-shomei (MORI_HANMOTO_SHOMEI_CLIENT_ID/SECRET), which holds only
+  # member and indexer on publication_policy:hanmoto. Its tokens last five
+  # minutes, so this needs the client-credentials mode of
+  # mori://shinzui/mori/plans/362-authenticate-the-hanmoto-indexer-with-shomei-client-credentials;
+  # an older mori ignores these settings and leaves the integration off.
+  # Hanmoto admits a machine session only with its agent scope hanmoto:publish.
+  # The fallback keeps evaluation working until the dotfiles-private lock carries
+  # the secret; the readable check below then leaves the settings unset.
+  hanmotoSecret = age.secrets.mori-hanmoto-shomei.path or "/run/agenix/mori-hanmoto-shomei";
+  hanmotoEnv = ''
+    if [[ -r "${hanmotoSecret}" ]]; then
+      set -a
+      . "${hanmotoSecret}"
+      set +a
+      export MORI_HANMOTO_URL="https://hanmoto.labs.topagentnetwork.net"
+      export MORI_HANMOTO_AUTH_MODE=shomei
+      export MORI_HANMOTO_SHOMEI_ISSUER="${pushIssuer}"
+      export MORI_HANMOTO_SHOMEI_SCOPE="hanmoto:publish"
+    fi
+  '';
+
   mori-automate-wrapper = pkgs.writeShellScript "mori-automate" ''
     set -euo pipefail
     export MORI_PG_CONNECTION_STRING="${connStr}"
@@ -81,6 +105,7 @@ let
       sleep 2
     done
 
+    ${hanmotoEnv}
     exec ${pkgs.mori}/bin/mori serve --host ${moriApi.host} --port ${toString moriApi.port}
   '';
 
@@ -151,6 +176,9 @@ in
     stop_and_wait "com.shinzui.mori-automate"
     stop_and_wait "com.shinzui.mori-serve"
   '';
+
+  # The same Hanmoto settings for interactive mori path, browse and validate.
+  programs.zsh.initContent = lib.mkBefore hanmotoEnv;
 
   programs.zsh.sessionVariables = {
     MORI_PG_CONNECTION_STRING = connStr;
