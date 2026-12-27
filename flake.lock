@@ -674,11 +674,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797737861,
-        "narHash": "sha256-MhDRgzu6F3uH6NxWwGSSRbKusbAJfNlnt1p1vQgSUvI=",
+        "lastModified": 1798411935,
+        "narHash": "sha256-npdcPi+rE1+HpDAz2LVaubrViDpZKxdRT2lhzxbLOEE=",
         "ref": "refs/heads/master",
-        "rev": "596464c92bd0d65f43a72ca640459e6ac14930ea",
-        "revCount": 31,
+        "rev": "cd05e2ab1bfe8e8302eea66bc21534e111e0f97a",
+        "revCount": 32,
         "type": "git",
         "url": "ssh://git@github.com/shinzui/dotfiles-private.nix"
       },
