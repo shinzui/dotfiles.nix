@@ -12,6 +12,7 @@
     ./mac-defaults.nix
     ./gcp-nix-builder.nix
     ./intranet-nix-builder.nix
+    ./kotei-nix-builder.nix
   ];
 
   networking.dns = [

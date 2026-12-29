@@ -35,6 +35,11 @@
     IdentitiesOnly = true;
   };
 
+  programs.ssh.settings."nix-kotei-builder" = lib.hm.dag.entryBefore [ "*" ] {
+    IdentityFile = "~/.ssh/nix-builder-yujin";
+    IdentitiesOnly = true;
+  };
+
   programs.ssh.settings."github.com" = lib.hm.dag.entryBefore [ "*" ] {
     User = "git";
     IdentityFile = "~/.ssh/id_ed25519";
