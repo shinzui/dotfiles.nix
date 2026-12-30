@@ -63,6 +63,14 @@ Use `mori registry list`, `mori registry search`, `mori registry show --full`, a
 
 **Prefer local Apple containers over remote Linux builders whenever possible.** Use Apple's `container` tooling for Linux builds and tests when it can satisfy the task's architecture, resource, and environment requirements. Fall back to remote Linux builders when local Apple containers are unavailable or unsuitable.
 
+**Clean up the containers and data you create when the work is done, unless a future plan depends on them.** A single container can grow to 550 GB, and stopped containers keep their disk.
+
+- Use `container run --rm` for one-off builds and tests.
+- Before finishing, copy out any results, then delete by exact name the containers, images, image archives, temp folders, and Colima profiles with their data disks (`colima delete -p NAME --data`) that you created.
+- If a future plan needs an item, keep it and record its name, size, and that plan. The last plan using it deletes it.
+- Reuse a documented fixture instead of creating another one.
+- Never delete containers or data you did not create, and never run `container prune`, without asking the user.
+
 ## Git Commits
 
   **Follow the [Conventional Commits](https://www.conventionalcommits.org/) specification for all commit messages.** Use types like `feat:`, `fix:`, `docs:`, `refactor:`, `test:`, `chore:`, etc., optionally with a scope (e.g. `feat(parser): ...`) and a `!` or `BREAKING CHANGE:` footer for breaking changes.
