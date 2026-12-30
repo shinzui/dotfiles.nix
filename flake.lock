@@ -1592,11 +1592,11 @@
         "treefmt-nix": "treefmt-nix_3"
       },
       "locked": {
-        "lastModified": 1792294225,
-        "narHash": "sha256-+ksYtuSjfv0TY04Mqs9m7y6Az71nF7Dxsi1Ug4nStw8=",
+        "lastModified": 1798241872,
+        "narHash": "sha256-qqfsP5IgiWhDJI2cpPZ4QYu9QBSDJgbKkbGJiBO//4M=",
         "owner": "shinzui",
         "repo": "haskell-nix-dev",
-        "rev": "e461b1b43cda9d3204c2f238ea6b51cabfb4040c",
+        "rev": "7180544e7aec3b56845ee0e1b2647b9c5d6a513d",
         "type": "github"
       },
       "original": {
