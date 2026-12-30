@@ -126,7 +126,7 @@
       inputs.haskell-nix-dev.follows = "haskell-nix-dev";
     };
     mori-rei-app = {
-      url = "github:shinzui/mori-rei-app/3b421d94f1285082c878ac58695e349d3eb792cb";
+      url = "github:shinzui/mori-rei-app/cedd3b6fe20ef828460c1cd8a85b8f3cdf9b9a21";
       # The HTTP client uses its own qualified source and package cohort.
     };
     mori-kaizen-src.url = "github:shinzui/mori-kaizen/ffac8aa228b16ceb52814f4bd539192064e0490b";

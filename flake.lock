@@ -5328,17 +5328,17 @@
     "mori-app-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796337090,
-        "narHash": "sha256-ypdmawZdbjbLlY0MftAYOmvn7anuOZtnfyr5V3XFIwM=",
+        "lastModified": 1798602796,
+        "narHash": "sha256-i+g/y11NqKtaGe//OYfUFaPHCiXCgVOLt40sqIOWqAk=",
         "owner": "shinzui",
         "repo": "mori-app",
-        "rev": "e77fc97871bb895d6b8b6f323808f957844e4eef",
+        "rev": "5f50e1df2017ce3fa744c043d665f39f8bfb6df7",
         "type": "github"
       },
       "original": {
         "owner": "shinzui",
         "repo": "mori-app",
-        "rev": "e77fc97871bb895d6b8b6f323808f957844e4eef",
+        "rev": "5f50e1df2017ce3fa744c043d665f39f8bfb6df7",
         "type": "github"
       }
     },
@@ -5449,17 +5449,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1796533911,
-        "narHash": "sha256-Y/kpT1TVyZsTn4c+fKag4FznX/ff8lPL8WteQugAsHI=",
+        "lastModified": 1798605566,
+        "narHash": "sha256-etI7q3bF+P31YjRh4i5KC0EOZPQ11K6fpLe7/VfL8Fs=",
         "owner": "shinzui",
         "repo": "mori-rei-app",
-        "rev": "3b421d94f1285082c878ac58695e349d3eb792cb",
+        "rev": "cedd3b6fe20ef828460c1cd8a85b8f3cdf9b9a21",
         "type": "github"
       },
       "original": {
         "owner": "shinzui",
         "repo": "mori-rei-app",
-        "rev": "3b421d94f1285082c878ac58695e349d3eb792cb",
+        "rev": "cedd3b6fe20ef828460c1cd8a85b8f3cdf9b9a21",
         "type": "github"
       }
     },
@@ -5483,17 +5483,17 @@
     "mori-src_2": {
       "flake": false,
       "locked": {
-        "lastModified": 1796246860,
-        "narHash": "sha256-aSh83fV88ab17zw2/T77bPgdNS9CgjwDHPxRK0jmlmU=",
+        "lastModified": 1798601111,
+        "narHash": "sha256-74wnUjrwjCM+DIosEi32JRAWJl788s7UYAuNjI2yClI=",
         "owner": "shinzui",
         "repo": "mori",
-        "rev": "9fb14656f6e53226d5f8bd1bdc2b43ae9e3fae80",
+        "rev": "ed338759f795e70d0c386cf4feab51530a1ba6e8",
         "type": "github"
       },
       "original": {
         "owner": "shinzui",
         "repo": "mori",
-        "rev": "9fb14656f6e53226d5f8bd1bdc2b43ae9e3fae80",
+        "rev": "ed338759f795e70d0c386cf4feab51530a1ba6e8",
         "type": "github"
       }
     },
