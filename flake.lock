@@ -5506,11 +5506,11 @@
         "pre-commit-hooks": "pre-commit-hooks_8"
       },
       "locked": {
-        "lastModified": 1795380465,
-        "narHash": "sha256-63sCCN2lPTRmEKzht+ZiMgRxb565dp5xCmznLJOgqpk=",
+        "lastModified": 1798398298,
+        "narHash": "sha256-ozL6fVbxbdX/JPFBmbhwmQlyEAQGu8CG/D42yBkJ9WU=",
         "owner": "shinzui",
         "repo": "mori-ui",
-        "rev": "a22c495785e6174dc33535d4308faae5c31d088f",
+        "rev": "9f6eb99e398a11e63af0adc8b3379a24d0b8595b",
         "type": "github"
       },
       "original": {
