@@ -1491,11 +1491,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797204020,
-        "narHash": "sha256-c/ExxWLQHb+HRzSjRKh8YpPkTh585G9amuufDMHsI2A=",
+        "lastModified": 1798230580,
+        "narHash": "sha256-cAyauoT5ADFjrhJDTgjuwX/+6FlgZseazpPS5wL0Nks=",
         "owner": "shinzui",
         "repo": "hanmoto",
-        "rev": "17d9b7207a5ff215f4acd9b82e1b1e44f7d8e465",
+        "rev": "775547421827b35f55682731dcd23cdba5ab2ee9",
         "type": "github"
       },
       "original": {
