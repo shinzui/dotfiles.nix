@@ -5312,11 +5312,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798050132,
-        "narHash": "sha256-2cETvpT3dKHa0a1n+ytIVWlLUHvGMJT5gPfyTlt4vJE=",
+        "lastModified": 1798601111,
+        "narHash": "sha256-74wnUjrwjCM+DIosEi32JRAWJl788s7UYAuNjI2yClI=",
         "owner": "shinzui",
         "repo": "mori",
-        "rev": "1c30b70041893db8240a3a99695408328e48c0b9",
+        "rev": "ed338759f795e70d0c386cf4feab51530a1ba6e8",
         "type": "github"
       },
       "original": {
