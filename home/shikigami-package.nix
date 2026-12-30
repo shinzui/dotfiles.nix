@@ -15,25 +15,22 @@ let
   maintenanceEnvironment = clearRouting + ''
     export PGPORT=${toString port} PGUSER=${escapeShellArg role} PGDATABASE=postgres
   '';
-  wrap = name: variable: extra: pkgs.writeShellScript name (''
+  # The one installed command. `shikigami db` reads DATABASE_URL and the other
+  # planes read PG_CONNECTION_STRING.
+  shikigami = pkgs.writeShellScript "shikigami" ''
     ${clearRouting}
-    export ${variable}=${escapeShellArg target}
-    ${extra}
-    exec ${upstream}/bin/${name} "$@"
-  '');
-  runtime = name: wrap name "PG_CONNECTION_STRING" ''
+    export PG_CONNECTION_STRING=${escapeShellArg target}
+    export DATABASE_URL=${escapeShellArg target}
     export SHIKIGAMI_TRUST_TIER=local-operator
     export SHIKIGAMI_BEHAVIOR_PROVIDER="''${SHIKIGAMI_BEHAVIOR_PROVIDER:-claude-code}"
+    exec ${upstream}/bin/shikigami "$@"
   '';
-  local = runtime "shikigami-local";
-  agentRun = runtime "shikigami-agent-run";
-  migrate = wrap "shikigami-migrate" "DATABASE_URL" "";
 
   runMigration = ''
     migrate() {
       local step="$1"
       local status
-      ${migrate} "$step" && return
+      ${shikigami} db "$step" && return
       status=$?
       echo "shikigami: migration step '$step' failed (exit $status)" >&2
       return "$status"
@@ -74,15 +71,12 @@ pkgs.runCommand "shikigami-local-managed" {
       if [[ ! -r "$gate" ]] || [[ "$(<"$gate")" != "$package" ]]; then
         exit 1
       fi
-      exec "$package/bin/shikigami-local" up
+      exec "$package/bin/shikigami" local up
     '';
   };
 } ''
   mkdir -p "$out/bin"
   ln -s ${upstream}/share "$out/share"
-  ln -s ${upstream}/bin/shikigami-agent-launch "$out/bin/shikigami-agent-launch"
-  ln -s ${local} "$out/bin/shikigami-local"
-  ln -s ${agentRun} "$out/bin/shikigami-agent-run"
-  ln -s ${migrate} "$out/bin/shikigami-migrate"
+  ln -s ${shikigami} "$out/bin/shikigami"
   ln -s ${init} "$out/bin/shikigami-init"
 ''

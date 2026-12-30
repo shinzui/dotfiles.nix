@@ -8,26 +8,26 @@ let
   };
   managed = makePackage upstream;
 
-  # Use the real migrations with one injected verifier failure. The runtime
-  # records entry so the driver can detect a scheduler that reaches 'up'.
-  brokenVerifier = pkgs.writeShellScript "shikigami-test-migrate" ''
-    if [[ "$1" == verify-schema ]]; then
-      echo "injected verify-schema failure" >&2
-      exit 42
-    fi
-    exec ${upstream}/bin/shikigami-migrate "$@"
-  '';
-  marker = pkgs.writeShellScript "shikigami-test-runtime" ''
-    if [[ "$1" == up ]]; then
-      touch "''${SHIKIGAMI_TEST_MARKER:?}"
-    fi
+  # Use the real migrations with one injected verifier failure. The stand-in
+  # records entry so the driver can detect a scheduler that reaches 'local up'.
+  standIn = pkgs.writeShellScript "shikigami-test-command" ''
+    case "$1 $2" in
+      "db verify-schema")
+        echo "injected verify-schema failure" >&2
+        exit 42
+        ;;
+      "local up")
+        touch "''${SHIKIGAMI_TEST_MARKER:?}"
+        ;;
+      *)
+        exec ${upstream}/bin/shikigami "$@"
+        ;;
+    esac
   '';
   broken = makePackage (pkgs.runCommand "shikigami-test-upstream" { } ''
     mkdir -p "$out/bin"
     ln -s ${upstream}/share "$out/share"
-    ln -s ${upstream}/bin/shikigami-agent-{run,launch} "$out/bin/"
-    ln -s ${brokenVerifier} "$out/bin/shikigami-migrate"
-    ln -s ${marker} "$out/bin/shikigami-local"
+    ln -s ${standIn} "$out/bin/shikigami"
   '');
 
   activationScript = package: pkgs.writeShellScript "shikigami-test-activation" ''

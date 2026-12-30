@@ -10371,6 +10371,7 @@
           "pre-commit-hooks"
         ],
         "redpanda-container": "redpanda-container_16",
+        "shikigami-schema-src": "shikigami-schema-src",
         "treefmt-nix": [
           "shikigami",
           "haskell-nix-dev",
@@ -10378,17 +10379,34 @@
         ]
       },
       "locked": {
-        "lastModified": 1797435908,
-        "narHash": "sha256-N5LHRSLZt5q46JZ+VX9uG363exHZwrXjDRDUgwK+FwA=",
+        "lastModified": 1798475375,
+        "narHash": "sha256-+Dn1DHF6g3Z/Cdv39kByp9G4DA8/QcKQQ6gI4IOX1ro=",
         "owner": "shinzui",
         "repo": "shikigami",
-        "rev": "8e00c6834938d6faee641fdb17191fc0a1468895",
+        "rev": "28e0a48d76d959df49e3007d55d52f98cdd95fa0",
         "type": "github"
       },
       "original": {
         "owner": "shinzui",
         "repo": "shikigami",
-        "rev": "8e00c6834938d6faee641fdb17191fc0a1468895",
+        "rev": "28e0a48d76d959df49e3007d55d52f98cdd95fa0",
+        "type": "github"
+      }
+    },
+    "shikigami-schema-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798322692,
+        "narHash": "sha256-y4g/vBw1qwnd169uj9BbMK3nQ+c9XyXxs+K1+DVGIlE=",
+        "owner": "shinzui",
+        "repo": "shikigami-schema",
+        "rev": "94037686e69a2adc530361b6fdafb1a2336cec4c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "shinzui",
+        "repo": "shikigami-schema",
+        "rev": "94037686e69a2adc530361b6fdafb1a2336cec4c",
         "type": "github"
       }
     },

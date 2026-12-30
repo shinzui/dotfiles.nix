@@ -1,8 +1,7 @@
 # Standalone Shikigami on Yujin
 
-Yujin installs `shikigami-local`, `shikigami-agent-run`,
-`shikigami-agent-launch`, `shikigami-migrate` and `shikigami-init`. The
-managed commands use the workstation PostgreSQL Unix socket and the
+Yujin installs `shikigami`, the one Shikigami command, and `shikigami-init`,
+which repeats the database setup. Both use the workstation PostgreSQL Unix socket and the
 `shikigami_local` database. Routines use the local-operator trust tier, and
 the default model provider uses the current user's Claude Code login.
 
@@ -15,13 +14,13 @@ Use the owner build and administrator switch from the dotfiles checkout.
 ```
 
 Activation waits for PostgreSQL, creates the database if needed, and runs
-`shikigami-migrate up`, `verify` and `verify-schema`. To retry database setup
+`shikigami db up`, `verify` and `verify-schema`. To retry database setup
 after fixing an error, run `shikigami-init`. If activation failed with
 scheduling enabled, repeat the build and switch after repair so launchd gets
 a fresh readiness file.
 
 Before adopting an existing database, confirm that `shinzui` owns it and
-inspect `shikigami-migrate status` with the built profile. Before upgrading
+inspect `shikigami db status` with the built profile. Before upgrading
 to a revision with a changed migration plan, back up the database and prove
 restore on a disposable cluster. Keep the database and runtime state when
 rolling back a dotfiles generation. Keep profile generations containing
@@ -35,14 +34,14 @@ describe the desired report. Review the displayed repository and permissions
 before confirming the grant.
 
 ```bash
-shikigami-local new repo-digest
-shikigami-local grant repo-digest --in "$PWD"
-shikigami-local doctor --workspace "$PWD"
-shikigami-local run repo-digest --no-confirm
-shikigami-local runs
+shikigami local new repo-digest
+shikigami local grants add repo-digest --in "$PWD"
+shikigami local doctor --workspace "$PWD"
+shikigami local run repo-digest --no-confirm
+shikigami local runs
 ```
 
-Use the workflow ID from `runs` with `shikigami-local ledger --run "$run_id"`.
+Use the workflow ID from `runs` with `shikigami local ledger --run "$run_id"`.
 Reports and approval requests live under
 `${XDG_STATE_HOME:-$HOME/.local/state}/shikigami`. If a run pauses, keep its
 declaration, database and state directory available. Confirm the prompt
@@ -50,9 +49,9 @@ describes the intended output, resolve the review ID once, then resume the
 workflow with the same declaration and approval settings.
 
 ```bash
-shikigami-local approvals pending
-shikigami-local approvals resolve "$review_id"
-shikigami-agent-run --agent "$declaration" --resume "$run_id" --no-confirm \
+shikigami local approvals pending
+shikigami local approvals resolve "$review_id"
+shikigami agent run --agent "$declaration" --resume "$run_id" --no-confirm \
   --set approval.require_outputs=local.report
 ```
 
@@ -62,7 +61,7 @@ See `mori://shinzui/shikigami/okf/user/concepts/DOC-24` and
 
 ## Schedule routines
 
-Create a routine with `shikigami-local new scheduled-digest --every '0 9 * * *'`,
+Create a routine with `shikigami local new scheduled-digest --every '0 9 * * *'`,
 write its Skill, and grant it from the intended checkout. Schedules use UTC. Set
 `workstation.shikigami.scheduler.enable = true;` in `hosts/yujin/home.nix` and
 repeat the build and switch. The per-user launchd job waits for verified
@@ -79,8 +78,8 @@ The scheduler reads declarations and stored grants at startup. After changing
 a declaration or its schedule, grant the new declaration and restart the job
 between runs with `launchctl kickstart -k "$job"`. When no routine has a current
 grant, the scheduler exits successfully and stays idle until the next explicit
-start or login. Use `shikigami-local approvals` to list grants and
-`shikigami-local revoke "$digest"` to revoke one.
+start or login. Use `shikigami local grants` to list grants and
+`shikigami local grants revoke "$digest"` to revoke one.
 
 To disable the scheduler, remove its enablement in `hosts/yujin/home.nix` and
 repeat the build and switch. Check that `launchctl print "$job"` reports the job
@@ -93,7 +92,8 @@ acceptance procedure and current milestone status. The implementation commit
 is `8d9e708`. The initial Yujin build used Shikigami
 `d114ca57bee9c7fa50204d8fd5e35a88fc1bffc2`, macOS 27.2.1 (26B131),
 PostgreSQL 18.7 and Claude Code 2.1.348. The current revision is pinned
-in [flake.nix](../flake.nix).
+in [flake.nix](../flake.nix). The results below predate the single `shikigami`
+command and name the executables installed at the time.
 
 - The Yujin profile exposed all four upstream commands, found its installed
   schema from a fresh Git checkout and passed `--check-config` and migration
