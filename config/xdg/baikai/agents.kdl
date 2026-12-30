@@ -1,0 +1,9 @@
+// Baikai agent ceiling. Shikigami renders a coding agent's declared tools as
+// provider arguments (its shikigami-local gate hook and --strict-mcp-config),
+// so the ceiling must allow them (shikigami docs/user/declared-tools.md).
+// Claude Code receives the gate hook as a settings file, which Baikai 0.12
+// permits separately.
+policy {
+  allow-provider-args #true
+  allow-claude-settings #true
+}

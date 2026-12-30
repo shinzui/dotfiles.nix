@@ -18,6 +18,7 @@ let
   # ~/.config/<path>; the rest of the app's directory (e.g.
   # ~/.config/mina/agents) stays unmanaged.
   trackedConfigFiles = [
+    "baikai/agents.kdl"
     "mina/config.kdl"
     "mori/config.dhall"
     "mori/agents"
