@@ -5269,11 +5269,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797038148,
-        "narHash": "sha256-rHVSQ03y5cMQASiKIckf+ZRKLB/p1gshg/n2jlM5xAk=",
+        "lastModified": 1797468774,
+        "narHash": "sha256-m+chM2SK268OZ5S7sbft9nCQaUl7xwT2FahoiLE+E/I=",
         "owner": "shinzui",
         "repo": "mina",
-        "rev": "7bba4738abeb39b96d4cb76fc0993805f9d09292",
+        "rev": "e5a963d2f1aef08ec743a08506ef9e7ad1adbb7d",
         "type": "github"
       },
       "original": {
