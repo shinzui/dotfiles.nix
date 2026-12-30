@@ -28,6 +28,7 @@ aliases:
   isp: intention set-property
   is: intention show --full
   nt: note today
+  nl: note list --latest --limit 10
   ise: intention list --all --search
   japanese-note: note list -c 日本語 -d
   ns: note list --title
